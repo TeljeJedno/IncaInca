@@ -82,8 +82,7 @@ public class PlayerScript : MonoBehaviour
     // Only colors that exist in the current level, so the player never gets an unusable color.
     int RandomColor()
     {
-        int count = targetManagement != null ? targetManagement.ColorCount : BallPalette.Count;
-        return Random.Range(0, Mathf.Min(count, BallPalette.Count));
+        return TargetManagement.RandomPresentColor();
     }
 
     void UpdateUI()

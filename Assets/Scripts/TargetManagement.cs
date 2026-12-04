@@ -73,6 +73,44 @@ public class TargetManagement : MonoBehaviour
 
     public int ColorCount => colorCount;
 
+    // ---- multi-path / wave support
+    public static readonly List<TargetManagement> Active = new List<TargetManagement>();
+    public static int CurrentColorCount = 5;
+    /// <summary>(ballsDestroyed, isChainReaction, worldPosition)</summary>
+    public static event System.Action<int, bool, Vector3> BallsDestroyedEvent;
+    /// <summary>A projectile was inserted into a chain but did not create a match.</summary>
+    public static event System.Action ShotMissedMatch;
+
+    bool frozen;
+    public bool IsEmpty => chain.Count == 0 && remainingToSpawn == 0;
+
+    void OnEnable() => Active.Add(this);
+    void OnDisable() => Active.Remove(this);
+
+    /// <summary>Start (or restart) spawning: total balls, chain speed and number of colors used.</summary>
+    public void SetWave(int total, float speed, int colors)
+    {
+        remainingToSpawn = total;
+        chainSpeed = speed;
+        colorCount = Mathf.Clamp(colors, 1, BallPalette.Count);
+        CurrentColorCount = colorCount;
+        reachedEnd = false;
+        frozen = false;
+    }
+
+    public void Freeze() => frozen = true;
+
+    /// <summary>A color that is actually present on the field, so the player never gets a useless ball.</summary>
+    public static int RandomPresentColor()
+    {
+        var present = new List<int>();
+        foreach (TargetManagement m in Active)
+            foreach (TargetBall b in m.chain)
+                if (!present.Contains(b.colorIndex)) present.Add(b.colorIndex);
+        if (present.Count > 0) return present[Random.Range(0, present.Count)];
+        return Random.Range(0, Mathf.Clamp(CurrentColorCount, 1, BallPalette.Count));
+    }
+
     // ---------------------------------------------------------------- lifecycle
 
     void Start()
@@ -112,8 +150,11 @@ public class TargetManagement : MonoBehaviour
     void Update()
     {
         float dt = Time.deltaTime;
-        SpawnBalls();
-        Advance(dt);
+        if (!frozen)
+        {
+            SpawnBalls();
+            Advance(dt);
+        }
         UpdateVisuals(dt);
     }
 
@@ -209,7 +250,7 @@ public class TargetManagement : MonoBehaviour
                 for (int i = r; i < chain.Count; i++)
                     chain[i].distance += remaining; // snap exactly to contact
 
-                ResolveMatchesAround(r); // chain reaction check at the point where the chain closed
+                ResolveMatchesAround(r, true); // chain reaction check at the point where the chain closed
             }
         }
     }
@@ -311,20 +352,20 @@ public class TargetManagement : MonoBehaviour
         path.PositionAt(hit.distance + hit.visualOffset, out Vector3 tangent);
         bool frontSide = Vector3.Dot(hitPoint - hit.transform.position, tangent) > 0f;
 
-        InsertBall(frontSide ? index : index + 1, projectileColor, hitPoint);
+        InsertBall(frontSide ? index : index + 1, projectileColor, hitPoint, true);
     }
 
     /// <summary>A projectile ended its flight without hitting anything.</summary>
     public void HandleMissedProjectile(int projectileColor, Vector3 lastPosition)
     {
         if (path == null || !appendMissedProjectiles) return;
-        InsertBall(chain.Count, projectileColor, lastPosition);
+        InsertBall(chain.Count, projectileColor, lastPosition, false);
     }
 
     // ---------------------------------------------------------------- insertion / removal
 
     /// <summary>Insert a new ball so that it becomes chain[k]. Balls in front of it are pushed forward.</summary>
-    void InsertBall(int k, int colorIndex, Vector3 fromPosition)
+    void InsertBall(int k, int colorIndex, Vector3 fromPosition, bool fromShot)
     {
         float newDistance;
         float shift = 0f;
@@ -359,27 +400,30 @@ public class TargetManagement : MonoBehaviour
         k = Mathf.Min(k, chain.Count);
         chain.Insert(k, ball);
 
-        ResolveMatchesAround(k);
+        bool matched = ResolveMatchesAround(k);
+        if (fromShot && !matched) ShotMissedMatch?.Invoke();
     }
 
     /// <summary>Destroys the run of same-colored, touching balls containing chain[i] if it is long enough.</summary>
-    void ResolveMatchesAround(int i)
+    bool ResolveMatchesAround(int i, bool reaction = false)
     {
-        if (i < 0 || i >= chain.Count) return;
+        if (i < 0 || i >= chain.Count) return false;
 
         int color = chain[i].colorIndex;
         int a = i, b = i;
         while (a > 0 && chain[a - 1].colorIndex == color && Contiguous(a - 1, a)) a--;
         while (b < chain.Count - 1 && chain[b + 1].colorIndex == color && Contiguous(b, b + 1)) b++;
 
-        if (b - a + 1 >= minMatchCount)
-            RemoveRange(a, b);
+        if (b - a + 1 < minMatchCount) return false;
+        RemoveRange(a, b, reaction);
+        return true;
     }
 
     // Removing balls leaves a gap; Advance() closes it and re-checks the join (chain reactions).
-    void RemoveRange(int first, int last)
+    void RemoveRange(int first, int last, bool reaction = false)
     {
         int count = last - first + 1;
+        Vector3 where = chain[first].transform.position;
         for (int i = first; i <= last; i++)
         {
             if (effects)
@@ -394,6 +438,7 @@ public class TargetManagement : MonoBehaviour
             CameraShake.Shake(destroyShake + destroyShakePerBall * count);
 
         onBallsDestroyed?.Invoke(count);
+        BallsDestroyedEvent?.Invoke(count, reaction, where);
 
         if (chain.Count == 0 && remainingToSpawn == 0)
             onChainCleared?.Invoke();

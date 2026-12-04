@@ -12,6 +12,9 @@ public static class BallPalette
         new Color32(0x8E, 0x24, 0xAA, 0xFF), // 4 purple #8E24AA
     };
 
+    /// <summary>Emissive brightness (nits) given to balls and projectiles; 0 = off.</summary>
+    public static float GlowNits = 1800f;
+
     public static int Count => colors.Length;
 
     public static Color Get(int index) => colors[index];
@@ -20,6 +23,11 @@ public static class BallPalette
     {
         Color c = colors[index];
         foreach (Renderer r in target.GetComponentsInChildren<Renderer>())
-            r.material.color = c;
+        {
+            Material m = r.material;
+            m.color = c;
+            if (GlowNits > 0f && m.HasProperty("_EmissiveColor"))   // HDRP Lit: same-colored glow so balls pop
+                m.SetColor("_EmissiveColor", c * GlowNits);
+        }
     }
 }
