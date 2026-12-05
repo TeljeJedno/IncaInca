@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-/// <summary>Runs the level: waves over several ball paths, score + combos, coin bonus rounds, game over / victory.</summary>
+/// <summary>Runs the level: waves over several ball paths, score + combos, game over / victory.</summary>
 public class GameDirector : MonoBehaviour
 {
     [System.Serializable]
@@ -18,16 +18,6 @@ public class GameDirector : MonoBehaviour
     [SerializeField] TargetManagement[] paths;
     [SerializeField] Wave[] waves;
 
-    [Header("Coin round (between waves)")]
-    [SerializeField] GameObject coinPrefab;
-    [SerializeField] int coinsPerRound = 12;
-    [SerializeField] float coinRoundTime = 12f;
-    [SerializeField] Vector2 coinDistance = new Vector2(6f, 11f);
-    [SerializeField] Vector2 coinPitch = new Vector2(-20f, 50f);
-    [SerializeField] Vector3 coinCenterOffset = new Vector3(0f, 1.4f, 0f);
-    [SerializeField] int coinScore = 25;
-    [SerializeField] int allCoinsBonus = 150;
-
     [Header("Scoring")]
     [SerializeField] int pointsPerBall = 10;
     [SerializeField] int reactionBonus = 50;
@@ -36,7 +26,7 @@ public class GameDirector : MonoBehaviour
     [SerializeField] float comboTimeout = 7f;
 
     GameHUD hud;
-    int score, combo, waveIndex, coinsCollected;
+    int score, combo, waveIndex;
     float lastMatchTime;
     bool gameOver, finished;
     Transform player;
@@ -45,14 +35,12 @@ public class GameDirector : MonoBehaviour
     {
         TargetManagement.BallsDestroyedEvent += OnBallsDestroyed;
         TargetManagement.ShotMissedMatch += OnShotMissedMatch;
-        Coin.Collected += OnCoin;
     }
 
     void OnDisable()
     {
         TargetManagement.BallsDestroyedEvent -= OnBallsDestroyed;
         TargetManagement.ShotMissedMatch -= OnShotMissedMatch;
-        Coin.Collected -= OnCoin;
     }
 
     void Start()
@@ -99,8 +87,6 @@ public class GameDirector : MonoBehaviour
             hud.Banner("WAVE CLEARED", "+" + (500 * (waveIndex + 1)) + " bonus", new Color(1f, 0.85f, 0.3f), 1.8f);
             AddScore(500 * (waveIndex + 1));
             yield return new WaitForSeconds(2.2f);
-            yield return CoinRound();
-            if (gameOver) yield break;
         }
 
         finished = true;
@@ -113,37 +99,6 @@ public class GameDirector : MonoBehaviour
     {
         foreach (var p in paths) if (!p.IsEmpty) return false;
         return true;
-    }
-
-    IEnumerator CoinRound()
-    {
-        hud.Banner("BONUS COINS", "Shoot them all!", new Color(1f, 0.85f, 0.2f), 1.4f);
-        coinsCollected = 0;
-        Vector3 center = player.position + coinCenterOffset;
-        for (int i = 0; i < coinsPerRound; i++)
-        {
-            Quaternion rot = Quaternion.Euler(Random.Range(coinPitch.x, coinPitch.y), Random.Range(0f, 360f), 0f);
-            Vector3 pos = center + rot * Vector3.forward * Random.Range(coinDistance.x, coinDistance.y);
-            Instantiate(coinPrefab, pos, Quaternion.identity);
-            yield return new WaitForSeconds(0.06f);
-        }
-
-        float t = coinRoundTime;
-        while (t > 0f && Coin.All.Count > 0 && !gameOver)
-        {
-            t -= Time.deltaTime;
-            hud.SetTimer("COINS " + coinsCollected + " / " + coinsPerRound + "     " + Mathf.CeilToInt(t) + "s");
-            yield return null;
-        }
-        hud.SetTimer("");
-
-        if (coinsCollected == coinsPerRound)
-        {
-            AddScore(allCoinsBonus);
-            hud.Banner("ALL COINS!", "+" + allCoinsBonus, new Color(1f, 0.85f, 0.2f), 1.2f);
-            yield return new WaitForSeconds(1.8f);
-        }
-        foreach (Coin c in new System.Collections.Generic.List<Coin>(Coin.All)) c.Dismiss();
     }
 
     void OnChainReachedEnd()
@@ -174,13 +129,6 @@ public class GameDirector : MonoBehaviour
     {
         if (combo >= 3) hud.Popup("combo lost", player.position + Vector3.up * 2f + player.forward * 3f, new Color(1f, 0.5f, 0.5f));
         SetCombo(0, null);
-    }
-
-    void OnCoin(Coin coin)
-    {
-        coinsCollected++;
-        AddScore(coinScore);
-        hud.Popup("+" + coinScore, coin.transform.position, new Color(1f, 0.85f, 0.25f));
     }
 
     void SetCombo(int value, string label)

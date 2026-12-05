@@ -10,6 +10,8 @@ public class RiverFlow : MonoBehaviour
     Material material;
     float offset;
 
+    public void SetSpeed(float value) => speed = value;
+
     void Start()
     {
         material = GetComponent<Renderer>().material; // instance, so the shared asset is untouched

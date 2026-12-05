@@ -1320,10 +1320,10 @@ MonoBehaviour:
   insertShake: 0.05
   insertPunch: 0.35
   punchDecay: 5
-  paceSurge: 1.8
-  paceCalm: 0.45
+  paceSurge: 1.4
+  paceCalm: 0.6
   surgeTime: 8
-  calmTime: 6
+  calmTime: 2
   onBallsDestroyed:
     m_PersistentCalls:
       m_Calls: []
@@ -14281,14 +14281,6 @@ MonoBehaviour:
   - ballsPerPath: 64000000i
     chainSpeed: 3
     colors: 5
-  coinPrefab: {fileID: 3774918709497368735, guid: 6c729569d27bd844482454157a62832a, type: 3}
-  coinsPerRound: 12
-  coinRoundTime: 12
-  coinDistance: {x: 6, y: 11}
-  coinPitch: {x: -20, y: 50}
-  coinCenterOffset: {x: 0, y: 1.4, z: 0}
-  coinScore: 25
-  allCoinsBonus: 150
   pointsPerBall: 10
   reactionBonus: 50
   maxMultiplier: 8

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-/// <summary>Flies straight and sweeps for hits against every ball chain and coin each frame (no physics).</summary>
+/// <summary>Flies straight and sweeps for hits against every ball chain each frame (no physics).</summary>
 public class Projectile : MonoBehaviour
 {
     public float speed = 20f;
@@ -43,12 +43,6 @@ public class Projectile : MonoBehaviour
         if (bestManager != null)
         {
             bestManager.HandleProjectileHit(bestIndex, colorIndex, bestPoint);
-            Destroy(gameObject);
-            return;
-        }
-
-        if (Coin.TryCollect(previous, current, radius))
-        {
             Destroy(gameObject);
             return;
         }
