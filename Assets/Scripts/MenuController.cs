@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -15,6 +16,7 @@ public class MenuController : MonoBehaviour
     [SerializeField] Transform[] sidraNivoa;
     [SerializeField] Transform[] putanja1, putanja2, putanja3;
     [SerializeField] string[] imenaNivoa = { "INKA", "VULKAN", "SVEMIR" };
+    [SerializeField] float fovNaslov = 60f, fovIzbor = 30f, fovPracenje = 48f;
     [SerializeField] Vector3 pomerajKamere = new Vector3(0f, 7f, -26f);
 
     [Header("Testiranje")]
@@ -27,8 +29,8 @@ public class MenuController : MonoBehaviour
     Font font;
     Canvas canvas;
     GameObject naslovUI, izborUI;
-    Button[] kartice = new Button[3];
-    Text[] karticeTekst = new Text[3];
+    public Button[] kartice = new Button[3];
+    public TextMeshProUGUI[] karticeTekst = new TextMeshProUGUI[3];
     Image zatamnjenje;
     Vector3 zabaSkala;
     bool prati;
@@ -41,6 +43,7 @@ public class MenuController : MonoBehaviour
         font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         zabaSkala = zaba.localScale;
         cam.transform.SetPositionAndRotation(pozicijaNaslov.position, pozicijaNaslov.rotation);
+        cam.fieldOfView = fovNaslov;
         NapraviUI();
         StartCoroutine(Zatamni(1f, 0f, 0.8f));
     }
@@ -63,6 +66,7 @@ public class MenuController : MonoBehaviour
         cam.transform.position = Vector3.Lerp(cam.transform.position, cilj, k);
         Quaternion rot = Quaternion.LookRotation(zaba.position + Vector3.up * 2f - cam.transform.position);
         cam.transform.rotation = Quaternion.Slerp(cam.transform.rotation, rot, k);
+        cam.fieldOfView = Mathf.Lerp(cam.fieldOfView, fovPracenje, k);
     }
 
     // ------------------------------------------------------------ UI
@@ -78,23 +82,25 @@ public class MenuController : MonoBehaviour
         skaler.matchWidthOrHeight = 0.5f;
         go.AddComponent<GraphicRaycaster>();
 
-        naslovUI = new GameObject("Naslov", typeof(RectTransform)); naslovUI.transform.SetParent(go.transform, false);
-        Razvuci(naslovUI);
-        Tekst(naslovUI.transform, "INCA INCA", new Vector2(0.27f, 0.72f), Vector2.zero, 150, new Color(1f, 0.9f, 0.5f));
-        Tekst(naslovUI.transform, "pucaj, spajaj boje, spasi hram", new Vector2(0.27f, 0.62f), Vector2.zero, 44, Color.white);
-        Dugme(naslovUI.transform, "IGRAJ", new Vector2(0.27f, 0.44f), new Vector2(520f, 120f), 64, new Color(0.25f, 0.65f, 0.3f), () => StartCoroutine(IdiNaIzbor()));
-        Dugme(naslovUI.transform, "IZLAZ", new Vector2(0.27f, 0.29f), new Vector2(520f, 100f), 50, new Color(0.55f, 0.2f, 0.2f), Izlaz);
-
-        izborUI = new GameObject("Izbor", typeof(RectTransform)); izborUI.transform.SetParent(go.transform, false);
+        naslovUI = GameObject.FindWithTag("StartMenu");
+        /*  Razvuci(naslovUI);
+          Tekst(naslovUI.transform, "INCA INCA", new Vector2(0.24f, 0.74f), Vector2.zero, 118, new Color(1f, 0.9f, 0.5f));
+          Tekst(naslovUI.transform, "pucaj, spajaj boje, spasi hram", new Vector2(0.24f, 0.64f), Vector2.zero, 36, Color.white);
+          Dugme(naslovUI.transform, "IGRAJ", new Vector2(0.24f, 0.46f), new Vector2(440f, 110f), 64, new Color(0.25f, 0.65f, 0.3f), () => StartCoroutine(IdiNaIzbor()));
+          Dugme(naslovUI.transform, "IZLAZ", new Vector2(0.24f, 0.32f), new Vector2(440f, 90f), 50, new Color(0.55f, 0.2f, 0.2f), Izlaz);
+        */
+        izborUI = GameObject.FindWithTag("SelectMenu");
+        /*
         Razvuci(izborUI);
         Tekst(izborUI.transform, "IZABERI NIVO", new Vector2(0.5f, 0.92f), Vector2.zero, 72, Color.white);
         for (int i = 0; i < 3; i++)
         {
             int nivo = i;
-            kartice[i] = Dugme(izborUI.transform, "", new Vector2(0.5f, 0.15f), new Vector2(430f, 190f), 38, new Color(0.15f, 0.2f, 0.28f, 0.92f), () => IzaberiNivo(nivo));
+            kartice[i] = Dugme(izborUI.transform, "", new Vector2(0.5f, 0.78f), new Vector2(380f, 180f), 38, new Color(0.15f, 0.2f, 0.28f, 0.92f), () => IzaberiNivo(nivo));
             karticeTekst[i] = kartice[i].GetComponentInChildren<Text>();
         }
         Dugme(izborUI.transform, "NAZAD", new Vector2(0.07f, 0.93f), new Vector2(240f, 80f), 40, new Color(0.3f, 0.3f, 0.35f), () => StartCoroutine(IdiNaNaslov()));
+        */
         izborUI.SetActive(false);
 
         var z = new GameObject("Zatamnjenje", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
@@ -147,9 +153,9 @@ public class MenuController : MonoBehaviour
         for (int i = 0; i < 3; i++)
         {
             Vector3 sp = cam.WorldToScreenPoint(sidraNivoa[i].position);
-            var rt = (RectTransform)kartice[i].transform;
+            //var rt = (RectTransform)kartice[i].transform;
             float skala = canvas.scaleFactor;
-            rt.anchoredPosition = new Vector2((sp.x / Screen.width - 0.5f) * (Screen.width / skala), 0f);
+           // rt.anchoredPosition = new Vector2((new[] { 0.36f, 0.6f, 0.84f }[i] - 0.5f) * (Screen.width / skala), 0f);
 
             bool otkljucan = otkljucajSveNivoe || GameProgress.Unlocked(i);
             kartice[i].interactable = otkljucan;
@@ -159,11 +165,20 @@ public class MenuController : MonoBehaviour
     }
 
     // ------------------------------------------------------------ tok
+    public void TriggerUIIzbor()
+    {
+        StartCoroutine(IdiNaIzbor());
+    }
+    public void TriggerUINaslov()
+    {
+        StartCoroutine(IdiNaNaslov());
+    }
     IEnumerator IdiNaIzbor()
     {
+        Debug.Log("[Meni] IGRAJ pritisnuto t=" + Time.time);
         stanje = Stanje.Kretanje;
         naslovUI.SetActive(false);
-        yield return Kamera(pozicijaIzbor, 1.9f);
+        yield return Kamera(pozicijaIzbor, 1.9f, fovIzbor);
         izborUI.SetActive(true);
         PostaviKartice();
         stanje = Stanje.Izbor;
@@ -173,26 +188,29 @@ public class MenuController : MonoBehaviour
     {
         stanje = Stanje.Kretanje;
         izborUI.SetActive(false);
-        yield return Kamera(pozicijaNaslov, 1.6f);
+        yield return Kamera(pozicijaNaslov, 1.6f, fovNaslov);
         naslovUI.SetActive(true);
         stanje = Stanje.Naslov;
     }
 
-    IEnumerator Kamera(Transform cilj, float trajanje)
+    IEnumerator Kamera(Transform cilj, float trajanje, float fov)
     {
-        Vector3 p0 = cam.transform.position; Quaternion r0 = cam.transform.rotation;
+        Vector3 p0 = cam.transform.position; Quaternion r0 = cam.transform.rotation; float f0 = cam.fieldOfView;
         for (float t = 0f; t < 1f; t += Time.deltaTime / trajanje)
         {
             float k = Mathf.SmoothStep(0f, 1f, t);
             cam.transform.SetPositionAndRotation(Vector3.Lerp(p0, cilj.position, k), Quaternion.Slerp(r0, cilj.rotation, k));
+            cam.fieldOfView = Mathf.Lerp(f0, fov, k);
             yield return null;
         }
         cam.transform.SetPositionAndRotation(cilj.position, cilj.rotation);
+        cam.fieldOfView = fov;
     }
 
-    void IzaberiNivo(int nivo)
+    public void IzaberiNivo(int nivo)
     {
         if (stanje != Stanje.Izbor) return;
+        Debug.Log("[Meni] izabran nivo " + nivo + " t=" + Time.time);
         stanje = Stanje.Skakanje;
         izborUI.SetActive(false);
         StartCoroutine(UdjiUNivo(nivo));
@@ -279,3 +297,6 @@ public class MenuController : MonoBehaviour
 #endif
     }
 }
+
+
+

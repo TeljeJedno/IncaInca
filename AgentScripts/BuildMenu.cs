@@ -14,7 +14,7 @@ public static class BuildMenu
 
     static float SS(float a, float b, float x) => Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(a, b, x));
     static float H(float x, float z) =>
-        9f * SS(16f, 24f, x) + 13f * SS(36f, 44f, x) + 0.35f * Mathf.PerlinNoise(x * 0.12f + 3f, z * 0.12f + 9f) * (1f - SS(10f, 14f, x) * 0f);
+        SS(-8f, 16f, z) * (15f * SS(16f, 24f, x) + 22f * SS(36f, 44f, x)) + 0.35f * Mathf.PerlinNoise(x * 0.12f + 3f, z * 0.12f + 9f) * (1f - SS(10f, 14f, x) * 0f);
 
     public static string Go()
     {
@@ -26,7 +26,7 @@ public static class BuildMenu
         foreach (var n in new[] { "Canvas", "Svet", "MeniKontroler" }) { var o = GameObject.Find(n); if (o != null) Object.DestroyImmediate(o); }
         var cam = Object.FindAnyObjectByType<Camera>();
         var zaba = GameObject.Find("Zaba").transform;
-        zaba.position = Vector3.zero; zaba.rotation = Quaternion.identity; zaba.localScale = Vector3.one * 1.6f;
+        zaba.position = Vector3.zero; zaba.rotation = Quaternion.identity; zaba.localScale = Vector3.one * 2f;
 
         Transform svet = new GameObject("Svet").transform;
         BuildTerrain(svet);
@@ -39,14 +39,14 @@ public static class BuildMenu
 
         // ----- pozicije kamere, sidra za kartice i putanje skokova
         var poz = new GameObject("PozicijeKamere").transform; poz.SetParent(svet, false);
-        var naslov = Marker("Naslov", poz, new Vector3(-3.5f, 3.2f, -13f)); naslov.rotation = Quaternion.LookRotation(new Vector3(-1.2f, 2.6f, 0f) - naslov.position);
-        var izbor = Marker("Izbor", poz, new Vector3(22f, 13f, -36f)); izbor.rotation = Quaternion.LookRotation(new Vector3(22f, 10.5f, 10f) - izbor.position);
-        var sidra = new[] { Marker("Sidro_Nivo1", poz, new Vector3(12f, 4f, 7f)), Marker("Sidro_Nivo2", poz, new Vector3(29f, 14f, 18f)), Marker("Sidro_Nivo3", poz, new Vector3(52f, 24f, 10f)) };
+        var naslov = Marker("Naslov", poz, new Vector3(-7f, 3.4f, -23f)); naslov.rotation = Quaternion.LookRotation(new Vector3(-4f, 2.8f, 0f) - naslov.position);
+        var izbor = Marker("Izbor", poz, new Vector3(22f, 46f, -105f)); izbor.rotation = Quaternion.LookRotation(new Vector3(22f, 14f, 12f) - izbor.position);
+        var sidra = new[] { Marker("Sidro_Nivo1", poz, new Vector3(12f, 4f, 7f)), Marker("Sidro_Nivo2", poz, new Vector3(29f, 25f, 18f)), Marker("Sidro_Nivo3", poz, new Vector3(52f, 40f, 24f)) };
 
         var skokovi = new GameObject("PutanjeSkokova").transform; skokovi.SetParent(svet, false);
         var p1 = Route("Nivo1", skokovi, new[] { P(4.5f, -1f), P(9f, 0.5f), P(12f, 2.8f) });
         var p2 = Route("Nivo2", skokovi, new[] { P(10f, -1f), P(19f, 4f), P(25f, 8f), new Vector3(29f, H(29f, 12f) + 2.4f, 12.5f) });
-        var p3 = Route("Nivo3", skokovi, new[] { P(10f, -1f), P(22f, 3f), P(34f, 5f), P(42f, 7f), new Vector3(52f, 28f, 10f) });
+        var p3 = Route("Nivo3", skokovi, new[] { P(10f, -1f), P(22f, 3f), P(34f, 5f), P(42f, 7f), new Vector3(52f, 44f, 24f) });
 
         var ctrlGo = new GameObject("MeniKontroler");
         var mc = ctrlGo.AddComponent<MenuController>();
@@ -54,6 +54,7 @@ public static class BuildMenu
         so.FindProperty("cam").objectReferenceValue = cam;
         so.FindProperty("zaba").objectReferenceValue = zaba;
         so.FindProperty("pozicijaNaslov").objectReferenceValue = naslov;
+        so.FindProperty("fovNaslov").floatValue = 60f; so.FindProperty("fovIzbor").floatValue = 30f;
         so.FindProperty("pozicijaIzbor").objectReferenceValue = izbor;
         Fill(so.FindProperty("sidraNivoa"), sidra);
         Fill(so.FindProperty("putanja1"), p1); Fill(so.FindProperty("putanja2"), p2); Fill(so.FindProperty("putanja3"), p3);
@@ -79,7 +80,7 @@ public static class BuildMenu
     // ============================================================ teren
     static void BuildTerrain(Transform root)
     {
-        const float x0 = -40f, x1 = 78f, z0 = -10f, z1 = 70f, cell = 1.5f;
+        const float x0 = -90f, x1 = 110f, z0 = -150f, z1 = 110f, cell = 2f;
         int nx = Mathf.RoundToInt((x1 - x0) / cell), nz = Mathf.RoundToInt((z1 - z0) / cell);
         var v = new List<Vector3>(); var uv = new List<Vector2>();
         for (int j = 0; j <= nz; j++) for (int i = 0; i <= nx; i++)
@@ -102,6 +103,9 @@ public static class BuildMenu
         AssetDatabase.CreateAsset(m, Dir + "/Meshes/Teren.asset");
         var mats = new[] { L("Assets/Level1/Materials/Ground_Grass.mat"), L("Assets/Level2/Materials/Rock.mat"), L("Assets/Level3/Materials/Asteroid.mat") };
         Inst("Teren", m, mats, root, Vector3.zero, 0f, Vector3.one);
+        var disc = GameObject.CreatePrimitive(PrimitiveType.Cylinder); Object.DestroyImmediate(disc.GetComponent<Collider>());
+        disc.name = "DalekoTlo"; disc.transform.SetParent(root, false); disc.transform.position = new Vector3(0f, -0.6f, 0f); disc.transform.localScale = new Vector3(3000f, 0.5f, 3000f);
+        disc.GetComponent<MeshRenderer>().sharedMaterial = mats[0];
     }
 
     static void Tri(List<int> t, List<Vector3> v, int a, int b, int c)
@@ -114,7 +118,7 @@ public static class BuildMenu
     {
         var mesh = AssetDatabase.LoadAssetAtPath<Mesh>("Assets/Level1/Meshes/Temple.asset");
         var mats = new[] { L("Assets/Level1/Materials/Stone.mat"), L("Assets/Level1/Materials/DarkStone.mat") };
-        Inst("Hram", mesh, mats, root, new Vector3(12f, H(12f, 10f) - 0.1f, 10f), 180f, Vector3.one * 0.85f);
+        Inst("Hram", mesh, mats, root, new Vector3(12f, H(12f, 10f) - 0.1f, 10f), 180f, Vector3.one * 1.2f);
         // topla svetlost kod stepenica
         MakeLight("HramSvetlo", root, new Vector3(12f, 3f, 1.5f), new Color(1f, 0.7f, 0.35f), 30000f, 14f);
     }
@@ -146,12 +150,12 @@ public static class BuildMenu
         var holder = new GameObject("Vulkan").transform; holder.SetParent(root, false);
         float baseY = H(29f, 22f);
         holder.position = new Vector3(29f, baseY - 0.2f, 22f);
-        var g = Inst("Kupa", cone, new[] { L("Assets/Level2/Materials/Rock.mat") }, holder, Vector3.zero, 0f, new Vector3(0.12f, 0.08f, 0.12f));
-        g.transform.localPosition = new Vector3(0f, 0f, -250f * 0.12f);
-        float craterY = 100f * Mathf.Pow(1f - 17f / 135f, 1.3f) * 0.08f;
+        var g = Inst("Kupa", cone, new[] { L("Assets/Level2/Materials/Rock.mat") }, holder, Vector3.zero, 0f, new Vector3(0.17f, 0.11f, 0.17f));
+        g.transform.localPosition = new Vector3(0f, 0f, -250f * 0.17f);
+        float craterY = 100f * Mathf.Pow(1f - 17f / 135f, 1.3f) * 0.11f;
         var lava = GameObject.CreatePrimitive(PrimitiveType.Cylinder); Object.DestroyImmediate(lava.GetComponent<Collider>());
         lava.name = "Lava"; lava.transform.SetParent(holder, false);
-        lava.transform.localPosition = new Vector3(0f, craterY - 0.5f, 0f); lava.transform.localScale = new Vector3(3.6f, 0.2f, 3.6f);
+        lava.transform.localPosition = new Vector3(0f, craterY - 0.5f, 0f); lava.transform.localScale = new Vector3(5f, 0.2f, 5f);
         lava.GetComponent<MeshRenderer>().sharedMaterial = L("Assets/Level2/Materials/LavaGlow.mat");
         for (int i = 0; i < 6; i++)
         {
@@ -192,14 +196,14 @@ public static class BuildMenu
     {
         var plat = GameObject.CreatePrimitive(PrimitiveType.Cylinder); Object.DestroyImmediate(plat.GetComponent<Collider>());
         plat.name = "SvemirskaPlatforma"; plat.transform.SetParent(root, false);
-        plat.transform.position = new Vector3(52f, 21.8f, 10f); plat.transform.localScale = new Vector3(11f, 0.25f, 11f);
+        plat.transform.position = new Vector3(52f, 37f, 24f); plat.transform.localScale = new Vector3(11f, 0.25f, 11f);
         plat.GetComponent<MeshRenderer>().sharedMaterial = L("Assets/Level3/Materials/Platform.mat");
-        Inst("NeonPrsten", AssetDatabase.LoadAssetAtPath<Mesh>("Assets/Level3/Meshes/NeonRing.asset"), new[] { L("Assets/Level3/Materials/Neon.mat") }, root, new Vector3(52f, 22.1f, 10f), 0f, Vector3.one * 0.85f, false);
-        MakeLight("NeonSvetlo", root, new Vector3(52f, 24f, 10f), new Color(0.4f, 0.8f, 1f), 120000f, 22f);
+        Inst("NeonPrsten", AssetDatabase.LoadAssetAtPath<Mesh>("Assets/Level3/Meshes/NeonRing.asset"), new[] { L("Assets/Level3/Materials/Neon.mat") }, root, new Vector3(52f, 37.4f, 24f), 0f, Vector3.one * 1.3f, false);
+        MakeLight("NeonSvetlo", root, new Vector3(52f, 39.5f, 24f), new Color(0.4f, 0.8f, 1f), 120000f, 22f);
 
         var planet = GameObject.CreatePrimitive(PrimitiveType.Sphere); Object.DestroyImmediate(planet.GetComponent<Collider>());
         planet.name = "Planeta"; planet.transform.SetParent(root, false);
-        planet.transform.position = new Vector3(66f, 42f, 50f); planet.transform.localScale = Vector3.one * 20f;
+        planet.transform.position = new Vector3(66f, 58f, 50f); planet.transform.localScale = Vector3.one * 20f;
         planet.GetComponent<MeshRenderer>().sharedMaterial = L("Assets/Level3/Materials/Planet.mat");
         Inst("PlanetaPrsten", AssetDatabase.LoadAssetAtPath<Mesh>("Assets/Level3/Meshes/PlanetRing.asset"), new[] { L("Assets/Level3/Materials/PlanetRing.mat") },
              root, planet.transform.position, 0f, Vector3.one * 10f, false).transform.rotation = Quaternion.Euler(18f, 20f, 12f);
@@ -209,7 +213,7 @@ public static class BuildMenu
         for (int i = 50; i <= 54; i++) rocks.Add(AssetDatabase.LoadAssetAtPath<Mesh>("Assets/Level3/Meshes/Rock_" + i + ".asset"));
         for (int i = 0; i < 14; i++)
             Inst("Asteroid", rocks[rng.Next(rocks.Count)], new[] { L("Assets/Level3/Materials/Asteroid.mat") }, root,
-                 new Vector3(44f + (float)rng.NextDouble() * 30f, 24f + (float)rng.NextDouble() * 22f, 2f + (float)rng.NextDouble() * 36f), (float)rng.NextDouble() * 360f,
+                 new Vector3(44f + (float)rng.NextDouble() * 30f, 40f + (float)rng.NextDouble() * 22f, 10f + (float)rng.NextDouble() * 38f), (float)rng.NextDouble() * 360f,
                  Vector3.one * (0.8f + (float)rng.NextDouble() * 2.4f));
     }
 
@@ -220,17 +224,17 @@ public static class BuildMenu
         var red = Mat("OblakCrveni", new Color(0.8f, 0.07f, 0.05f), 0.1f, new Color(0.9f, 0.12f, 0.06f), 2400f);
         var black = Mat("OblakCrni", new Color(0.005f, 0.005f, 0.01f), 0.05f, Color.black, 0f);
         var star = Mat("Zvezda", Color.black, 0f, Color.white, 9000f);
-        float[,] r = { { 23f, 27f, 8f }, { 29f, 33f, 9f }, { 35f, 28f, 11f }, { 27f, 22f, 7f }, { 33f, 38f, 8f }, { 30f, 26f, 10f } };
+        float[,] r = { { 22f, 20f, 12f }, { 26f, 34f, 14f }, { 30f, 48f, 15f }, { 34f, 26f, 13f }, { 36f, 42f, 14f }, { 28f, 62f, 14f }, { 24f, 46f, 12f }, { 38f, 58f, 13f }, { 32f, 16f, 11f }, { 20f, 34f, 11f } };
         for (int i = 0; i < r.GetLength(0); i++) Blob("Crveni", parent, new Vector3(r[i, 0], r[i, 1], 62f), r[i, 2] * 2f, red);
-        float[,] b = { { 44f, 34f, 12f }, { 52f, 44f, 14f }, { 61f, 36f, 13f }, { 70f, 46f, 15f }, { 48f, 24f, 9f }, { 58f, 28f, 11f }, { 68f, 30f, 12f }, { 79f, 38f, 12f }, { 56f, 54f, 13f } };
+        float[,] b = { { 44f, 22f, 14f }, { 50f, 38f, 16f }, { 56f, 54f, 17f }, { 62f, 26f, 15f }, { 66f, 44f, 17f }, { 72f, 62f, 18f }, { 76f, 30f, 15f }, { 82f, 50f, 17f }, { 90f, 36f, 16f }, { 96f, 60f, 18f }, { 48f, 62f, 15f }, { 58f, 74f, 17f }, { 70f, 82f, 18f }, { 86f, 78f, 18f }, { 100f, 44f, 16f } };
         for (int i = 0; i < b.GetLength(0); i++) Blob("Crni", parent, new Vector3(b[i, 0], b[i, 1], 62f), b[i, 2] * 2f, black);
         var rng = new System.Random(6);
         var mb = new List<Vector3>();
-        for (int i = 0; i < 90; i++)
+        for (int i = 0; i < 160; i++)
         {
             var s = GameObject.CreatePrimitive(PrimitiveType.Cube); Object.DestroyImmediate(s.GetComponent<Collider>());
             s.name = "Zvezdica"; s.transform.SetParent(parent, false);
-            s.transform.position = new Vector3(42f + (float)rng.NextDouble() * 40f, 22f + (float)rng.NextDouble() * 34f, 38f);
+            s.transform.position = new Vector3(42f + (float)rng.NextDouble() * 60f, 22f + (float)rng.NextDouble() * 60f, 38f);
             s.transform.localScale = Vector3.one * (0.25f + (float)rng.NextDouble() * 0.35f);
             s.GetComponent<MeshRenderer>().sharedMaterial = star;
         }
@@ -314,3 +318,7 @@ public static class BuildMenu
         hd.SetIntensity(lumen, LightUnit.Lumen);
     }
 }
+
+
+
+
