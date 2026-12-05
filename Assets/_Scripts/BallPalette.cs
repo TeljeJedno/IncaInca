@@ -17,20 +17,15 @@ public static class BallPalette
 
     public static int Count => colors.Length;
 
-    /// <summary>[SHOWCASE] Special "colour" index of the bomb ball (dark body, fiery glow).</summary>
-    public const int Bomb = 99;
-
-    public static Color Get(int index) => index == Bomb ? new Color(0.03f, 0.03f, 0.03f) : colors[index];
+    public static Color Get(int index) => colors[index];
 
     public static void Apply(GameObject target, int index)
     {
-        Color c = Get(index);
-        Color body = c;
-        if (index == Bomb) c = new Color(1f, 0.35f, 0.05f) * 0.35f;   // black ball with a faint ember glow
+        Color c = colors[index];
         foreach (Renderer r in target.GetComponentsInChildren<Renderer>())
         {
             Material m = r.material;
-            m.color = body;
+            m.color = c;
             if (GlowNits > 0f && m.HasProperty("_EmissiveColor"))   // HDRP Lit: same-colored glow so balls pop
                 m.SetColor("_EmissiveColor", c * GlowNits);
         }

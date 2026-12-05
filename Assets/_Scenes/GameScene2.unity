@@ -220,7 +220,6 @@ GameObject:
   - component: {fileID: 10744800}
   - component: {fileID: 10744802}
   - component: {fileID: 10744801}
-  - component: {fileID: 10744803}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -299,28 +298,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 10744799}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &10744803
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 10744799}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &28894295
 GameObject:
@@ -502,7 +479,6 @@ GameObject:
   - component: {fileID: 63892152}
   - component: {fileID: 63892154}
   - component: {fileID: 63892153}
-  - component: {fileID: 63892155}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -581,28 +557,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 63892151}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &63892155
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 63892151}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &84456196
 GameObject:
@@ -795,7 +749,6 @@ GameObject:
   - component: {fileID: 109381897}
   - component: {fileID: 109381899}
   - component: {fileID: 109381898}
-  - component: {fileID: 109381900}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -875,28 +828,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 109381896}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &109381900
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 109381896}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &130821548
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,7 +839,6 @@ GameObject:
   - component: {fileID: 130821549}
   - component: {fileID: 130821551}
   - component: {fileID: 130821550}
-  - component: {fileID: 130821552}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -988,28 +918,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 130821548}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &130821552
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 130821548}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &144858683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1021,7 +929,6 @@ GameObject:
   - component: {fileID: 144858684}
   - component: {fileID: 144858686}
   - component: {fileID: 144858685}
-  - component: {fileID: 144858687}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -1101,28 +1008,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 144858683}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &144858687
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 144858683}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &166503058
 GameObject:
   m_ObjectHideFlags: 0
@@ -1134,7 +1019,6 @@ GameObject:
   - component: {fileID: 166503059}
   - component: {fileID: 166503061}
   - component: {fileID: 166503060}
-  - component: {fileID: 166503062}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -1214,28 +1098,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166503058}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &166503062
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 166503058}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &167741216
 GameObject:
   m_ObjectHideFlags: 0
@@ -1247,7 +1109,6 @@ GameObject:
   - component: {fileID: 167741217}
   - component: {fileID: 167741219}
   - component: {fileID: 167741218}
-  - component: {fileID: 167741220}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -1326,28 +1187,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 167741216}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &167741220
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 167741216}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &175438477
 GameObject:
@@ -1689,7 +1528,6 @@ GameObject:
   - component: {fileID: 184569711}
   - component: {fileID: 184569713}
   - component: {fileID: 184569712}
-  - component: {fileID: 184569714}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -1768,28 +1606,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 184569710}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &184569714
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 184569710}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &190800785
 GameObject:
@@ -2103,7 +1919,6 @@ GameObject:
   - component: {fileID: 216887759}
   - component: {fileID: 216887761}
   - component: {fileID: 216887760}
-  - component: {fileID: 216887762}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -2183,28 +1998,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 216887758}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &216887762
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 216887758}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &226336108
 GameObject:
   m_ObjectHideFlags: 0
@@ -2216,7 +2009,6 @@ GameObject:
   - component: {fileID: 226336109}
   - component: {fileID: 226336111}
   - component: {fileID: 226336110}
-  - component: {fileID: 226336112}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -2296,28 +2088,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 226336108}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &226336112
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 226336108}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &233834156
 GameObject:
   m_ObjectHideFlags: 0
@@ -2378,7 +2148,6 @@ GameObject:
   - component: {fileID: 248004438}
   - component: {fileID: 248004440}
   - component: {fileID: 248004439}
-  - component: {fileID: 248004441}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -2458,28 +2227,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 248004437}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &248004441
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 248004437}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &261574206
 GameObject:
   m_ObjectHideFlags: 0
@@ -2491,7 +2238,6 @@ GameObject:
   - component: {fileID: 261574207}
   - component: {fileID: 261574209}
   - component: {fileID: 261574208}
-  - component: {fileID: 261574210}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -2571,28 +2317,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 261574206}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &261574210
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 261574206}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &262894021
 GameObject:
   m_ObjectHideFlags: 0
@@ -2604,7 +2328,6 @@ GameObject:
   - component: {fileID: 262894022}
   - component: {fileID: 262894024}
   - component: {fileID: 262894023}
-  - component: {fileID: 262894025}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -2683,28 +2406,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 262894021}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &262894025
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 262894021}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &270424411
 GameObject:
@@ -2956,7 +2657,6 @@ GameObject:
   - component: {fileID: 271461089}
   - component: {fileID: 271461091}
   - component: {fileID: 271461090}
-  - component: {fileID: 271461092}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3036,28 +2736,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 271461088}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &271461092
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 271461088}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &272272929
 GameObject:
   m_ObjectHideFlags: 0
@@ -3069,7 +2747,6 @@ GameObject:
   - component: {fileID: 272272930}
   - component: {fileID: 272272932}
   - component: {fileID: 272272931}
-  - component: {fileID: 272272933}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3149,28 +2826,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 272272929}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &272272933
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 272272929}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &278717201
 GameObject:
   m_ObjectHideFlags: 0
@@ -3182,7 +2837,6 @@ GameObject:
   - component: {fileID: 278717202}
   - component: {fileID: 278717204}
   - component: {fileID: 278717203}
-  - component: {fileID: 278717205}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3262,28 +2916,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 278717201}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &278717205
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 278717201}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &280028190
 GameObject:
   m_ObjectHideFlags: 0
@@ -3295,7 +2927,6 @@ GameObject:
   - component: {fileID: 280028191}
   - component: {fileID: 280028193}
   - component: {fileID: 280028192}
-  - component: {fileID: 280028194}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3375,28 +3006,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 280028190}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &280028194
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 280028190}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &303913386
 GameObject:
   m_ObjectHideFlags: 0
@@ -3408,7 +3017,6 @@ GameObject:
   - component: {fileID: 303913387}
   - component: {fileID: 303913389}
   - component: {fileID: 303913388}
-  - component: {fileID: 303913390}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3487,28 +3095,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 303913386}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &303913390
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 303913386}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &306657811
 GameObject:
@@ -3611,7 +3197,6 @@ GameObject:
   - component: {fileID: 311824690}
   - component: {fileID: 311824692}
   - component: {fileID: 311824691}
-  - component: {fileID: 311824693}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3691,28 +3276,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 311824689}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &311824693
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 311824689}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &329820958
 GameObject:
   m_ObjectHideFlags: 0
@@ -3724,7 +3287,6 @@ GameObject:
   - component: {fileID: 329820959}
   - component: {fileID: 329820961}
   - component: {fileID: 329820960}
-  - component: {fileID: 329820962}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -3803,28 +3365,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 329820958}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &329820962
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 329820958}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &363515281
 GameObject:
@@ -3927,7 +3467,6 @@ GameObject:
   - component: {fileID: 364424864}
   - component: {fileID: 364424866}
   - component: {fileID: 364424865}
-  - component: {fileID: 364424867}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4007,28 +3546,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 364424863}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &364424867
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 364424863}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &368216344
 GameObject:
   m_ObjectHideFlags: 0
@@ -4040,7 +3557,6 @@ GameObject:
   - component: {fileID: 368216345}
   - component: {fileID: 368216347}
   - component: {fileID: 368216346}
-  - component: {fileID: 368216348}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4120,28 +3636,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 368216344}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &368216348
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 368216344}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &371641197
 GameObject:
   m_ObjectHideFlags: 0
@@ -4153,7 +3647,6 @@ GameObject:
   - component: {fileID: 371641198}
   - component: {fileID: 371641200}
   - component: {fileID: 371641199}
-  - component: {fileID: 371641201}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4233,28 +3726,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 371641197}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &371641201
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 371641197}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &375728486
 GameObject:
   m_ObjectHideFlags: 0
@@ -4266,7 +3737,6 @@ GameObject:
   - component: {fileID: 375728487}
   - component: {fileID: 375728489}
   - component: {fileID: 375728488}
-  - component: {fileID: 375728490}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4346,28 +3816,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 375728486}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &375728490
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 375728486}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &376800374
 GameObject:
   m_ObjectHideFlags: 0
@@ -4379,7 +3827,6 @@ GameObject:
   - component: {fileID: 376800375}
   - component: {fileID: 376800377}
   - component: {fileID: 376800376}
-  - component: {fileID: 376800378}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4459,28 +3906,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 376800374}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &376800378
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 376800374}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &379893415
 GameObject:
   m_ObjectHideFlags: 0
@@ -4492,7 +3917,6 @@ GameObject:
   - component: {fileID: 379893416}
   - component: {fileID: 379893418}
   - component: {fileID: 379893417}
-  - component: {fileID: 379893419}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4572,28 +3996,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 379893415}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &379893419
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 379893415}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &388632510
 GameObject:
   m_ObjectHideFlags: 0
@@ -4605,7 +4007,6 @@ GameObject:
   - component: {fileID: 388632511}
   - component: {fileID: 388632513}
   - component: {fileID: 388632512}
-  - component: {fileID: 388632514}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -4684,28 +4085,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 388632510}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &388632514
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 388632510}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &389735534
 GameObject:
@@ -6139,7 +5518,6 @@ GameObject:
   - component: {fileID: 389985972}
   - component: {fileID: 389985974}
   - component: {fileID: 389985973}
-  - component: {fileID: 389985975}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -6219,28 +5597,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 389985971}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &389985975
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 389985971}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &395117549
 GameObject:
   m_ObjectHideFlags: 0
@@ -6252,7 +5608,6 @@ GameObject:
   - component: {fileID: 395117550}
   - component: {fileID: 395117552}
   - component: {fileID: 395117551}
-  - component: {fileID: 395117553}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -6332,28 +5687,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 395117549}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &395117553
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 395117549}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &403842332
 GameObject:
   m_ObjectHideFlags: 0
@@ -6426,7 +5759,6 @@ GameObject:
   - component: {fileID: 408911974}
   - component: {fileID: 408911976}
   - component: {fileID: 408911975}
-  - component: {fileID: 408911977}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -6505,28 +5837,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 408911973}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &408911977
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 408911973}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &410045143
 GameObject:
@@ -6629,7 +5939,6 @@ GameObject:
   - component: {fileID: 413608009}
   - component: {fileID: 413608011}
   - component: {fileID: 413608010}
-  - component: {fileID: 413608012}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -6709,28 +6018,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 413608008}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &413608012
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 413608008}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &418892190
 GameObject:
   m_ObjectHideFlags: 0
@@ -6742,7 +6029,6 @@ GameObject:
   - component: {fileID: 418892191}
   - component: {fileID: 418892193}
   - component: {fileID: 418892192}
-  - component: {fileID: 418892194}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -6821,28 +6107,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 418892190}
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &418892194
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 418892190}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &419139159
 GameObject:
@@ -7035,7 +6299,6 @@ GameObject:
   - component: {fileID: 426581477}
   - component: {fileID: 426581479}
   - component: {fileID: 426581478}
-  - component: {fileID: 426581480}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -7114,28 +6377,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 426581476}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &426581480
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 426581476}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &433491651
 GameObject:
@@ -7328,7 +6569,6 @@ GameObject:
   - component: {fileID: 440245147}
   - component: {fileID: 440245149}
   - component: {fileID: 440245148}
-  - component: {fileID: 440245150}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -7407,28 +6647,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 440245146}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &440245150
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 440245146}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &441048608
 GameObject:
@@ -7531,7 +6749,6 @@ GameObject:
   - component: {fileID: 441663829}
   - component: {fileID: 441663831}
   - component: {fileID: 441663830}
-  - component: {fileID: 441663832}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -7611,28 +6828,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 441663828}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &441663832
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 441663828}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &451262688
 GameObject:
   m_ObjectHideFlags: 0
@@ -7644,7 +6839,6 @@ GameObject:
   - component: {fileID: 451262689}
   - component: {fileID: 451262691}
   - component: {fileID: 451262690}
-  - component: {fileID: 451262692}
   m_Layer: 0
   m_Name: Platform
   m_TagString: Untagged
@@ -7724,28 +6918,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 451262688}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &451262692
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 451262688}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &452781125
 GameObject:
   m_ObjectHideFlags: 0
@@ -7757,7 +6929,6 @@ GameObject:
   - component: {fileID: 452781126}
   - component: {fileID: 452781128}
   - component: {fileID: 452781127}
-  - component: {fileID: 452781129}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -7837,28 +7008,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 452781125}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &452781129
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 452781125}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &478845792
 GameObject:
   m_ObjectHideFlags: 0
@@ -7870,7 +7019,6 @@ GameObject:
   - component: {fileID: 478845793}
   - component: {fileID: 478845795}
   - component: {fileID: 478845794}
-  - component: {fileID: 478845796}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -7950,28 +7098,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 478845792}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &478845796
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 478845792}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &479496611
 GameObject:
   m_ObjectHideFlags: 0
@@ -7983,7 +7109,6 @@ GameObject:
   - component: {fileID: 479496612}
   - component: {fileID: 479496614}
   - component: {fileID: 479496613}
-  - component: {fileID: 479496615}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8063,28 +7188,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 479496611}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &479496615
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 479496611}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &482744462
 GameObject:
   m_ObjectHideFlags: 0
@@ -8096,7 +7199,6 @@ GameObject:
   - component: {fileID: 482744463}
   - component: {fileID: 482744465}
   - component: {fileID: 482744464}
-  - component: {fileID: 482744466}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8176,28 +7278,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 482744462}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &482744466
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 482744462}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &493155613
 GameObject:
   m_ObjectHideFlags: 0
@@ -8209,7 +7289,6 @@ GameObject:
   - component: {fileID: 493155614}
   - component: {fileID: 493155616}
   - component: {fileID: 493155615}
-  - component: {fileID: 493155617}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8288,28 +7367,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 493155613}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &493155617
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 493155613}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &496265553
 GameObject:
@@ -8630,7 +7687,6 @@ GameObject:
   - component: {fileID: 546456968}
   - component: {fileID: 546456970}
   - component: {fileID: 546456969}
-  - component: {fileID: 546456971}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8710,28 +7766,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 546456967}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &546456971
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 546456967}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &557599034
 GameObject:
   m_ObjectHideFlags: 0
@@ -8743,7 +7777,6 @@ GameObject:
   - component: {fileID: 557599035}
   - component: {fileID: 557599037}
   - component: {fileID: 557599036}
-  - component: {fileID: 557599038}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8823,28 +7856,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 557599034}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &557599038
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 557599034}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &558424493
 GameObject:
   m_ObjectHideFlags: 0
@@ -8856,7 +7867,6 @@ GameObject:
   - component: {fileID: 558424494}
   - component: {fileID: 558424496}
   - component: {fileID: 558424495}
-  - component: {fileID: 558424497}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -8936,28 +7946,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 558424493}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &558424497
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 558424493}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &565382443
 GameObject:
   m_ObjectHideFlags: 0
@@ -8969,7 +7957,6 @@ GameObject:
   - component: {fileID: 565382444}
   - component: {fileID: 565382446}
   - component: {fileID: 565382445}
-  - component: {fileID: 565382447}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -9048,28 +8035,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 565382443}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &565382447
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 565382443}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &577291652
 GameObject:
@@ -9151,7 +8116,6 @@ GameObject:
   - component: {fileID: 580772221}
   - component: {fileID: 580772223}
   - component: {fileID: 580772222}
-  - component: {fileID: 580772224}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -9230,28 +8194,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 580772220}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &580772224
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 580772220}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &580872422
 GameObject:
@@ -9354,7 +8296,6 @@ GameObject:
   - component: {fileID: 584113567}
   - component: {fileID: 584113569}
   - component: {fileID: 584113568}
-  - component: {fileID: 584113570}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -9433,28 +8374,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 584113566}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &584113570
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 584113566}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &598190437
 GameObject:
@@ -11175,7 +10094,6 @@ GameObject:
   - component: {fileID: 616971106}
   - component: {fileID: 616971108}
   - component: {fileID: 616971107}
-  - component: {fileID: 616971109}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -11254,28 +10172,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 616971105}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &616971109
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 616971105}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &651430508
 GameObject:
@@ -11378,7 +10274,6 @@ GameObject:
   - component: {fileID: 652672511}
   - component: {fileID: 652672513}
   - component: {fileID: 652672512}
-  - component: {fileID: 652672514}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -11458,28 +10353,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 652672510}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &652672514
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652672510}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &678013266
 GameObject:
   m_ObjectHideFlags: 0
@@ -11491,7 +10364,6 @@ GameObject:
   - component: {fileID: 678013267}
   - component: {fileID: 678013269}
   - component: {fileID: 678013268}
-  - component: {fileID: 678013270}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -11571,28 +10443,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 678013266}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &678013270
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 678013266}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &694824038
 GameObject:
   m_ObjectHideFlags: 0
@@ -11604,7 +10454,6 @@ GameObject:
   - component: {fileID: 694824039}
   - component: {fileID: 694824041}
   - component: {fileID: 694824040}
-  - component: {fileID: 694824042}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -11683,28 +10532,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 694824038}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &694824042
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 694824038}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &700966663
 GameObject:
@@ -11807,7 +10634,6 @@ GameObject:
   - component: {fileID: 704308250}
   - component: {fileID: 704308252}
   - component: {fileID: 704308251}
-  - component: {fileID: 704308253}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -11886,28 +10712,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 704308249}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &704308253
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 704308249}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &716628390
 GameObject:
@@ -12043,7 +10847,7 @@ MonoBehaviour:
   maxPitch: 89
   projectilePrefab: {fileID: 2725889149156630452, guid: 6309422e55cab64489887fc0394e5e15, type: 3}
   firePoint: {fileID: 213801173}
-  projectileSpeed: 32
+  projectileSpeed: 20
   projectileLifetime: 3
   projectileRadius: 0.29
   targetManagement: {fileID: 1611494155}
@@ -12066,7 +10870,6 @@ GameObject:
   - component: {fileID: 721676665}
   - component: {fileID: 721676667}
   - component: {fileID: 721676666}
-  - component: {fileID: 721676668}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12146,28 +10949,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 721676664}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &721676668
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 721676664}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &722866725
 GameObject:
   m_ObjectHideFlags: 0
@@ -12179,7 +10960,6 @@ GameObject:
   - component: {fileID: 722866726}
   - component: {fileID: 722866728}
   - component: {fileID: 722866727}
-  - component: {fileID: 722866729}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12258,28 +11038,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 722866725}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &722866729
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 722866725}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &725250967
 GameObject:
@@ -12531,7 +11289,6 @@ GameObject:
   - component: {fileID: 737637096}
   - component: {fileID: 737637098}
   - component: {fileID: 737637097}
-  - component: {fileID: 737637099}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12611,28 +11368,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 737637095}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &737637099
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 737637095}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &738120855
 GameObject:
   m_ObjectHideFlags: 0
@@ -12644,7 +11379,6 @@ GameObject:
   - component: {fileID: 738120856}
   - component: {fileID: 738120858}
   - component: {fileID: 738120857}
-  - component: {fileID: 738120859}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12724,28 +11458,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 738120855}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &738120859
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 738120855}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &751488773
 GameObject:
   m_ObjectHideFlags: 0
@@ -12757,7 +11469,6 @@ GameObject:
   - component: {fileID: 751488774}
   - component: {fileID: 751488776}
   - component: {fileID: 751488775}
-  - component: {fileID: 751488777}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12837,28 +11548,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 751488773}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &751488777
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 751488773}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &755037110
 GameObject:
   m_ObjectHideFlags: 0
@@ -12870,7 +11559,6 @@ GameObject:
   - component: {fileID: 755037111}
   - component: {fileID: 755037113}
   - component: {fileID: 755037112}
-  - component: {fileID: 755037114}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -12949,28 +11637,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 755037110}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &755037114
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 755037110}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &774054489
 GameObject:
@@ -13163,7 +11829,6 @@ GameObject:
   - component: {fileID: 782109262}
   - component: {fileID: 782109264}
   - component: {fileID: 782109263}
-  - component: {fileID: 782109265}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13243,28 +11908,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 782109261}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &782109265
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 782109261}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &783842014
 GameObject:
   m_ObjectHideFlags: 0
@@ -13276,7 +11919,6 @@ GameObject:
   - component: {fileID: 783842015}
   - component: {fileID: 783842017}
   - component: {fileID: 783842016}
-  - component: {fileID: 783842018}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13356,28 +11998,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 783842014}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &783842018
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 783842014}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &785047213
 GameObject:
   m_ObjectHideFlags: 0
@@ -13389,7 +12009,6 @@ GameObject:
   - component: {fileID: 785047214}
   - component: {fileID: 785047216}
   - component: {fileID: 785047215}
-  - component: {fileID: 785047217}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13469,28 +12088,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 785047213}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &785047217
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 785047213}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &785921804
 GameObject:
   m_ObjectHideFlags: 0
@@ -13502,7 +12099,6 @@ GameObject:
   - component: {fileID: 785921805}
   - component: {fileID: 785921807}
   - component: {fileID: 785921806}
-  - component: {fileID: 785921808}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13582,28 +12178,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 785921804}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &785921808
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 785921804}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &790422012
 GameObject:
   m_ObjectHideFlags: 0
@@ -13615,7 +12189,6 @@ GameObject:
   - component: {fileID: 790422013}
   - component: {fileID: 790422015}
   - component: {fileID: 790422014}
-  - component: {fileID: 790422016}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13695,28 +12268,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 790422012}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &790422016
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 790422012}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &794331586
 GameObject:
   m_ObjectHideFlags: 0
@@ -13728,7 +12279,6 @@ GameObject:
   - component: {fileID: 794331587}
   - component: {fileID: 794331589}
   - component: {fileID: 794331588}
-  - component: {fileID: 794331590}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -13807,28 +12357,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 794331586}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &794331590
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 794331586}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &794860646
 GameObject:
@@ -13992,7 +12520,6 @@ GameObject:
   - component: {fileID: 803403732}
   - component: {fileID: 803403734}
   - component: {fileID: 803403733}
-  - component: {fileID: 803403735}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14072,28 +12599,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 803403731}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &803403735
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 803403731}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &812580812
 GameObject:
   m_ObjectHideFlags: 0
@@ -14105,7 +12610,6 @@ GameObject:
   - component: {fileID: 812580813}
   - component: {fileID: 812580815}
   - component: {fileID: 812580814}
-  - component: {fileID: 812580816}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14185,28 +12689,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 812580812}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &812580816
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 812580812}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &815747378
 GameObject:
   m_ObjectHideFlags: 0
@@ -14218,7 +12700,6 @@ GameObject:
   - component: {fileID: 815747379}
   - component: {fileID: 815747381}
   - component: {fileID: 815747380}
-  - component: {fileID: 815747382}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14297,28 +12778,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 815747378}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &815747382
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 815747378}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &820087100
 GameObject:
@@ -14691,7 +13150,6 @@ GameObject:
   - component: {fileID: 844022279}
   - component: {fileID: 844022281}
   - component: {fileID: 844022280}
-  - component: {fileID: 844022282}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14771,28 +13229,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 844022278}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &844022282
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 844022278}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &845947979
 GameObject:
   m_ObjectHideFlags: 0
@@ -14804,7 +13240,6 @@ GameObject:
   - component: {fileID: 845947980}
   - component: {fileID: 845947982}
   - component: {fileID: 845947981}
-  - component: {fileID: 845947983}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14884,28 +13319,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 845947979}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &845947983
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 845947979}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &851360741
 GameObject:
   m_ObjectHideFlags: 0
@@ -14917,7 +13330,6 @@ GameObject:
   - component: {fileID: 851360742}
   - component: {fileID: 851360744}
   - component: {fileID: 851360743}
-  - component: {fileID: 851360745}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -14997,28 +13409,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851360741}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &851360745
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 851360741}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &855453322
 GameObject:
   m_ObjectHideFlags: 0
@@ -15030,7 +13420,6 @@ GameObject:
   - component: {fileID: 855453323}
   - component: {fileID: 855453325}
   - component: {fileID: 855453324}
-  - component: {fileID: 855453326}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -15110,28 +13499,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 855453322}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &855453326
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 855453322}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &865760737
 GameObject:
   m_ObjectHideFlags: 0
@@ -15143,7 +13510,6 @@ GameObject:
   - component: {fileID: 865760738}
   - component: {fileID: 865760740}
   - component: {fileID: 865760739}
-  - component: {fileID: 865760741}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -15223,28 +13589,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 865760737}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &865760741
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 865760737}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &873212001
 GameObject:
   m_ObjectHideFlags: 0
@@ -15256,7 +13600,6 @@ GameObject:
   - component: {fileID: 873212002}
   - component: {fileID: 873212004}
   - component: {fileID: 873212003}
-  - component: {fileID: 873212005}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -15336,28 +13679,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 873212001}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &873212005
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 873212001}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &890928502
 GameObject:
   m_ObjectHideFlags: 0
@@ -15369,7 +13690,6 @@ GameObject:
   - component: {fileID: 890928503}
   - component: {fileID: 890928505}
   - component: {fileID: 890928504}
-  - component: {fileID: 890928506}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -15448,28 +13768,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 890928502}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &890928506
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 890928502}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &901388383
 GameObject:
@@ -15811,7 +14109,6 @@ GameObject:
   - component: {fileID: 908416666}
   - component: {fileID: 908416668}
   - component: {fileID: 908416667}
-  - component: {fileID: 908416669}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -15890,28 +14187,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 908416665}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &908416669
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 908416665}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &913370626
 GameObject:
@@ -16105,7 +14380,6 @@ GameObject:
   - component: {fileID: 926063873}
   - component: {fileID: 926063875}
   - component: {fileID: 926063874}
-  - component: {fileID: 926063876}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -16184,28 +14458,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 926063872}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &926063876
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 926063872}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &945526742
 GameObject:
@@ -16623,7 +14875,6 @@ GameObject:
   - component: {fileID: 950159510}
   - component: {fileID: 950159512}
   - component: {fileID: 950159511}
-  - component: {fileID: 950159513}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -16702,28 +14953,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 950159509}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &950159513
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 950159509}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &950533435
 GameObject:
@@ -16826,7 +15055,6 @@ GameObject:
   - component: {fileID: 950795932}
   - component: {fileID: 950795934}
   - component: {fileID: 950795933}
-  - component: {fileID: 950795935}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -16906,28 +15134,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 950795931}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &950795935
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 950795931}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &950943058
 GameObject:
   m_ObjectHideFlags: 0
@@ -16939,7 +15145,6 @@ GameObject:
   - component: {fileID: 950943059}
   - component: {fileID: 950943061}
   - component: {fileID: 950943060}
-  - component: {fileID: 950943062}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17019,28 +15224,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 950943058}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &950943062
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 950943058}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &954010154
 GameObject:
   m_ObjectHideFlags: 0
@@ -17052,7 +15235,6 @@ GameObject:
   - component: {fileID: 954010155}
   - component: {fileID: 954010157}
   - component: {fileID: 954010156}
-  - component: {fileID: 954010158}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17132,28 +15314,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 954010154}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &954010158
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 954010154}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &955749113
 GameObject:
   m_ObjectHideFlags: 0
@@ -17165,7 +15325,6 @@ GameObject:
   - component: {fileID: 955749114}
   - component: {fileID: 955749116}
   - component: {fileID: 955749115}
-  - component: {fileID: 955749117}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17245,28 +15404,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 955749113}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &955749117
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 955749113}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &955969945
 GameObject:
   m_ObjectHideFlags: 0
@@ -17278,7 +15415,6 @@ GameObject:
   - component: {fileID: 955969946}
   - component: {fileID: 955969948}
   - component: {fileID: 955969947}
-  - component: {fileID: 955969949}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17358,28 +15494,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 955969945}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &955969949
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 955969945}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &956675320
 GameObject:
   m_ObjectHideFlags: 0
@@ -17391,7 +15505,6 @@ GameObject:
   - component: {fileID: 956675321}
   - component: {fileID: 956675323}
   - component: {fileID: 956675322}
-  - component: {fileID: 956675324}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17470,28 +15583,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 956675320}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &956675324
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 956675320}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &959796339
 GameObject:
@@ -17684,7 +15775,6 @@ GameObject:
   - component: {fileID: 1023799171}
   - component: {fileID: 1023799173}
   - component: {fileID: 1023799172}
-  - component: {fileID: 1023799174}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -17763,28 +15853,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1023799170}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1023799174
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1023799170}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1023843821
 GameObject:
@@ -17977,7 +16045,6 @@ GameObject:
   - component: {fileID: 1045034121}
   - component: {fileID: 1045034123}
   - component: {fileID: 1045034122}
-  - component: {fileID: 1045034124}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -18056,28 +16123,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1045034120}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1045034124
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1045034120}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1049001174
 GameObject:
@@ -18174,7 +16219,6 @@ GameObject:
   - component: {fileID: 1054948713}
   - component: {fileID: 1054948715}
   - component: {fileID: 1054948714}
-  - component: {fileID: 1054948716}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -18253,28 +16297,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1054948712}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1054948716
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1054948712}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1056460578
 GameObject:
@@ -18391,7 +16413,6 @@ GameObject:
   - component: {fileID: 1060309769}
   - component: {fileID: 1060309771}
   - component: {fileID: 1060309770}
-  - component: {fileID: 1060309772}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -18471,28 +16492,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1060309768}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1060309772
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1060309768}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1069561380
 GameObject:
   m_ObjectHideFlags: 0
@@ -18504,7 +16503,6 @@ GameObject:
   - component: {fileID: 1069561381}
   - component: {fileID: 1069561383}
   - component: {fileID: 1069561382}
-  - component: {fileID: 1069561384}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -18584,28 +16582,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1069561380}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1069561384
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1069561380}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1092883754
 GameObject:
   m_ObjectHideFlags: 0
@@ -18617,7 +16593,6 @@ GameObject:
   - component: {fileID: 1092883755}
   - component: {fileID: 1092883757}
   - component: {fileID: 1092883756}
-  - component: {fileID: 1092883758}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -18696,28 +16671,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1092883754}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1092883758
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1092883754}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1101647741
 GameObject:
@@ -19208,7 +17161,6 @@ GameObject:
   - component: {fileID: 1119156138}
   - component: {fileID: 1119156140}
   - component: {fileID: 1119156139}
-  - component: {fileID: 1119156141}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -19287,28 +17239,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1119156137}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1119156141
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1119156137}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1128769233
 GameObject:
@@ -19411,7 +17341,6 @@ GameObject:
   - component: {fileID: 1134036276}
   - component: {fileID: 1134036278}
   - component: {fileID: 1134036277}
-  - component: {fileID: 1134036279}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -19490,28 +17419,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1134036275}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1134036279
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1134036275}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1134845069
 GameObject:
@@ -20161,7 +18068,6 @@ GameObject:
   - component: {fileID: 1164212825}
   - component: {fileID: 1164212827}
   - component: {fileID: 1164212826}
-  - component: {fileID: 1164212828}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -20240,28 +18146,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1164212824}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1164212828
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1164212824}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1166285247
 GameObject:
@@ -20364,7 +18248,6 @@ GameObject:
   - component: {fileID: 1171079221}
   - component: {fileID: 1171079223}
   - component: {fileID: 1171079222}
-  - component: {fileID: 1171079224}
   m_Layer: 0
   m_Name: Ground
   m_TagString: Untagged
@@ -20444,28 +18327,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1171079220}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &1171079224
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1171079220}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1172600625
 GameObject:
   m_ObjectHideFlags: 0
@@ -20477,7 +18338,6 @@ GameObject:
   - component: {fileID: 1172600626}
   - component: {fileID: 1172600628}
   - component: {fileID: 1172600627}
-  - component: {fileID: 1172600629}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -20557,28 +18417,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1172600625}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1172600629
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1172600625}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1177912691
 GameObject:
   m_ObjectHideFlags: 0
@@ -20590,7 +18428,6 @@ GameObject:
   - component: {fileID: 1177912692}
   - component: {fileID: 1177912694}
   - component: {fileID: 1177912693}
-  - component: {fileID: 1177912695}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -20669,28 +18506,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1177912691}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1177912695
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1177912691}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1182928477
 GameObject:
@@ -21406,7 +19221,6 @@ GameObject:
   - component: {fileID: 1202930537}
   - component: {fileID: 1202930539}
   - component: {fileID: 1202930538}
-  - component: {fileID: 1202930540}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -21486,28 +19300,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1202930536}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1202930540
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1202930536}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1206290165
 GameObject:
   m_ObjectHideFlags: 0
@@ -21519,7 +19311,6 @@ GameObject:
   - component: {fileID: 1206290166}
   - component: {fileID: 1206290168}
   - component: {fileID: 1206290167}
-  - component: {fileID: 1206290169}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -21599,28 +19390,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1206290165}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1206290169
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1206290165}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1210359202
 GameObject:
   m_ObjectHideFlags: 0
@@ -21632,7 +19401,6 @@ GameObject:
   - component: {fileID: 1210359203}
   - component: {fileID: 1210359205}
   - component: {fileID: 1210359204}
-  - component: {fileID: 1210359206}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -21711,28 +19479,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1210359202}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1210359206
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1210359202}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1211420961
 GameObject:
@@ -21835,7 +19581,6 @@ GameObject:
   - component: {fileID: 1214114590}
   - component: {fileID: 1214114592}
   - component: {fileID: 1214114591}
-  - component: {fileID: 1214114593}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -21915,28 +19660,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1214114589}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1214114593
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1214114589}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1223336076
 GameObject:
   m_ObjectHideFlags: 0
@@ -21948,7 +19671,6 @@ GameObject:
   - component: {fileID: 1223336077}
   - component: {fileID: 1223336079}
   - component: {fileID: 1223336078}
-  - component: {fileID: 1223336080}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -22028,28 +19750,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1223336076}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &1223336080
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1223336076}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1238494838
 GameObject:
   m_ObjectHideFlags: 0
@@ -22061,7 +19761,6 @@ GameObject:
   - component: {fileID: 1238494839}
   - component: {fileID: 1238494841}
   - component: {fileID: 1238494840}
-  - component: {fileID: 1238494842}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -22141,28 +19840,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1238494838}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1238494842
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1238494838}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1244048419
 GameObject:
   m_ObjectHideFlags: 0
@@ -22174,7 +19851,6 @@ GameObject:
   - component: {fileID: 1244048420}
   - component: {fileID: 1244048422}
   - component: {fileID: 1244048421}
-  - component: {fileID: 1244048423}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -22253,28 +19929,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1244048419}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1244048423
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1244048419}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1248778743
 GameObject:
@@ -22377,7 +20031,6 @@ GameObject:
   - component: {fileID: 1262980162}
   - component: {fileID: 1262980164}
   - component: {fileID: 1262980163}
-  - component: {fileID: 1262980165}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -22456,28 +20109,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1262980161}
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &1262980165
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1262980161}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1271128477
 GameObject:
@@ -22819,7 +20450,6 @@ GameObject:
   - component: {fileID: 1274007247}
   - component: {fileID: 1274007249}
   - component: {fileID: 1274007248}
-  - component: {fileID: 1274007250}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -22899,28 +20529,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1274007246}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1274007250
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1274007246}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1288367276
 GameObject:
   m_ObjectHideFlags: 0
@@ -22932,7 +20540,6 @@ GameObject:
   - component: {fileID: 1288367277}
   - component: {fileID: 1288367279}
   - component: {fileID: 1288367278}
-  - component: {fileID: 1288367280}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -23011,28 +20618,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1288367276}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1288367280
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1288367276}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1292003696
 GameObject:
@@ -23135,7 +20720,6 @@ GameObject:
   - component: {fileID: 1298750058}
   - component: {fileID: 1298750060}
   - component: {fileID: 1298750059}
-  - component: {fileID: 1298750061}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -23214,28 +20798,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1298750057}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1298750061
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1298750057}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1308798977
 GameObject:
@@ -23338,7 +20900,6 @@ GameObject:
   - component: {fileID: 1334497723}
   - component: {fileID: 1334497725}
   - component: {fileID: 1334497724}
-  - component: {fileID: 1334497726}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -23418,28 +20979,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1334497722}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1334497726
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1334497722}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1335760633
 GameObject:
   m_ObjectHideFlags: 0
@@ -23451,7 +20990,6 @@ GameObject:
   - component: {fileID: 1335760634}
   - component: {fileID: 1335760636}
   - component: {fileID: 1335760635}
-  - component: {fileID: 1335760637}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -23530,28 +21068,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1335760633}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1335760637
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1335760633}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1339055710
 GameObject:
@@ -23969,7 +21485,6 @@ GameObject:
   - component: {fileID: 1348083280}
   - component: {fileID: 1348083282}
   - component: {fileID: 1348083281}
-  - component: {fileID: 1348083283}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -24048,28 +21563,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1348083279}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1348083283
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1348083279}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1350691407
 GameObject:
@@ -24247,7 +21740,6 @@ GameObject:
   - component: {fileID: 1358604857}
   - component: {fileID: 1358604859}
   - component: {fileID: 1358604858}
-  - component: {fileID: 1358604860}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -24326,28 +21818,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1358604856}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1358604860
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1358604856}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1377518999
 GameObject:
@@ -24599,7 +22069,6 @@ GameObject:
   - component: {fileID: 1389065489}
   - component: {fileID: 1389065491}
   - component: {fileID: 1389065490}
-  - component: {fileID: 1389065492}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -24678,28 +22147,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1389065488}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1389065492
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1389065488}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1390170174
 GameObject:
@@ -24802,7 +22249,6 @@ GameObject:
   - component: {fileID: 1409698349}
   - component: {fileID: 1409698351}
   - component: {fileID: 1409698350}
-  - component: {fileID: 1409698352}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -24882,28 +22328,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1409698348}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1409698352
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1409698348}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1417697466
 GameObject:
   m_ObjectHideFlags: 0
@@ -24915,7 +22339,6 @@ GameObject:
   - component: {fileID: 1417697467}
   - component: {fileID: 1417697469}
   - component: {fileID: 1417697468}
-  - component: {fileID: 1417697470}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -24994,28 +22417,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1417697466}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1417697470
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1417697466}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1424142318
 GameObject:
@@ -25297,7 +22698,6 @@ GameObject:
   - component: {fileID: 1429971324}
   - component: {fileID: 1429971326}
   - component: {fileID: 1429971325}
-  - component: {fileID: 1429971327}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -25376,28 +22776,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1429971323}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1429971327
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1429971323}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1443591169
 GameObject:
@@ -25727,7 +23105,6 @@ GameObject:
   - component: {fileID: 1459013930}
   - component: {fileID: 1459013932}
   - component: {fileID: 1459013931}
-  - component: {fileID: 1459013933}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -25806,28 +23183,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1459013929}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1459013933
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1459013929}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1459444417
 GameObject:
@@ -25930,7 +23285,6 @@ GameObject:
   - component: {fileID: 1486365033}
   - component: {fileID: 1486365035}
   - component: {fileID: 1486365034}
-  - component: {fileID: 1486365036}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26010,28 +23364,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1486365032}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1486365036
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1486365032}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1499840189
 GameObject:
   m_ObjectHideFlags: 0
@@ -26043,7 +23375,6 @@ GameObject:
   - component: {fileID: 1499840190}
   - component: {fileID: 1499840192}
   - component: {fileID: 1499840191}
-  - component: {fileID: 1499840193}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26122,28 +23453,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1499840189}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1499840193
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1499840189}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1504340422
 GameObject:
@@ -26246,7 +23555,6 @@ GameObject:
   - component: {fileID: 1506103036}
   - component: {fileID: 1506103038}
   - component: {fileID: 1506103037}
-  - component: {fileID: 1506103039}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26325,28 +23633,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1506103035}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1506103039
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1506103035}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1511852204
 GameObject:
@@ -26449,7 +23735,6 @@ GameObject:
   - component: {fileID: 1512166305}
   - component: {fileID: 1512166307}
   - component: {fileID: 1512166306}
-  - component: {fileID: 1512166308}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26529,28 +23814,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1512166304}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1512166308
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1512166304}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1518437917
 GameObject:
   m_ObjectHideFlags: 0
@@ -26562,7 +23825,6 @@ GameObject:
   - component: {fileID: 1518437918}
   - component: {fileID: 1518437920}
   - component: {fileID: 1518437919}
-  - component: {fileID: 1518437921}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26642,28 +23904,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1518437917}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1518437921
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1518437917}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1524015050
 GameObject:
   m_ObjectHideFlags: 0
@@ -26675,7 +23915,6 @@ GameObject:
   - component: {fileID: 1524015051}
   - component: {fileID: 1524015053}
   - component: {fileID: 1524015052}
-  - component: {fileID: 1524015054}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26754,28 +23993,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1524015050}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1524015054
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1524015050}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1527761817
 GameObject:
@@ -26878,7 +24095,6 @@ GameObject:
   - component: {fileID: 1530477337}
   - component: {fileID: 1530477339}
   - component: {fileID: 1530477338}
-  - component: {fileID: 1530477340}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -26957,28 +24173,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1530477336}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1530477340
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1530477336}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1530676861
 GameObject:
@@ -27261,7 +24455,6 @@ GameObject:
   - component: {fileID: 1545519580}
   - component: {fileID: 1545519582}
   - component: {fileID: 1545519581}
-  - component: {fileID: 1545519583}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -27340,28 +24533,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1545519579}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1545519583
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1545519579}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1551573436
 GameObject:
@@ -27703,7 +24874,6 @@ GameObject:
   - component: {fileID: 1566658103}
   - component: {fileID: 1566658105}
   - component: {fileID: 1566658104}
-  - component: {fileID: 1566658106}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -27783,28 +24953,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1566658102}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1566658106
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1566658102}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1572659269
 GameObject:
   m_ObjectHideFlags: 0
@@ -27816,7 +24964,6 @@ GameObject:
   - component: {fileID: 1572659270}
   - component: {fileID: 1572659272}
   - component: {fileID: 1572659271}
-  - component: {fileID: 1572659273}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -27895,28 +25042,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1572659269}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1572659273
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1572659269}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1588897213
 GameObject:
@@ -29128,7 +26253,6 @@ GameObject:
   - component: {fileID: 1618416105}
   - component: {fileID: 1618416107}
   - component: {fileID: 1618416106}
-  - component: {fileID: 1618416108}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -29207,28 +26331,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1618416104}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1618416108
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1618416104}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1621998695
 GameObject:
@@ -29331,7 +26433,6 @@ GameObject:
   - component: {fileID: 1630541974}
   - component: {fileID: 1630541976}
   - component: {fileID: 1630541975}
-  - component: {fileID: 1630541977}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -29411,28 +26512,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1630541973}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &1630541977
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1630541973}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1631029432
 GameObject:
   m_ObjectHideFlags: 0
@@ -29444,7 +26523,6 @@ GameObject:
   - component: {fileID: 1631029433}
   - component: {fileID: 1631029435}
   - component: {fileID: 1631029434}
-  - component: {fileID: 1631029436}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -29523,28 +26601,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1631029432}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1631029436
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1631029432}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1643785286
 GameObject:
@@ -29647,7 +26703,6 @@ GameObject:
   - component: {fileID: 1674382498}
   - component: {fileID: 1674382500}
   - component: {fileID: 1674382499}
-  - component: {fileID: 1674382501}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -29727,28 +26782,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1674382497}
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1674382501
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1674382497}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!1 &1678981065
 GameObject:
   m_ObjectHideFlags: 0
@@ -29760,7 +26793,6 @@ GameObject:
   - component: {fileID: 1678981066}
   - component: {fileID: 1678981068}
   - component: {fileID: 1678981067}
-  - component: {fileID: 1678981069}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -29839,28 +26871,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1678981065}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1678981069
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1678981065}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1688261085
 GameObject:
@@ -30351,7 +27361,6 @@ GameObject:
   - component: {fileID: 1703369427}
   - component: {fileID: 1703369429}
   - component: {fileID: 1703369428}
-  - component: {fileID: 1703369430}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -30430,28 +27439,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1703369426}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1703369430
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1703369426}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1705581116
 GameObject:
@@ -30720,7 +27707,6 @@ GameObject:
   - component: {fileID: 1721060652}
   - component: {fileID: 1721060654}
   - component: {fileID: 1721060653}
-  - component: {fileID: 1721060655}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -30799,28 +27785,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1721060651}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1721060655
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1721060651}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1723499051
 GameObject:
@@ -31013,7 +27977,6 @@ GameObject:
   - component: {fileID: 1743372728}
   - component: {fileID: 1743372730}
   - component: {fileID: 1743372729}
-  - component: {fileID: 1743372731}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -31093,28 +28056,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1743372727}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1743372731
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1743372727}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1755289443
 GameObject:
   m_ObjectHideFlags: 0
@@ -31126,7 +28067,6 @@ GameObject:
   - component: {fileID: 1755289444}
   - component: {fileID: 1755289446}
   - component: {fileID: 1755289445}
-  - component: {fileID: 1755289447}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -31206,28 +28146,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1755289443}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1755289447
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1755289443}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1763328609
 GameObject:
   m_ObjectHideFlags: 0
@@ -31239,7 +28157,6 @@ GameObject:
   - component: {fileID: 1763328610}
   - component: {fileID: 1763328612}
   - component: {fileID: 1763328611}
-  - component: {fileID: 1763328613}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -31319,28 +28236,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1763328609}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1763328613
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1763328609}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1763902480
 GameObject:
   m_ObjectHideFlags: 0
@@ -31352,7 +28247,6 @@ GameObject:
   - component: {fileID: 1763902481}
   - component: {fileID: 1763902483}
   - component: {fileID: 1763902482}
-  - component: {fileID: 1763902484}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -31431,28 +28325,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1763902480}
-  m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
---- !u!64 &1763902484
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1763902480}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 53323c6c67b89b942bc5501718d093ef, type: 2}
 --- !u!43 &1764529604
 Mesh:
@@ -32042,7 +28914,6 @@ GameObject:
   - component: {fileID: 1840086023}
   - component: {fileID: 1840086025}
   - component: {fileID: 1840086024}
-  - component: {fileID: 1840086026}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -32121,28 +28992,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1840086022}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &1840086026
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840086022}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &1845527530
 GameObject:
@@ -32245,7 +29094,6 @@ GameObject:
   - component: {fileID: 1846755072}
   - component: {fileID: 1846755074}
   - component: {fileID: 1846755073}
-  - component: {fileID: 1846755075}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -32324,28 +29172,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1846755071}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1846755075
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1846755071}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1849043829
 GameObject:
@@ -32523,7 +29349,6 @@ GameObject:
   - component: {fileID: 1858615744}
   - component: {fileID: 1858615746}
   - component: {fileID: 1858615745}
-  - component: {fileID: 1858615747}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -32602,28 +29427,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1858615743}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1858615747
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1858615743}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1862712141
 GameObject:
@@ -32726,7 +29529,6 @@ GameObject:
   - component: {fileID: 1865385512}
   - component: {fileID: 1865385514}
   - component: {fileID: 1865385513}
-  - component: {fileID: 1865385515}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -32805,28 +29607,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1865385511}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1865385515
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1865385511}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1879551707
 GameObject:
@@ -33078,7 +29858,6 @@ GameObject:
   - component: {fileID: 1885708943}
   - component: {fileID: 1885708945}
   - component: {fileID: 1885708944}
-  - component: {fileID: 1885708946}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -33157,28 +29936,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1885708942}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1885708946
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1885708942}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1886577614
 GameObject:
@@ -33462,7 +30219,6 @@ GameObject:
   - component: {fileID: 1912656489}
   - component: {fileID: 1912656491}
   - component: {fileID: 1912656490}
-  - component: {fileID: 1912656492}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -33541,28 +30297,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1912656488}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1912656492
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1912656488}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1917443181
 GameObject:
@@ -33814,7 +30548,6 @@ GameObject:
   - component: {fileID: 1923832672}
   - component: {fileID: 1923832674}
   - component: {fileID: 1923832673}
-  - component: {fileID: 1923832675}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -33894,28 +30627,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1923832671}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &1923832675
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1923832671}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &1946115073
 GameObject:
   m_ObjectHideFlags: 0
@@ -33927,7 +30638,6 @@ GameObject:
   - component: {fileID: 1946115074}
   - component: {fileID: 1946115076}
   - component: {fileID: 1946115075}
-  - component: {fileID: 1946115077}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -34006,28 +30716,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1946115073}
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &1946115077
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1946115073}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &1951022122
 GameObject:
@@ -34220,7 +30908,6 @@ GameObject:
   - component: {fileID: 1956983636}
   - component: {fileID: 1956983638}
   - component: {fileID: 1956983637}
-  - component: {fileID: 1956983639}
   m_Layer: 0
   m_Name: Volcano
   m_TagString: Untagged
@@ -34299,28 +30986,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1956983635}
-  m_Mesh: {fileID: 4300000, guid: b0b4d702ed2b4364f84a327b4da13e92, type: 2}
---- !u!64 &1956983639
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1956983635}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b0b4d702ed2b4364f84a327b4da13e92, type: 2}
 --- !u!1 &1965534549
 GameObject:
@@ -34500,7 +31165,6 @@ GameObject:
   - component: {fileID: 1968527974}
   - component: {fileID: 1968527976}
   - component: {fileID: 1968527975}
-  - component: {fileID: 1968527977}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -34579,28 +31243,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1968527973}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1968527977
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1968527973}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1969685285
 GameObject:
@@ -34703,7 +31345,6 @@ GameObject:
   - component: {fileID: 1974371626}
   - component: {fileID: 1974371628}
   - component: {fileID: 1974371627}
-  - component: {fileID: 1974371629}
   m_Layer: 0
   m_Name: Rim
   m_TagString: Untagged
@@ -34782,28 +31423,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1974371625}
-  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!64 &1974371629
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1974371625}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1978275189
 GameObject:
@@ -35235,7 +31854,6 @@ GameObject:
   - component: {fileID: 1987818454}
   - component: {fileID: 1987818456}
   - component: {fileID: 1987818455}
-  - component: {fileID: 1987818457}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -35315,28 +31933,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1987818453}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1987818457
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1987818453}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1989130135
 GameObject:
   m_ObjectHideFlags: 0
@@ -35348,7 +31944,6 @@ GameObject:
   - component: {fileID: 1989130136}
   - component: {fileID: 1989130138}
   - component: {fileID: 1989130137}
-  - component: {fileID: 1989130139}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -35427,28 +32022,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1989130135}
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &1989130139
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989130135}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &1990504056
 GameObject:
@@ -35889,7 +32462,6 @@ GameObject:
   - component: {fileID: 2010774312}
   - component: {fileID: 2010774314}
   - component: {fileID: 2010774313}
-  - component: {fileID: 2010774315}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -35969,28 +32541,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2010774311}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &2010774315
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2010774311}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &2036077180
 GameObject:
   m_ObjectHideFlags: 0
@@ -36002,7 +32552,6 @@ GameObject:
   - component: {fileID: 2036077181}
   - component: {fileID: 2036077183}
   - component: {fileID: 2036077182}
-  - component: {fileID: 2036077184}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36082,28 +32631,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2036077180}
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &2036077184
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2036077180}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &2049529045
 GameObject:
   m_ObjectHideFlags: 0
@@ -36115,7 +32642,6 @@ GameObject:
   - component: {fileID: 2049529046}
   - component: {fileID: 2049529048}
   - component: {fileID: 2049529047}
-  - component: {fileID: 2049529049}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36194,28 +32720,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2049529045}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &2049529049
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2049529045}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &2052283313
 GameObject:
@@ -36318,7 +32822,6 @@ GameObject:
   - component: {fileID: 2060551331}
   - component: {fileID: 2060551333}
   - component: {fileID: 2060551332}
-  - component: {fileID: 2060551334}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36398,28 +32901,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2060551330}
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &2060551334
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2060551330}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &2068505420
 GameObject:
   m_ObjectHideFlags: 0
@@ -36431,7 +32912,6 @@ GameObject:
   - component: {fileID: 2068505421}
   - component: {fileID: 2068505423}
   - component: {fileID: 2068505422}
-  - component: {fileID: 2068505424}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36511,28 +32991,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2068505420}
   m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
---- !u!64 &2068505424
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2068505420}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: b5f8cd43a78cb45438fafb6246b07843, type: 2}
 --- !u!1 &2083650360
 GameObject:
   m_ObjectHideFlags: 0
@@ -36544,7 +33002,6 @@ GameObject:
   - component: {fileID: 2083650361}
   - component: {fileID: 2083650363}
   - component: {fileID: 2083650362}
-  - component: {fileID: 2083650364}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36624,28 +33081,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2083650360}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &2083650364
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2083650360}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &2091138216
 GameObject:
   m_ObjectHideFlags: 0
@@ -36657,7 +33092,6 @@ GameObject:
   - component: {fileID: 2091138217}
   - component: {fileID: 2091138219}
   - component: {fileID: 2091138218}
-  - component: {fileID: 2091138220}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36737,28 +33171,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2091138216}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &2091138220
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2091138216}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &2107987805
 GameObject:
   m_ObjectHideFlags: 0
@@ -36770,7 +33182,6 @@ GameObject:
   - component: {fileID: 2107987806}
   - component: {fileID: 2107987808}
   - component: {fileID: 2107987807}
-  - component: {fileID: 2107987809}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36850,28 +33261,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2107987805}
   m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
---- !u!64 &2107987809
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2107987805}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4300000, guid: 7accd4ad9a74fb349adeafa66f9df70c, type: 2}
 --- !u!1 &2112691418
 GameObject:
   m_ObjectHideFlags: 0
@@ -36883,7 +33272,6 @@ GameObject:
   - component: {fileID: 2112691419}
   - component: {fileID: 2112691421}
   - component: {fileID: 2112691420}
-  - component: {fileID: 2112691422}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -36962,28 +33350,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2112691418}
-  m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
---- !u!64 &2112691422
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2112691418}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: ba3b0cf5de0cc354c86e62e04ac73f1b, type: 2}
 --- !u!1 &2124713569
 GameObject:
@@ -37176,7 +33542,6 @@ GameObject:
   - component: {fileID: 2128883064}
   - component: {fileID: 2128883066}
   - component: {fileID: 2128883065}
-  - component: {fileID: 2128883067}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Untagged
@@ -37255,28 +33620,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2128883063}
-  m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
---- !u!64 &2128883067
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2128883063}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 7acfc5b261bdcb548bcd8c641e5aed2c, type: 2}
 --- !u!1 &2135494487
 GameObject:
