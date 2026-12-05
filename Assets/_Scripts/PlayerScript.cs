@@ -11,7 +11,7 @@ public class PlayerScript : MonoBehaviour
     [Header("Shooting")]
     [SerializeField] GameObject projectilePrefab;
     [SerializeField] Transform firePoint;
-    [SerializeField] float projectileSpeed = 20f;
+    [SerializeField] float projectileSpeed = 32f;
     [Tooltip("Seconds of flight before a projectile that hit nothing ends.")]
     [SerializeField] float projectileLifetime = 3f;
     [SerializeField] float projectileRadius = 0.25f;
@@ -91,7 +91,16 @@ public class PlayerScript : MonoBehaviour
         if (rightBallImage != null) rightBallImage.color = BallPalette.Get(rightColor);
     }
 
-    void Shoot(int colorIndex)
+    // [SHOWCASE] read access + public Shoot, used by Showcase/BossFight
+    public int LeftColor => leftColor;
+    public int RightColor => rightColor;
+    public void SetSlot(int slot, int color)   // 0 = left, 1 = right
+    {
+        if (slot == 0) leftColor = color; else rightColor = color;
+        UpdateUI();
+    }
+
+    public void Shoot(int colorIndex)
     {
         if (projectilePrefab == null || firePoint == null) return;
 

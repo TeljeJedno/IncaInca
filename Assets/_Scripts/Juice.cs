@@ -9,7 +9,7 @@ public static class Juice
 {
     static readonly Dictionary<(Material, Color), Material> tinted = new Dictionary<(Material, Color), Material>();
 
-    static Material Tinted(Material baseMaterial, Color color)
+    public static Material Tinted(Material baseMaterial, Color color)
     {
         var key = (baseMaterial, color);
         if (tinted.TryGetValue(key, out Material m) && m != null) return m;
@@ -111,5 +111,51 @@ public static class Juice
         sol.size = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0f, 1f), new Keyframe(1f, 0f)));
 
         ps.Play();
+    }
+
+    /// <summary>Paint-like splat stuck to a surface: a flat blob plus a few droplets, shrinking away after a few seconds.</summary>
+    public static void Splat(Vector3 point, Vector3 normal, Mesh mesh, Material baseMaterial, Color color, float size = 0.95f, float life = 5f)
+    {
+        if (mesh == null || baseMaterial == null) return;
+        Material mat = Tinted(baseMaterial, color);
+        Quaternion rot = Quaternion.LookRotation(-normal);
+        Vector3 reference = Mathf.Abs(Vector3.Dot(normal, Vector3.up)) > 0.95f ? Vector3.right : Vector3.up;
+        Vector3 t1 = Vector3.Cross(normal, reference).normalized, t2 = Vector3.Cross(normal, t1);
+
+        var root = new GameObject("FX_Splat");
+        root.transform.position = point;
+        root.AddComponent<SplatFade>().Init(life);
+        for (int i = 0; i < 7; i++)
+        {
+            bool main = i == 0;
+            float a = Random.value * Mathf.PI * 2f, d = main ? 0f : Random.Range(0.35f, 0.95f) * size;
+            float s = main ? size : Random.Range(0.12f, 0.3f) * size;
+            var g = new GameObject("Blob");
+            g.transform.SetParent(root.transform, false);
+            g.transform.position = point + normal * 0.03f + (t1 * Mathf.Cos(a) + t2 * Mathf.Sin(a)) * d;
+            g.transform.rotation = rot * Quaternion.Euler(0f, 0f, Random.value * 360f);
+            g.transform.localScale = new Vector3(s, s, s * 0.12f);
+            g.AddComponent<MeshFilter>().sharedMesh = mesh;
+            var r = g.AddComponent<MeshRenderer>();
+            r.sharedMaterial = mat;
+            r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            r.receiveShadows = false;
+        }
+    }
+}
+
+/// <summary>Keeps a splat for a while, then shrinks it to nothing and removes it.</summary>
+public class SplatFade : MonoBehaviour
+{
+    float life, age;
+    Vector3 startScale;
+    public void Init(float life) { this.life = life; startScale = Vector3.one; }
+
+    void Update()
+    {
+        age += Time.deltaTime;
+        float k = Mathf.Clamp01((life - age) / 1.2f);
+        transform.localScale = startScale * Mathf.SmoothStep(0f, 1f, k);
+        if (age >= life) Destroy(gameObject);
     }
 }

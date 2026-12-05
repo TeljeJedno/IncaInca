@@ -440,6 +440,42 @@ public class TargetManagement : MonoBehaviour
         return true;
     }
 
+    // ---------------------------------------------------------------- [SHOWCASE] bomb / ability helpers
+    public int ExplodeAt(Vector3 center, float radius)
+    {
+        float r2 = radius * radius;
+        return RemoveWhere(b => (b.transform.position - center).sqrMagnitude <= r2, center);
+    }
+
+    public void ClearAll()
+    {
+        foreach (TargetBall b in chain) if (b != null) Destroy(b.gameObject);
+        chain.Clear();
+        remainingToSpawn = 0;
+        reachedEnd = false;
+    }
+
+    int RemoveWhere(System.Func<TargetBall, bool> pred, Vector3 where)
+    {
+        int count = 0;
+        for (int i = chain.Count - 1; i >= 0; i--)
+        {
+            if (!pred(chain[i])) continue;
+            if (effects)
+                Juice.Burst(chain[i].transform.position, Quaternion.identity, fxMesh, fxMaterial,
+                            BallPalette.Get(chain[i].colorIndex), destroyParticles, destroyParticleSpeed, destroyParticleSize);
+            Destroy(chain[i].gameObject);
+            chain.RemoveAt(i);
+            count++;
+        }
+        if (count == 0) return 0;
+        if (effects) CameraShake.Shake(destroyShake + destroyShakePerBall * count);
+        onBallsDestroyed?.Invoke(count);
+        BallsDestroyedEvent?.Invoke(count, false, where);
+        if (chain.Count == 0 && remainingToSpawn == 0) onChainCleared?.Invoke();
+        return count;
+    }
+
     // Removing balls leaves a gap; Advance() closes it and re-checks the join (chain reactions).
     void RemoveRange(int first, int last, bool reaction = false)
     {
