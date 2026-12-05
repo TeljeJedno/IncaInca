@@ -59,6 +59,74 @@ public class GameHUD : MonoBehaviour
         return t;
     }
 
+    // ---------------------------------------------------------------- hearts (top left, under the score)
+    static Sprite heartSprite;
+    Image[] hearts = new Image[0];
+    int shownHealth;
+
+    static Sprite HeartSprite()
+    {
+        if (heartSprite != null) return heartSprite;
+        const int size = 64;
+        var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear };
+        for (int y = 0; y < size; y++)
+            for (int x = 0; x < size; x++)
+            {
+                float px = (x / (size - 1f) - 0.5f) * 2.7f, py = (y / (size - 1f) - 0.45f) * 2.7f;
+                float a = px * px + py * py - 1f;
+                float f = a * a * a - px * px * py * py * py;   // classic heart curve, f <= 0 inside
+                tex.SetPixel(x, y, new Color(1f, 1f, 1f, Mathf.Clamp01(0.5f - f * 12f)));
+            }
+        tex.Apply();
+        heartSprite = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), 100f);
+        return heartSprite;
+    }
+
+    /// <summary>Shows 'max' hearts, 'current' of them filled. A lost heart flashes and pops.</summary>
+    public void SetHealth(int current, int max)
+    {
+        if (hearts.Length != max)
+        {
+            foreach (Image h in hearts) if (h != null) Destroy(h.gameObject);
+            hearts = new Image[max];
+            for (int i = 0; i < max; i++)
+            {
+                var go = new GameObject("Heart" + i, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+                go.transform.SetParent(canvas.transform, false);
+                var rt = (RectTransform)go.transform;
+                rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0f, 1f);
+                rt.sizeDelta = new Vector2(72f, 72f);
+                rt.anchoredPosition = new Vector2(40f + i * 82f, -110f);
+                hearts[i] = go.GetComponent<Image>();
+                hearts[i].sprite = HeartSprite();
+                hearts[i].raycastTarget = false;
+                hearts[i].color = new Color(0.9f, 0.1f, 0.15f);
+                go.AddComponent<Shadow>().effectDistance = new Vector2(3f, -3f);
+            }
+            shownHealth = max;
+        }
+
+        for (int i = 0; i < hearts.Length; i++)
+        {
+            bool full = i < current;
+            hearts[i].color = full ? new Color(0.9f, 0.1f, 0.15f) : new Color(0.15f, 0.12f, 0.12f, 0.6f);
+            if (i >= current && i < shownHealth) StartCoroutine(HeartPop(hearts[i].rectTransform));
+        }
+        shownHealth = current;
+    }
+
+    IEnumerator HeartPop(RectTransform rt)
+    {
+        float t = 0f;
+        while (t < 0.4f)
+        {
+            t += Time.deltaTime;
+            rt.localScale = Vector3.one * (1f + 0.8f * Mathf.Sin(Mathf.Clamp01(t / 0.4f) * Mathf.PI));
+            yield return null;
+        }
+        rt.localScale = Vector3.one;
+    }
+
     public void SetScore(int score) => scoreText.text = "SCORE  " + score.ToString("N0");
     public void SetWave(int current, int total) => waveText.text = "WAVE " + current + " / " + total;
     public void SetTimer(string text) => timerText.text = text;

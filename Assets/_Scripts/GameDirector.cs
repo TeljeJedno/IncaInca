@@ -18,6 +18,9 @@ public class GameDirector : MonoBehaviour
     [SerializeField] TargetManagement[] paths;
     [SerializeField] Wave[] waves;
 
+    [Header("Health")]
+    [SerializeField] int maxHealth = 3;
+
     [Header("Scoring")]
     [SerializeField] int pointsPerBall = 10;
     [SerializeField] int reactionBonus = 50;
@@ -26,19 +29,45 @@ public class GameDirector : MonoBehaviour
     [SerializeField] float comboTimeout = 7f;
 
     GameHUD hud;
-    int score, combo, waveIndex;
+    int score, combo, waveIndex, health;
     float lastMatchTime;
     bool gameOver, finished;
     Transform player;
 
+    public static GameDirector Instance { get; private set; }
+
+    /// <summary>The player loses one heart (chain reached the end, bomb exploded in hand). No hearts left = death.</summary>
+    public static void Hurt()
+    {
+        if (Instance != null) Instance.LoseHeart();
+    }
+
+    void LoseHeart()
+    {
+        if (gameOver || finished) return;
+        health = Mathf.Max(0, health - 1);
+        hud.SetHealth(health, maxHealth);
+        CameraShake.Shake(0.7f);
+        if (health > 0) return;
+
+        gameOver = true;
+        foreach (var p in paths) p.Freeze();
+        CameraShake.Shake(1f);
+        hud.SetTimer("");
+        GameProgress.Submit(SceneManager.GetActiveScene().name, score, false);
+        hud.Hold("GAME OVER", "Score " + score.ToString("N0") + "   -   click to restart  -  ESC menu", new Color(1f, 0.3f, 0.3f));
+    }
+
     void OnEnable()
     {
+        Instance = this;
         TargetManagement.BallsDestroyedEvent += OnBallsDestroyed;
         TargetManagement.ShotMissedMatch += OnShotMissedMatch;
     }
 
     void OnDisable()
     {
+        if (Instance == this) Instance = null;
         TargetManagement.BallsDestroyedEvent -= OnBallsDestroyed;
         TargetManagement.ShotMissedMatch -= OnShotMissedMatch;
     }
@@ -48,6 +77,8 @@ public class GameDirector : MonoBehaviour
         hud = GameHUD.Instance != null ? GameHUD.Instance : new GameObject("GameHUD").AddComponent<GameHUD>();
         var p = Object.FindAnyObjectByType<PlayerScript>();
         player = p != null ? p.transform : transform;
+        health = maxHealth;
+        hud.SetHealth(health, maxHealth);
         foreach (var path in paths) path.onChainReachedEnd.AddListener(OnChainReachedEnd);
         StartCoroutine(Run());
     }
@@ -101,16 +132,8 @@ public class GameDirector : MonoBehaviour
         return true;
     }
 
-    void OnChainReachedEnd()
-    {
-        if (gameOver || finished) return;
-        gameOver = true;
-        foreach (var p in paths) p.Freeze();
-        CameraShake.Shake(1f);
-        hud.SetTimer("");
-        GameProgress.Submit(SceneManager.GetActiveScene().name, score, false);
-        hud.Hold("GAME OVER", "Score " + score.ToString("N0") + "   -   click to restart  -  ESC menu", new Color(1f, 0.3f, 0.3f));
-    }
+    // a chain head reached the end of its path: -1 heart (the chain pushes itself back)
+    void OnChainReachedEnd() => LoseHeart();
 
     // ------------------------------------------------------------ score + combo
     void OnBallsDestroyed(int count, bool reaction, Vector3 pos)

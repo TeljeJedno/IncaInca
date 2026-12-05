@@ -1320,6 +1320,10 @@ MonoBehaviour:
   insertShake: 0.05
   insertPunch: 0.35
   punchDecay: 5
+  pushbackDistance: 10
+  pushbackSlideSpeed: 14
+  bombBlastBalls: 7
+  bombShake: 0.9
   paceSurge: 1.4
   paceCalm: 0.6
   surgeTime: 8
@@ -14281,6 +14285,7 @@ MonoBehaviour:
   - ballsPerPath: 64000000i
     chainSpeed: 3
     colors: 5
+  maxHealth: 3
   pointsPerBall: 10
   reactionBonus: 50
   maxMultiplier: 8
@@ -34372,7 +34377,7 @@ Transform:
   m_GameObject: {fileID: 716628390}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.63, z: 0}
+  m_LocalPosition: {x: -2.41, y: 1.63, z: 2.51}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -34407,6 +34412,8 @@ MonoBehaviour:
   muzzleSpeed: 5
   muzzleSize: 0.12
   trailRate: 8
+  bombChance: 0.12
+  bombFuse: 4
   leftBallImage: {fileID: 1714267609}
   rightBallImage: {fileID: 925618132}
 --- !u!1 &717383500
@@ -59948,8 +59955,8 @@ Transform:
   m_GameObject: {fileID: 1263709732}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.08, z: 0}
-  m_LocalScale: {x: 3.2, y: 0.08, z: 3.2}
+  m_LocalPosition: {x: -2.72, y: 0.08, z: 2.53}
+  m_LocalScale: {x: 7.5312, y: 0.08, z: 7.12544}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 102991609}
@@ -71165,7 +71172,7 @@ Transform:
   m_GameObject: {fileID: 1411513024}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.05, z: 0}
+  m_LocalPosition: {x: -2.71, y: 0.24, z: 2.36}
   m_LocalScale: {x: 3.7, y: 0.05, z: 3.7}
   m_ConstrainProportionsScale: 0
   m_Children: []

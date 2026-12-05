@@ -59,6 +59,16 @@ public class TargetManagement : MonoBehaviour
     [SerializeField] float insertPunch = 0.35f;
     [SerializeField] float punchDecay = 5f;
 
+    [Header("Chain reaches the end")]
+    [Tooltip("The whole chain is pushed back this far (meters along the path) when its head reaches the end.")]
+    [SerializeField] float pushbackDistance = 10f;
+    [SerializeField] float pushbackSlideSpeed = 14f;
+
+    [Header("Bomb")]
+    [Tooltip("How many balls a bomb destroys around the one it hits (centre ball included).")]
+    [SerializeField] int bombBlastBalls = 7;
+    [SerializeField] float bombShake = 0.9f;
+
     [Header("Wave pacing (burst, then breather)")]
     [SerializeField] float paceSurge = 1.8f;
     [SerializeField] float paceCalm = 0.45f;
@@ -74,7 +84,6 @@ public class TargetManagement : MonoBehaviour
     readonly List<TargetBall> chain = new List<TargetBall>();
     BallPath path;
     int remainingToSpawn;
-    bool reachedEnd;
     Mesh fxMesh;
     Material fxMaterial;
 
@@ -101,13 +110,22 @@ public class TargetManagement : MonoBehaviour
         chainSpeed = speed;
         colorCount = Mathf.Clamp(colors, 1, BallPalette.Count);
         CurrentColorCount = colorCount;
-        reachedEnd = false;
         frozen = false;
         waveClock = 0f;
         pace = paceSurge;
     }
 
     public void Freeze() => frozen = true;
+
+    /// <summary>True while at least one chain has balls on the field (a bomb is only useful then).</summary>
+    public static bool AnyBalls
+    {
+        get
+        {
+            foreach (TargetManagement m in Active) if (m.chain.Count > 0) return true;
+            return false;
+        }
+    }
 
     /// <summary>A color that is actually present on the field, so the player never gets a useless ball.</summary>
     public static int RandomPresentColor()
@@ -233,16 +251,19 @@ public class TargetManagement : MonoBehaviour
         {
             // No gaps: the whole chain moves at constant speed.
             float step = chainSpeed * pace * dt;
+            bool atEnd = false;
 
             if (!path.Closed)
             {
                 float room = path.Length - chain[0].distance;
-                if (room <= 0f) { NotifyReachedEnd(); return; }
-                if (step >= room) { step = room; NotifyReachedEnd(); }
+                if (room <= 0f) { ReachedEnd(); return; }
+                if (step >= room) { step = room; atEnd = true; }
             }
 
             for (int i = 0; i < chain.Count; i++)
                 chain[i].distance += step;
+
+            if (atEnd) ReachedEnd();
 
             if (path.Closed && chain[chain.Count - 1].distance >= path.Length)
                 for (int i = 0; i < chain.Count; i++)
@@ -279,11 +300,18 @@ public class TargetManagement : MonoBehaviour
         return -1;
     }
 
-    void NotifyReachedEnd()
+    /// <summary>The head reached the end: tell listeners (they take a heart) and push the whole chain back.</summary>
+    void ReachedEnd()
     {
-        if (reachedEnd) return;
-        reachedEnd = true;
         onChainReachedEnd?.Invoke();
+        if (frozen || chain.Count == 0) return;
+
+        float push = Mathf.Min(pushbackDistance, chain[chain.Count - 1].distance);
+        foreach (TargetBall b in chain)
+        {
+            b.distance -= push;
+            b.visualOffset += push;   // looks like it slides back instead of jumping
+        }
     }
 
     void UpdateVisuals(float dt)
@@ -292,6 +320,8 @@ public class TargetManagement : MonoBehaviour
         {
             if (b.visualOffset < 0f)
                 b.visualOffset = Mathf.Min(0f, b.visualOffset + insertSlideSpeed * dt);
+            else if (b.visualOffset > 0f)
+                b.visualOffset = Mathf.Max(0f, b.visualOffset - pushbackSlideSpeed * dt);
 
             Vector3 pos = path.PositionAt(b.distance + b.visualOffset, out _);
 
@@ -360,6 +390,12 @@ public class TargetManagement : MonoBehaviour
         if (path == null || index < 0 || index >= chain.Count) return;
         TargetBall hit = chain[index];
 
+        if (projectileColor == BallPalette.Bomb)
+        {
+            Explode(index, hitPoint);
+            return;
+        }
+
         // Which side of the hit ball was struck? Tangent points towards the head (increasing distance).
         path.PositionAt(hit.distance + hit.visualOffset, out Vector3 tangent);
         bool frontSide = Vector3.Dot(hitPoint - hit.transform.position, tangent) > 0f;
@@ -371,6 +407,7 @@ public class TargetManagement : MonoBehaviour
     public void HandleMissedProjectile(int projectileColor, Vector3 lastPosition)
     {
         if (path == null || !appendMissedProjectiles || frozen) return;
+        if (projectileColor == BallPalette.Bomb) return;   // a bomb that hits nothing just fizzles out
 
         // a missed ball joins the END of a (non-empty) chain; with several paths pick one at random
         TargetManagement target = chain.Count > 0 ? this : null;
@@ -381,6 +418,24 @@ public class TargetManagement : MonoBehaviour
             target = live[Random.Range(0, live.Count)];
         }
         target.InsertBall(target.chain.Count, projectileColor, lastPosition, false);
+    }
+
+    // ---------------------------------------------------------------- bomb
+
+    /// <summary>A bomb hit chain[index]: it and its neighbours blow up (about 'bombBlastBalls' balls in total).</summary>
+    void Explode(int index, Vector3 point)
+    {
+        int half = Mathf.Max(0, (bombBlastBalls - 1) / 2);
+        int first = Mathf.Max(0, index - half);
+        int last = Mathf.Min(chain.Count - 1, index + half);
+
+        if (effects)
+        {
+            Juice.Burst(point, Quaternion.identity, fxMesh, fxMaterial, new Color(1f, 0.55f, 0.1f),
+                        40, destroyParticleSpeed * 2.2f, destroyParticleSize * 1.4f, 0.8f, 0.6f);
+            CameraShake.Shake(bombShake);
+        }
+        RemoveRange(first, last);
     }
 
     // ---------------------------------------------------------------- insertion / removal

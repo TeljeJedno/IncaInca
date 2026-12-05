@@ -27,12 +27,19 @@ public class PlayerScript : MonoBehaviour
     [Tooltip("Particle trail behind a projectile (particles per world unit, 0 = off).")]
     [SerializeField] float trailRate = 8f;
 
+    [Header("Hot potato bomb")]
+    [Tooltip("Chance that a freshly loaded ball is a black bomb.")]
+    [SerializeField, Range(0f, 1f)] float bombChance = 0.12f;
+    [Tooltip("Seconds the player can hold a bomb before it explodes in hand (costs one heart).")]
+    [SerializeField] float bombFuse = 4f;
+
     [Header("Next Balls UI")]
     [SerializeField] Image leftBallImage;
     [SerializeField] Image rightBallImage;
 
     int leftColor;
     int rightColor;
+    float leftFuse, rightFuse;
 
     float yaw;
     float pitch;
@@ -56,6 +63,9 @@ public class PlayerScript : MonoBehaviour
 
     void Update()
     {
+        TickBomb(ref leftColor, ref leftFuse, leftBallImage);
+        TickBomb(ref rightColor, ref rightFuse, rightBallImage);
+
         if (Mouse.current == null) return;
 
         Vector2 delta = Mouse.current.delta.ReadValue() * sensitivity;
@@ -68,15 +78,62 @@ public class PlayerScript : MonoBehaviour
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             Shoot(leftColor);
-            leftColor = RandomColor();
+            leftColor = Reload(rightColor, out leftFuse);
             UpdateUI();
         }
         if (Mouse.current.rightButton.wasPressedThisFrame)
         {
             Shoot(rightColor);
-            rightColor = RandomColor();
+            rightColor = Reload(leftColor, out rightFuse);
             UpdateUI();
         }
+
+    }
+
+    // New ball for a slot: usually a normal color, sometimes a bomb (never two at once, never on an empty field).
+    int Reload(int otherSlot, out float fuse)
+    {
+        fuse = 0f;
+        if (otherSlot != BallPalette.Bomb && TargetManagement.AnyBalls && Random.value < bombChance)
+        {
+            fuse = bombFuse;
+            return BallPalette.Bomb;
+        }
+        return RandomColor();
+    }
+
+    // A bomb in hand pulses faster and faster, then explodes: one heart lost.
+    void TickBomb(ref int color, ref float fuse, Image image)
+    {
+        if (color != BallPalette.Bomb) return;
+        fuse -= Time.deltaTime;
+
+        if (fuse <= 0f)
+        {
+            color = RandomColor();
+            fuse = 0f;
+            BurstAtHand();
+            GameDirector.Hurt();
+            UpdateUI();
+            return;
+        }
+
+        if (image != null)
+        {
+            float urgency = 1f - fuse / Mathf.Max(bombFuse, 0.01f);
+            float pulse = 0.5f + 0.5f * Mathf.Sin(Time.time * Mathf.Lerp(5f, 22f, urgency));
+            image.color = Color.Lerp(BallPalette.Get(BallPalette.Bomb), new Color(1f, 0.15f, 0.05f), pulse * (0.3f + 0.7f * urgency));
+        }
+    }
+
+    void BurstAtHand()
+    {
+        if (projectilePrefab == null || firePoint == null) return;
+        MeshFilter mf = projectilePrefab.GetComponentInChildren<MeshFilter>();
+        MeshRenderer mr = projectilePrefab.GetComponentInChildren<MeshRenderer>();
+        if (mf == null || mr == null) return;
+        Juice.Burst(firePoint.position, firePoint.rotation, mf.sharedMesh, mr.sharedMaterial, new Color(1f, 0.55f, 0.1f),
+                    30, 7f, 0.2f, 0.7f, 0.5f);
     }
 
     // Only colors that exist in the current level, so the player never gets an unusable color.

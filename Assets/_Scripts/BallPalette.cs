@@ -17,17 +17,22 @@ public static class BallPalette
 
     public static int Count => colors.Length;
 
-    public static Color Get(int index) => colors[index];
+    /// <summary>Special index of the black bomb ball (never part of a chain).</summary>
+    public const int Bomb = -1;
+    static readonly Color bombColor = new Color(0.04f, 0.04f, 0.05f, 1f);
+    static readonly Color bombGlow = new Color(0.9f, 0.12f, 0.05f);
+
+    public static Color Get(int index) => index == Bomb ? bombColor : colors[index];
 
     public static void Apply(GameObject target, int index)
     {
-        Color c = colors[index];
+        Color c = Get(index);
         foreach (Renderer r in target.GetComponentsInChildren<Renderer>())
         {
             Material m = r.material;
             m.color = c;
             if (GlowNits > 0f && m.HasProperty("_EmissiveColor"))   // HDRP Lit: same-colored glow so balls pop
-                m.SetColor("_EmissiveColor", c * GlowNits);
+                m.SetColor("_EmissiveColor", index == Bomb ? bombGlow * (GlowNits * 0.25f) : c * GlowNits);
         }
     }
 }
