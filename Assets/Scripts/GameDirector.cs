@@ -68,6 +68,9 @@ public class GameDirector : MonoBehaviour
     {
         if (combo > 0 && Time.time - lastMatchTime > comboTimeout) SetCombo(0, null);
 
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+            SceneManager.LoadScene("MainMenu");
+
         if ((gameOver || finished) && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame && Time.timeSinceLevelLoad > 1f)
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
@@ -101,8 +104,9 @@ public class GameDirector : MonoBehaviour
         }
 
         finished = true;
+        GameProgress.Submit(SceneManager.GetActiveScene().name, score, true);
         hud.SetTimer("");
-        hud.Hold("VICTORY!", "Final score " + score.ToString("N0") + "   -   click to play again", new Color(1f, 0.85f, 0.3f));
+        hud.Hold("VICTORY!", "Final score " + score.ToString("N0") + "   -   click to play again  -  ESC menu", new Color(1f, 0.85f, 0.3f));
     }
 
     bool AllPathsEmpty()
@@ -149,7 +153,8 @@ public class GameDirector : MonoBehaviour
         foreach (var p in paths) p.Freeze();
         CameraShake.Shake(1f);
         hud.SetTimer("");
-        hud.Hold("GAME OVER", "Score " + score.ToString("N0") + "   -   click to restart", new Color(1f, 0.3f, 0.3f));
+        GameProgress.Submit(SceneManager.GetActiveScene().name, score, false);
+        hud.Hold("GAME OVER", "Score " + score.ToString("N0") + "   -   click to restart  -  ESC menu", new Color(1f, 0.3f, 0.3f));
     }
 
     // ------------------------------------------------------------ score + combo

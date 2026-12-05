@@ -65,11 +65,11 @@ public static class BuildSpace
 
     static Vector3 PathPoint(int k, float u)
     {
-        float a0 = (30f + 120f * k) * Mathf.Deg2Rad;
-        float angle = a0 + u * 240f * Mathf.Deg2Rad;
-        float wobble = 2.2f * Mathf.Sin(u * Mathf.PI * 2f * 2.3f + k * 2f) * Smooth(0f, 0.12f, u) * (1f - Smooth(0.82f, 1f, u));
-        float radius = Mathf.Lerp(54f, 4.2f, u) + wobble;
-        float h0 = new[] { 16f, -10f, 6f }[k];
+        float a0 = (50f + 85f * k) * Mathf.Deg2Rad;          // paths start closer together, in front of the player
+        float angle = a0 + u * 200f * Mathf.Deg2Rad;
+        float wobble = 2.0f * Mathf.Sin(u * Mathf.PI * 2f * 2.3f + k * 2f) * Smooth(0f, 0.12f, u) * (1f - Smooth(0.82f, 1f, u));
+        float radius = Mathf.Lerp(36f, 4.2f, u) + wobble;      // and much nearer to the player
+        float h0 = new[] { 11f, -3f, 5f }[k];
         float height = Mathf.Lerp(h0, 1.7f, Smooth(0f, 1f, u))
                      + 3.2f * Mathf.Sin(u * Mathf.PI * 2f * 1.7f + k * 1.9f) * (1f - Smooth(0.75f, 1f, u)) * Smooth(0f, 0.1f, u);
         return new Vector3(Mathf.Cos(angle) * radius, height, Mathf.Sin(angle) * radius);
@@ -97,7 +97,8 @@ public static class BuildSpace
         so.FindProperty("ballSpacing").floatValue = 1f;
         so.FindProperty("ballRadius").floatValue = 0.5f;
         so.FindProperty("chainSpeed").floatValue = 2f;
-        so.FindProperty("appendMissedProjectiles").boolValue = false;
+        so.FindProperty("appendMissedProjectiles").boolValue = true;
+        so.FindProperty("gapCloseSpeed").floatValue = 11f;
         so.ApplyModifiedProperties();
 
         // glowing track under the balls
@@ -259,8 +260,8 @@ public static class BuildSpace
         paths.arraySize = managers.Length;
         for (int i = 0; i < managers.Length; i++) paths.GetArrayElementAtIndex(i).objectReferenceValue = managers[i];
 
-        int[][] balls = { new[] { 28, 0, 0 }, new[] { 24, 24, 0 }, new[] { 22, 22, 22 } };
-        float[] speed = { 2.6f, 2.9f, 3.2f };
+        int[][] balls = { new[] { 40, 0, 0 }, new[] { 36, 36, 0 }, new[] { 34, 34, 34 } };
+        float[] speed = { 2.2f, 2.6f, 3.0f };   // base speed; each chain also surges/calms (see TargetManagement pacing)
         int[] colors = { 4, 5, 5 };
         var waves = so.FindProperty("waves");
         waves.arraySize = 3;
@@ -298,7 +299,7 @@ public static class BuildSpace
             sun.transform.rotation = Quaternion.LookRotation(-toPlanet);
             sun.useColorTemperature = true; sun.colorTemperature = 7500f; sun.color = Color.white;
             sun.shadows = LightShadows.Soft;
-            sun.GetComponent<HDAdditionalLightData>().SetIntensity(20000f, LightUnit.Lux);
+            sun.GetComponent<HDAdditionalLightData>().SetIntensity(30000f, LightUnit.Lux);
         }
 
         var fillGo = new GameObject("Fill Light");
@@ -307,7 +308,7 @@ public static class BuildSpace
         var hd = fillGo.AddComponent<HDAdditionalLightData>();
         var fill = fillGo.GetComponent<Light>();
         fill.type = LightType.Directional; fill.color = new Color(0.45f, 0.35f, 1f); fill.shadows = LightShadows.None;
-        hd.SetIntensity(4500f, LightUnit.Lux);
+        hd.SetIntensity(9000f, LightUnit.Lux);
 
         const string profilePath = Dir + "/SpaceVolume.asset";
         AssetDatabase.DeleteAsset(profilePath);
@@ -317,7 +318,7 @@ public static class BuildSpace
 
         Add<VisualEnvironment>().skyType.Override(0); // no sky: the camera clear colour + star geometry is the "skybox"
         var fog = Add<Fog>(); fog.enabled.Override(false);
-        var exp = Add<Exposure>(); exp.mode.Override(ExposureMode.Fixed); exp.fixedExposure.Override(12.3f);
+        var exp = Add<Exposure>(); exp.mode.Override(ExposureMode.Fixed); exp.fixedExposure.Override(11.2f);
         Add<Tonemapping>().mode.Override(TonemappingMode.ACES);
         var bloom = Add<Bloom>(); bloom.intensity.Override(0.7f); bloom.threshold.Override(0.85f); bloom.scatter.Override(0.72f);
         var col = Add<ColorAdjustments>(); col.contrast.Override(14f); col.saturation.Override(16f);

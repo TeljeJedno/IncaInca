@@ -33,6 +33,14 @@ public static class BuildLevel1
     const string Dir = "Assets/Level1";
 
     // ============================================================ entry
+    public static string Go()
+    {
+        EditorSceneManager.OpenScene("Assets/Scenes/GameScene1.unity", OpenSceneMode.Single);
+        string r = All();
+        EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene());
+        return r;
+    }
+
     public static string All()
     {
         EnsureFolder("Assets", "Level1");
@@ -49,12 +57,14 @@ public static class BuildLevel1
 
         BuildGround(root, mats);
         BuildTemples(root, mats);
+        BuildTowers(root, mats);
         BuildJungle(root, mats);
         List<Vector3> riverPoints = BuildRiver(root, mats);
         BuildRiverProps(root, mats, riverPoints);
         BuildPlayerPlatform(root, mats);
         BuildDistantScenery(root, mats);
         string pathInfo = BuildPath();
+        BuildDirector();
         BuildAtmosphere(root);
         PolishBalls();
         PolishUI();
@@ -68,6 +78,95 @@ public static class BuildLevel1
     // u = number of turns travelled along the path
     static float Smooth(float a, float b, float x) => Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(a, b, x));
 
+    const float TowerRise = 7.6f;
+    static readonly float[] TowerU = { 0.25f, 5f / 12f, 7f / 12f, 0.75f };
+
+    static float TowerLift(float u)
+    {
+        float best = 0f;
+        foreach (float t in TowerU)
+            best = Mathf.Max(best, Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.1f, 0.028f, Mathf.Abs(u - t))));
+        return best;
+    }
+
+    static Mesh MakeTower()
+    {
+        var mb = new MB(2); // 0 stone, 1 dark; local +Z = direction of the ball path
+        float[] w = { 8.6f, 7.6f, 6.9f };
+        float[] y0 = { 0f, 3f, 8f }, y1 = { 3f, 8f, 13.6f };
+        for (int i = 0; i < 3; i++)
+        {
+            mb.Box(new Vector3(0f, (y0[i] + y1[i]) * 0.5f, 0f), Quaternion.identity, new Vector3(w[i], y1[i] - y0[i], w[i]), 0);
+            mb.Box(new Vector3(0f, y1[i] - 0.12f, 0f), Quaternion.identity, new Vector3(w[i] + 0.55f, 0.24f, w[i] + 0.55f), 1);
+            for (int side = 0; side < 4; side++)
+            {
+                Quaternion q = Quaternion.Euler(0f, side * 90f, 0f);
+                foreach (float off in new[] { -w[i] * 0.3f, w[i] * 0.3f })
+                    mb.Box(q * new Vector3(off, (y0[i] + y1[i]) * 0.5f, w[i] * 0.5f), q, new Vector3(0.55f, (y1[i] - y0[i]) * 0.55f, 0.16f), 1);
+            }
+        }
+        // crown: crenellations + roof
+        for (int i = 0; i < 8; i++)
+        {
+            float a = i * Mathf.PI * 2f / 8f;
+            mb.Box(new Vector3(Mathf.Cos(a) * 3.2f, 14.2f, Mathf.Sin(a) * 3.2f), Quaternion.Euler(0f, -a * Mathf.Rad2Deg, 0f), new Vector3(1.1f, 1f, 1.1f), 0);
+        }
+        mb.Box(new Vector3(0f, 14.1f, 0f), Quaternion.identity, new Vector3(6.3f, 0.9f, 6.3f), 1);
+        mb.Box(new Vector3(0f, 15.0f, 0f), Quaternion.identity, new Vector3(4.2f, 0.9f, 4.2f), 0);
+        // dark doorways where the balls vanish into / appear from the top chamber
+        foreach (float s in new[] { -1f, 1f })
+        {
+            float z = s * (w[2] * 0.5f + 0.02f);
+            float h = LapHeight + TowerRise;
+            mb.Box(new Vector3(0f, h, z), Quaternion.identity, new Vector3(2.3f, 2.6f, 0.06f), 1);
+            mb.Box(new Vector3(-1.5f, h, z + s * 0.06f), Quaternion.identity, new Vector3(0.6f, 3f, 0.3f), 0);
+            mb.Box(new Vector3(1.5f, h, z + s * 0.06f), Quaternion.identity, new Vector3(0.6f, 3f, 0.3f), 0);
+            mb.Box(new Vector3(0f, h + 1.6f, z + s * 0.06f), Quaternion.identity, new Vector3(3.6f, 0.55f, 0.34f), 0);
+        }
+        return mb.ToMesh("Inca_Tower");
+    }
+
+    static void BuildTowers(Transform root, Mats M)
+    {
+        Transform parent = new GameObject("Towers").transform;
+        parent.SetParent(root, false);
+        Mesh mesh = MakeTower();
+        foreach (float u in TowerU)
+        {
+            float a = (StartAngle + u * 360f) * Mathf.Deg2Rad;
+            Vector3 pos = new Vector3(Mathf.Cos(a), 0f, Mathf.Sin(a)) * LapRadius;
+            Vector3 tangent = new Vector3(-Mathf.Sin(a), 0f, Mathf.Cos(a));
+            Inst("Tower", mesh, new[] { M.stone, M.darkStone }, parent, pos, Mathf.Atan2(tangent.x, tangent.z) * Mathf.Rad2Deg, Vector3.one);
+        }
+    }
+
+    static void BuildDirector()
+    {
+        var old = GameObject.Find("GameDirector");
+        if (old != null) Object.DestroyImmediate(old);
+        var manager = Object.FindAnyObjectByType<TargetManagement>();
+        var go = new GameObject("GameDirector");
+        var so = new SerializedObject(go.AddComponent<GameDirector>());
+        var paths = so.FindProperty("paths"); paths.arraySize = 1; paths.GetArrayElementAtIndex(0).objectReferenceValue = manager;
+        int[] balls = { 60, 80, 100 }; float[] speed = { 2.2f, 2.6f, 3.0f }; int[] colors = { 4, 5, 5 };
+        var waves = so.FindProperty("waves"); waves.arraySize = 3;
+        for (int w = 0; w < 3; w++)
+        {
+            var el = waves.GetArrayElementAtIndex(w);
+            var arr = el.FindPropertyRelative("ballsPerPath"); arr.arraySize = 1; arr.GetArrayElementAtIndex(0).intValue = balls[w];
+            el.FindPropertyRelative("chainSpeed").floatValue = speed[w];
+            el.FindPropertyRelative("colors").intValue = colors[w];
+        }
+        so.FindProperty("coinPrefab").objectReferenceValue = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Level3/Coin.prefab");
+        so.ApplyModifiedProperties();
+
+        var mso = new SerializedObject(manager);
+        mso.FindProperty("totalBallCount").intValue = 0;
+        mso.FindProperty("appendMissedProjectiles").boolValue = true;
+        mso.FindProperty("gapCloseSpeed").floatValue = 11f;
+        mso.ApplyModifiedProperties();
+    }
+
     static Vector3 PathPoint(float u)
     {
         float angle = (StartAngle + u * 360f) * Mathf.Deg2Rad;
@@ -75,10 +174,12 @@ public static class BuildLevel1
 
         if (u <= 1f)
         {
-            // the lap swoops towards every temple (they sit at multiples of 1/6 turn) and bobs gently
-            float swoop = 1.2f * Mathf.Cos(2f * Mathf.PI * 6f * u) * (1f - Smooth(0.88f, 1f, u));
+            // the lap swoops towards every temple (they sit at multiples of 1/6 turn) and bobs gently;
+            // it climbs each Inca tower, disappears into its top chamber and comes out the other side
+            float lift = TowerLift(u);
+            float swoop = 1.2f * Mathf.Cos(2f * Mathf.PI * 6f * u) * (1f - Smooth(0.88f, 1f, u)) * (1f - lift);
             radius = Mathf.Lerp(EntryRadius, LapRadius + swoop, Smooth(0f, 0.1f, u));
-            height = LapHeight + 0.7f * Mathf.Sin(2f * Mathf.PI * 3f * u);
+            height = LapHeight + 0.7f * Mathf.Sin(2f * Mathf.PI * 3f * u) * (1f - lift) + TowerRise * lift;
         }
         else
         {

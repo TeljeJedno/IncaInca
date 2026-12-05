@@ -59,6 +59,13 @@ public class TargetManagement : MonoBehaviour
     [SerializeField] float insertPunch = 0.35f;
     [SerializeField] float punchDecay = 5f;
 
+    [Header("Wave pacing (burst, then breather)")]
+    [SerializeField] float paceSurge = 1.8f;
+    [SerializeField] float paceCalm = 0.45f;
+    [SerializeField] float surgeTime = 8f;
+    [SerializeField] float calmTime = 6f;
+    float waveClock, pace = 1f;
+
     [Header("Events")]
     public UnityEvent<int> onBallsDestroyed;
     public UnityEvent onChainReachedEnd;
@@ -96,6 +103,8 @@ public class TargetManagement : MonoBehaviour
         CurrentColorCount = colorCount;
         reachedEnd = false;
         frozen = false;
+        waveClock = 0f;
+        pace = paceSurge;
     }
 
     public void Freeze() => frozen = true;
@@ -152,6 +161,9 @@ public class TargetManagement : MonoBehaviour
         float dt = Time.deltaTime;
         if (!frozen)
         {
+            waveClock += dt;
+            float target = (waveClock % (surgeTime + calmTime)) < surgeTime ? paceSurge : paceCalm;
+            pace = Mathf.Lerp(pace, target, 1f - Mathf.Exp(-dt * 1.6f));
             SpawnBalls();
             Advance(dt);
         }
@@ -220,7 +232,7 @@ public class TargetManagement : MonoBehaviour
         if (r < 0)
         {
             // No gaps: the whole chain moves at constant speed.
-            float step = chainSpeed * dt;
+            float step = chainSpeed * pace * dt;
 
             if (!path.Closed)
             {
@@ -358,8 +370,17 @@ public class TargetManagement : MonoBehaviour
     /// <summary>A projectile ended its flight without hitting anything.</summary>
     public void HandleMissedProjectile(int projectileColor, Vector3 lastPosition)
     {
-        if (path == null || !appendMissedProjectiles) return;
-        InsertBall(chain.Count, projectileColor, lastPosition, false);
+        if (path == null || !appendMissedProjectiles || frozen) return;
+
+        // a missed ball joins the END of a (non-empty) chain; with several paths pick one at random
+        TargetManagement target = chain.Count > 0 ? this : null;
+        if (target == null)
+        {
+            var live = Active.FindAll(m => m.path != null && m.chain.Count > 0 && !m.frozen);
+            if (live.Count == 0) return;
+            target = live[Random.Range(0, live.Count)];
+        }
+        target.InsertBall(target.chain.Count, projectileColor, lastPosition, false);
     }
 
     // ---------------------------------------------------------------- insertion / removal

@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/GameScene1.unity
     guid: d996be29e60a02c40bb4b0762904cd5c
   - enabled: 1
+    path: Assets/Scenes/GameScene2.unity
+    guid: 63641df34ef1d1340844f9340fb13b6c
+  - enabled: 1
     path: Assets/Scenes/GameScene3.unity
     guid: d0fd67aca17aa75478e149d5c5fe44e6
   m_configObjects:
