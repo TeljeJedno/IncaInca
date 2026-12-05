@@ -162,8 +162,8 @@ public static class BuildLevel1v2
                 int j2 = (j + 1) % segs;
                 int a = i * segs + j, b = i * segs + j2, cc = (i + 1) * segs + j, d = (i + 1) * segs + j2;
                 // up-facing winding
-                if (i == 0) { tris.AddRange(new[] { a, cc, d }); }
-                else { tris.AddRange(new[] { a, cc, b, b, cc, d }); }
+                if (i == 0) { tris.AddRange(new[] { a, d, cc }); }
+                else { tris.AddRange(new[] { a, b, cc, b, d, cc }); }
             }
         var m = new Mesh { name = "SourceHill", indexFormat = UnityEngine.Rendering.IndexFormat.UInt32 };
         m.SetVertices(v); m.SetUVs(0, uv); m.SetTriangles(tris, 0);

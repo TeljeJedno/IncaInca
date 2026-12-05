@@ -32,6 +32,9 @@ public class PlayerScript : MonoBehaviour
     [SerializeField, Range(0f, 1f)] float bombChance = 0.12f;
     [Tooltip("Seconds the player can hold a bomb before it explodes in hand (costs one heart).")]
     [SerializeField] float bombFuse = 4f;
+    [Tooltip("Seconds after a bomb is thrown or explodes in hand during which no new bomb can appear.")]
+    [SerializeField] float bombTime = 10f;
+    float nextBombAllowed;
 
     [Header("Next Balls UI")]
     [SerializeField] Image leftBallImage;
@@ -94,7 +97,7 @@ public class PlayerScript : MonoBehaviour
     int Reload(int otherSlot, out float fuse)
     {
         fuse = 0f;
-        if (otherSlot != BallPalette.Bomb && TargetManagement.AnyBalls && Random.value < bombChance)
+        if (otherSlot != BallPalette.Bomb && Time.time >= nextBombAllowed && TargetManagement.AnyBalls && Random.value < bombChance)
         {
             fuse = bombFuse;
             return BallPalette.Bomb;
@@ -112,6 +115,7 @@ public class PlayerScript : MonoBehaviour
         {
             color = RandomColor();
             fuse = 0f;
+            nextBombAllowed = Time.time + bombTime;
             BurstAtHand();
             GameDirector.Hurt();
             UpdateUI();
@@ -151,13 +155,14 @@ public class PlayerScript : MonoBehaviour
     void Shoot(int colorIndex)
     {
         if (projectilePrefab == null || firePoint == null) return;
+        if (colorIndex == BallPalette.Bomb) nextBombAllowed = Time.time + bombTime;
 
         GameObject projectile = Instantiate(projectilePrefab, firePoint.position, firePoint.rotation);
         BallPalette.Apply(projectile, colorIndex);
 
         Projectile mover = projectile.GetComponent<Projectile>();
         if (mover == null) mover = projectile.AddComponent<Projectile>();
-        mover.Init(targetManagement, colorIndex, projectileSpeed, projectileRadius, projectileLifetime);
+        mover.Init(colorIndex, projectileSpeed, projectileRadius, projectileLifetime);
 
         if (!effects) return;
 

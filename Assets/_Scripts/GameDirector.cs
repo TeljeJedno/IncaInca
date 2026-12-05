@@ -102,7 +102,7 @@ public class GameDirector : MonoBehaviour
         {
             Wave w = waves[waveIndex];
             hud.SetWave(waveIndex + 1, waves.Length);
-            hud.Banner("WAVE " + (waveIndex + 1), "Get ready!", new Color(0.4f, 0.9f, 1f), 1.5f);
+            hud.Banner("WAVE " + (waveIndex + 1), "", new Color(0.4f, 0.9f, 1f), 1.5f);
             yield return new WaitForSeconds(2.2f);
 
             for (int i = 0; i < paths.Length; i++)

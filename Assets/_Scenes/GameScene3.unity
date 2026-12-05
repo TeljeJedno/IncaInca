@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 9281086}
   - component: {fileID: 9281085}
   - component: {fileID: 9281084}
+  - component: {fileID: 9281087}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -223,6 +224,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9281082}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &9281087
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9281082}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &12461803
 GameObject:
   m_ObjectHideFlags: 0
@@ -235,6 +258,7 @@ GameObject:
   - component: {fileID: 12461807}
   - component: {fileID: 12461806}
   - component: {fileID: 12461805}
+  - component: {fileID: 12461808}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -327,6 +351,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 12461803}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &12461808
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12461803}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &21649799
 GameObject:
   m_ObjectHideFlags: 0
@@ -339,6 +385,7 @@ GameObject:
   - component: {fileID: 21649803}
   - component: {fileID: 21649802}
   - component: {fileID: 21649801}
+  - component: {fileID: 21649804}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -431,6 +478,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21649799}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &21649804
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 21649799}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &27408759
 GameObject:
   m_ObjectHideFlags: 0
@@ -443,6 +512,7 @@ GameObject:
   - component: {fileID: 27408763}
   - component: {fileID: 27408762}
   - component: {fileID: 27408761}
+  - component: {fileID: 27408764}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -535,6 +605,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 27408759}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &27408764
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 27408759}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &40939583
 GameObject:
   m_ObjectHideFlags: 0
@@ -626,6 +718,7 @@ GameObject:
   - component: {fileID: 79976225}
   - component: {fileID: 79976224}
   - component: {fileID: 79976223}
+  - component: {fileID: 79976226}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -718,6 +811,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 79976221}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &79976226
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79976221}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &102384955
 GameObject:
   m_ObjectHideFlags: 0
@@ -730,6 +845,7 @@ GameObject:
   - component: {fileID: 102384959}
   - component: {fileID: 102384958}
   - component: {fileID: 102384957}
+  - component: {fileID: 102384960}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -822,6 +938,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 102384955}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &102384960
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 102384955}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &112393477
 GameObject:
   m_ObjectHideFlags: 0
@@ -834,6 +972,7 @@ GameObject:
   - component: {fileID: 112393481}
   - component: {fileID: 112393480}
   - component: {fileID: 112393479}
+  - component: {fileID: 112393482}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -926,6 +1065,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 112393477}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &112393482
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112393477}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &116091732
 GameObject:
   m_ObjectHideFlags: 0
@@ -962,21 +1123,14 @@ MonoBehaviour:
   waves:
   - ballsPerPath: 280000000000000000000000i
     chainSpeed: 2.2
-    colors: 4
+    colors: 5
   - ballsPerPath: 240000002400000000000000i
     chainSpeed: 2.6
     colors: 5
   - ballsPerPath: 220000002200000022000000i
     chainSpeed: 3
     colors: 5
-  coinPrefab: {fileID: 3774918709497368735, guid: 6c729569d27bd844482454157a62832a, type: 3}
-  coinsPerRound: 12
-  coinRoundTime: 12
-  coinDistance: {x: 6, y: 11}
-  coinPitch: {x: -20, y: 50}
-  coinCenterOffset: {x: 0, y: 1.4, z: 0}
-  coinScore: 25
-  allCoinsBonus: 150
+  maxHealth: 3
   pointsPerBall: 10
   reactionBonus: 50
   maxMultiplier: 8
@@ -1149,6 +1303,7 @@ GameObject:
   - component: {fileID: 171850299}
   - component: {fileID: 171850298}
   - component: {fileID: 171850297}
+  - component: {fileID: 171850300}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1241,6 +1396,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 171850295}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &171850300
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 171850295}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &184318360
 GameObject:
   m_ObjectHideFlags: 0
@@ -1253,6 +1430,7 @@ GameObject:
   - component: {fileID: 184318364}
   - component: {fileID: 184318363}
   - component: {fileID: 184318362}
+  - component: {fileID: 184318365}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1345,6 +1523,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 184318360}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &184318365
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 184318360}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &213801172
 GameObject:
   m_ObjectHideFlags: 0
@@ -1388,6 +1588,7 @@ GameObject:
   - component: {fileID: 221247589}
   - component: {fileID: 221247588}
   - component: {fileID: 221247587}
+  - component: {fileID: 221247590}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1480,6 +1681,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 221247585}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &221247590
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221247585}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &228670205
 GameObject:
   m_ObjectHideFlags: 0
@@ -1492,6 +1715,7 @@ GameObject:
   - component: {fileID: 228670209}
   - component: {fileID: 228670208}
   - component: {fileID: 228670207}
+  - component: {fileID: 228670210}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1584,6 +1808,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 228670205}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &228670210
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 228670205}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &241293788
 GameObject:
   m_ObjectHideFlags: 0
@@ -1596,6 +1842,7 @@ GameObject:
   - component: {fileID: 241293792}
   - component: {fileID: 241293791}
   - component: {fileID: 241293790}
+  - component: {fileID: 241293793}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1688,6 +1935,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 241293788}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &241293793
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 241293788}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &244018732
 GameObject:
   m_ObjectHideFlags: 0
@@ -1700,6 +1969,7 @@ GameObject:
   - component: {fileID: 244018736}
   - component: {fileID: 244018735}
   - component: {fileID: 244018734}
+  - component: {fileID: 244018737}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1792,6 +2062,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 244018732}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &244018737
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 244018732}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &253459258
 GameObject:
   m_ObjectHideFlags: 0
@@ -1804,6 +2096,7 @@ GameObject:
   - component: {fileID: 253459262}
   - component: {fileID: 253459261}
   - component: {fileID: 253459260}
+  - component: {fileID: 253459263}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -1896,6 +2189,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 253459258}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &253459263
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 253459258}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &280783515
 GameObject:
   m_ObjectHideFlags: 0
@@ -1954,6 +2269,7 @@ GameObject:
   - component: {fileID: 284456673}
   - component: {fileID: 284456672}
   - component: {fileID: 284456671}
+  - component: {fileID: 284456674}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -2046,6 +2362,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 284456669}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &284456674
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 284456669}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &307098211
 GameObject:
   m_ObjectHideFlags: 0
@@ -2057,6 +2395,7 @@ GameObject:
   - component: {fileID: 307098212}
   - component: {fileID: 307098214}
   - component: {fileID: 307098213}
+  - component: {fileID: 307098215}
   m_Layer: 0
   m_Name: Track
   m_TagString: Untagged
@@ -2136,6 +2475,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 307098211}
   m_Mesh: {fileID: 4300000, guid: 1201938153ea1de4f8f61f2f39e3a92d, type: 2}
+--- !u!64 &307098215
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307098211}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 1201938153ea1de4f8f61f2f39e3a92d, type: 2}
 --- !u!1 &335530578
 GameObject:
   m_ObjectHideFlags: 0
@@ -2148,6 +2509,7 @@ GameObject:
   - component: {fileID: 335530582}
   - component: {fileID: 335530581}
   - component: {fileID: 335530580}
+  - component: {fileID: 335530583}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -2240,6 +2602,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 335530578}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &335530583
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335530578}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &354670449
 GameObject:
   m_ObjectHideFlags: 0
@@ -2252,6 +2636,7 @@ GameObject:
   - component: {fileID: 354670453}
   - component: {fileID: 354670452}
   - component: {fileID: 354670451}
+  - component: {fileID: 354670454}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -2344,6 +2729,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 354670449}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &354670454
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354670449}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &354833696
 GameObject:
   m_ObjectHideFlags: 0
@@ -2356,6 +2763,7 @@ GameObject:
   - component: {fileID: 354833700}
   - component: {fileID: 354833699}
   - component: {fileID: 354833698}
+  - component: {fileID: 354833701}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -2448,6 +2856,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 354833696}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &354833701
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 354833696}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &387154555
 GameObject:
   m_ObjectHideFlags: 0
@@ -2460,6 +2890,7 @@ GameObject:
   - component: {fileID: 387154559}
   - component: {fileID: 387154558}
   - component: {fileID: 387154557}
+  - component: {fileID: 387154560}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -2551,6 +2982,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 387154555}
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &387154560
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 387154555}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &389735534
 GameObject:
@@ -3985,6 +4438,7 @@ GameObject:
   - component: {fileID: 391089357}
   - component: {fileID: 391089356}
   - component: {fileID: 391089355}
+  - component: {fileID: 391089358}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4077,6 +4531,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 391089353}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &391089358
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391089353}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &403435149
 GameObject:
   m_ObjectHideFlags: 0
@@ -4089,6 +4565,7 @@ GameObject:
   - component: {fileID: 403435153}
   - component: {fileID: 403435152}
   - component: {fileID: 403435151}
+  - component: {fileID: 403435154}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4181,6 +4658,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 403435149}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &403435154
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403435149}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &406809737
 GameObject:
   m_ObjectHideFlags: 0
@@ -4193,6 +4692,7 @@ GameObject:
   - component: {fileID: 406809741}
   - component: {fileID: 406809740}
   - component: {fileID: 406809739}
+  - component: {fileID: 406809742}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4285,6 +4785,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 406809737}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &406809742
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 406809737}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &412368592
 GameObject:
   m_ObjectHideFlags: 0
@@ -4297,6 +4819,7 @@ GameObject:
   - component: {fileID: 412368596}
   - component: {fileID: 412368595}
   - component: {fileID: 412368594}
+  - component: {fileID: 412368597}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4389,6 +4912,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 412368592}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &412368597
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 412368592}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &423717567
 GameObject:
   m_ObjectHideFlags: 0
@@ -4401,6 +4946,7 @@ GameObject:
   - component: {fileID: 423717571}
   - component: {fileID: 423717570}
   - component: {fileID: 423717569}
+  - component: {fileID: 423717572}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4493,6 +5039,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 423717567}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &423717572
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 423717567}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &432617863
 GameObject:
   m_ObjectHideFlags: 0
@@ -4505,6 +5073,7 @@ GameObject:
   - component: {fileID: 432617867}
   - component: {fileID: 432617866}
   - component: {fileID: 432617865}
+  - component: {fileID: 432617868}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4597,6 +5166,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 432617863}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &432617868
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 432617863}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &443259954
 GameObject:
   m_ObjectHideFlags: 0
@@ -4609,6 +5200,7 @@ GameObject:
   - component: {fileID: 443259958}
   - component: {fileID: 443259957}
   - component: {fileID: 443259956}
+  - component: {fileID: 443259959}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4701,6 +5293,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 443259954}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &443259959
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443259954}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &452543753
 GameObject:
   m_ObjectHideFlags: 0
@@ -4713,6 +5327,7 @@ GameObject:
   - component: {fileID: 452543757}
   - component: {fileID: 452543756}
   - component: {fileID: 452543755}
+  - component: {fileID: 452543758}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4805,6 +5420,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 452543753}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &452543758
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 452543753}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &458611021
 GameObject:
   m_ObjectHideFlags: 0
@@ -4817,6 +5454,7 @@ GameObject:
   - component: {fileID: 458611025}
   - component: {fileID: 458611024}
   - component: {fileID: 458611023}
+  - component: {fileID: 458611026}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -4909,6 +5547,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 458611021}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &458611026
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 458611021}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &491197591
 GameObject:
   m_ObjectHideFlags: 0
@@ -4921,6 +5581,7 @@ GameObject:
   - component: {fileID: 491197595}
   - component: {fileID: 491197594}
   - component: {fileID: 491197593}
+  - component: {fileID: 491197596}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5013,6 +5674,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 491197591}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &491197596
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491197591}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &590369553
 GameObject:
   m_ObjectHideFlags: 0
@@ -5025,6 +5708,7 @@ GameObject:
   - component: {fileID: 590369557}
   - component: {fileID: 590369556}
   - component: {fileID: 590369555}
+  - component: {fileID: 590369558}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5117,6 +5801,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 590369553}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &590369558
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 590369553}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &703953640
 GameObject:
   m_ObjectHideFlags: 0
@@ -5128,6 +5834,7 @@ GameObject:
   - component: {fileID: 703953641}
   - component: {fileID: 703953643}
   - component: {fileID: 703953642}
+  - component: {fileID: 703953644}
   m_Layer: 0
   m_Name: Platform
   m_TagString: Untagged
@@ -5206,6 +5913,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 703953640}
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!64 &703953644
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703953640}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &716628390
 GameObject:
@@ -5341,7 +6070,7 @@ MonoBehaviour:
   maxPitch: 89
   projectilePrefab: {fileID: 2725889149156630452, guid: 6309422e55cab64489887fc0394e5e15, type: 3}
   firePoint: {fileID: 213801173}
-  projectileSpeed: 20
+  projectileSpeed: 35
   projectileLifetime: 3
   projectileRadius: 0.29
   targetManagement: {fileID: 1994962382}
@@ -5351,6 +6080,9 @@ MonoBehaviour:
   muzzleSpeed: 5
   muzzleSize: 0.12
   trailRate: 8
+  bombChance: 0.12
+  bombFuse: 4
+  bombTime: 10
   leftBallImage: {fileID: 1714267609}
   rightBallImage: {fileID: 925618132}
 --- !u!1 &738402615
@@ -5365,6 +6097,7 @@ GameObject:
   - component: {fileID: 738402619}
   - component: {fileID: 738402618}
   - component: {fileID: 738402617}
+  - component: {fileID: 738402620}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5457,6 +6190,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 738402615}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &738402620
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738402615}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &744921734
 GameObject:
   m_ObjectHideFlags: 0
@@ -5469,6 +6224,7 @@ GameObject:
   - component: {fileID: 744921738}
   - component: {fileID: 744921737}
   - component: {fileID: 744921736}
+  - component: {fileID: 744921739}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5561,6 +6317,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 744921734}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &744921739
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 744921734}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &771867787
 GameObject:
   m_ObjectHideFlags: 0
@@ -5573,6 +6351,7 @@ GameObject:
   - component: {fileID: 771867791}
   - component: {fileID: 771867790}
   - component: {fileID: 771867789}
+  - component: {fileID: 771867792}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5665,6 +6444,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 771867787}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &771867792
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771867787}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &778905231
 GameObject:
   m_ObjectHideFlags: 0
@@ -5677,6 +6478,7 @@ GameObject:
   - component: {fileID: 778905235}
   - component: {fileID: 778905234}
   - component: {fileID: 778905233}
+  - component: {fileID: 778905236}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5769,6 +6571,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 778905231}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &778905236
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778905231}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &781327650
 GameObject:
   m_ObjectHideFlags: 0
@@ -5781,6 +6605,7 @@ GameObject:
   - component: {fileID: 781327654}
   - component: {fileID: 781327653}
   - component: {fileID: 781327652}
+  - component: {fileID: 781327655}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5873,6 +6698,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 781327650}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &781327655
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 781327650}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &812078165
 GameObject:
   m_ObjectHideFlags: 0
@@ -5885,6 +6732,7 @@ GameObject:
   - component: {fileID: 812078169}
   - component: {fileID: 812078168}
   - component: {fileID: 812078167}
+  - component: {fileID: 812078170}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -5977,6 +6825,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 812078165}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &812078170
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 812078165}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &860122990
 GameObject:
   m_ObjectHideFlags: 0
@@ -5988,6 +6858,7 @@ GameObject:
   - component: {fileID: 860122991}
   - component: {fileID: 860122993}
   - component: {fileID: 860122992}
+  - component: {fileID: 860122994}
   m_Layer: 0
   m_Name: Track
   m_TagString: Untagged
@@ -6067,6 +6938,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 860122990}
   m_Mesh: {fileID: 4300000, guid: cd6ee50b98f91b246ad1752a5ef1849c, type: 2}
+--- !u!64 &860122994
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 860122990}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: cd6ee50b98f91b246ad1752a5ef1849c, type: 2}
 --- !u!1 &863568572
 GameObject:
   m_ObjectHideFlags: 0
@@ -6079,6 +6972,7 @@ GameObject:
   - component: {fileID: 863568576}
   - component: {fileID: 863568575}
   - component: {fileID: 863568574}
+  - component: {fileID: 863568577}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6171,6 +7065,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 863568572}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &863568577
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 863568572}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &875978646
 GameObject:
   m_ObjectHideFlags: 0
@@ -6183,6 +7099,7 @@ GameObject:
   - component: {fileID: 875978650}
   - component: {fileID: 875978649}
   - component: {fileID: 875978648}
+  - component: {fileID: 875978651}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6275,6 +7192,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 875978646}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &875978651
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 875978646}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &876074504
 GameObject:
   m_ObjectHideFlags: 0
@@ -6287,6 +7226,7 @@ GameObject:
   - component: {fileID: 876074508}
   - component: {fileID: 876074507}
   - component: {fileID: 876074506}
+  - component: {fileID: 876074509}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6379,6 +7319,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 876074504}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &876074509
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 876074504}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &876883801
 GameObject:
   m_ObjectHideFlags: 0
@@ -6391,6 +7353,7 @@ GameObject:
   - component: {fileID: 876883805}
   - component: {fileID: 876883804}
   - component: {fileID: 876883803}
+  - component: {fileID: 876883806}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6483,6 +7446,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 876883801}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &876883806
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 876883801}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &887952659
 GameObject:
   m_ObjectHideFlags: 0
@@ -6495,6 +7480,7 @@ GameObject:
   - component: {fileID: 887952663}
   - component: {fileID: 887952662}
   - component: {fileID: 887952661}
+  - component: {fileID: 887952664}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6587,6 +7573,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 887952659}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &887952664
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887952659}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &888611412
 GameObject:
   m_ObjectHideFlags: 0
@@ -6599,6 +7607,7 @@ GameObject:
   - component: {fileID: 888611416}
   - component: {fileID: 888611415}
   - component: {fileID: 888611414}
+  - component: {fileID: 888611417}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6691,6 +7700,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 888611412}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &888611417
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 888611412}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &901930081
 GameObject:
   m_ObjectHideFlags: 0
@@ -6703,6 +7734,7 @@ GameObject:
   - component: {fileID: 901930085}
   - component: {fileID: 901930084}
   - component: {fileID: 901930083}
+  - component: {fileID: 901930086}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -6794,6 +7826,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 901930081}
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &901930086
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 901930081}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &925618130
 GameObject:
@@ -7212,13 +8266,14 @@ GameObject:
   - component: {fileID: 947841278}
   - component: {fileID: 947841280}
   - component: {fileID: 947841279}
+  - component: {fileID: 947841281}
   m_Layer: 0
   m_Name: IslandRock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &947841278
 Transform:
   m_ObjectHideFlags: 0
@@ -7291,6 +8346,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 947841277}
   m_Mesh: {fileID: 4300000, guid: 2aaa352fa3583ba41aedf45b596301b5, type: 2}
+--- !u!64 &947841281
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 947841277}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 2aaa352fa3583ba41aedf45b596301b5, type: 2}
 --- !u!1 &956654680
 GameObject:
   m_ObjectHideFlags: 0
@@ -7303,6 +8380,7 @@ GameObject:
   - component: {fileID: 956654684}
   - component: {fileID: 956654683}
   - component: {fileID: 956654682}
+  - component: {fileID: 956654685}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -7395,6 +8473,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 956654680}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &956654685
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 956654680}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &962352648
 GameObject:
   m_ObjectHideFlags: 0
@@ -7407,6 +8507,7 @@ GameObject:
   - component: {fileID: 962352652}
   - component: {fileID: 962352651}
   - component: {fileID: 962352650}
+  - component: {fileID: 962352653}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -7499,6 +8600,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 962352648}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &962352653
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 962352648}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &972542124
 GameObject:
   m_ObjectHideFlags: 0
@@ -7511,6 +8634,7 @@ GameObject:
   - component: {fileID: 972542128}
   - component: {fileID: 972542127}
   - component: {fileID: 972542126}
+  - component: {fileID: 972542129}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -7603,6 +8727,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 972542124}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &972542129
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 972542124}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &975744345
 GameObject:
   m_ObjectHideFlags: 0
@@ -7615,6 +8761,7 @@ GameObject:
   - component: {fileID: 975744349}
   - component: {fileID: 975744348}
   - component: {fileID: 975744347}
+  - component: {fileID: 975744350}
   m_Layer: 0
   m_Name: Planet
   m_TagString: Untagged
@@ -7707,6 +8854,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 975744345}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!64 &975744350
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975744345}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &982987917
 GameObject:
   m_ObjectHideFlags: 0
@@ -7719,6 +8888,7 @@ GameObject:
   - component: {fileID: 982987921}
   - component: {fileID: 982987920}
   - component: {fileID: 982987919}
+  - component: {fileID: 982987922}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -7811,6 +8981,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 982987917}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &982987922
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 982987917}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &996877043
 GameObject:
   m_ObjectHideFlags: 0
@@ -7823,6 +9015,7 @@ GameObject:
   - component: {fileID: 996877047}
   - component: {fileID: 996877046}
   - component: {fileID: 996877045}
+  - component: {fileID: 996877048}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -7915,6 +9108,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 996877043}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &996877048
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996877043}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1007105708
 GameObject:
   m_ObjectHideFlags: 0
@@ -7927,6 +9142,7 @@ GameObject:
   - component: {fileID: 1007105712}
   - component: {fileID: 1007105711}
   - component: {fileID: 1007105710}
+  - component: {fileID: 1007105713}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8019,6 +9235,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1007105708}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1007105713
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1007105708}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1016315764
 GameObject:
   m_ObjectHideFlags: 0
@@ -8031,6 +9269,7 @@ GameObject:
   - component: {fileID: 1016315768}
   - component: {fileID: 1016315767}
   - component: {fileID: 1016315766}
+  - component: {fileID: 1016315769}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8123,6 +9362,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1016315764}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1016315769
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1016315764}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1022076271
 GameObject:
   m_ObjectHideFlags: 0
@@ -8135,6 +9396,7 @@ GameObject:
   - component: {fileID: 1022076275}
   - component: {fileID: 1022076274}
   - component: {fileID: 1022076273}
+  - component: {fileID: 1022076276}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8227,6 +9489,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1022076271}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1022076276
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022076271}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1048723993
 GameObject:
   m_ObjectHideFlags: 0
@@ -8239,6 +9523,7 @@ GameObject:
   - component: {fileID: 1048723997}
   - component: {fileID: 1048723996}
   - component: {fileID: 1048723995}
+  - component: {fileID: 1048723998}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8330,6 +9615,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1048723993}
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1048723998
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1048723993}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1056460578
 GameObject:
@@ -8447,6 +9754,7 @@ GameObject:
   - component: {fileID: 1069096527}
   - component: {fileID: 1069096526}
   - component: {fileID: 1069096525}
+  - component: {fileID: 1069096528}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8539,6 +9847,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1069096523}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1069096528
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069096523}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1074541047
 GameObject:
   m_ObjectHideFlags: 0
@@ -8551,6 +9881,7 @@ GameObject:
   - component: {fileID: 1074541051}
   - component: {fileID: 1074541050}
   - component: {fileID: 1074541049}
+  - component: {fileID: 1074541052}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8643,6 +9974,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1074541047}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1074541052
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074541047}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1090732312
 GameObject:
   m_ObjectHideFlags: 0
@@ -8655,6 +10008,7 @@ GameObject:
   - component: {fileID: 1090732316}
   - component: {fileID: 1090732315}
   - component: {fileID: 1090732314}
+  - component: {fileID: 1090732317}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8747,6 +10101,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1090732312}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1090732317
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090732312}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1093257141
 GameObject:
   m_ObjectHideFlags: 0
@@ -8759,6 +10135,7 @@ GameObject:
   - component: {fileID: 1093257145}
   - component: {fileID: 1093257144}
   - component: {fileID: 1093257143}
+  - component: {fileID: 1093257146}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -8851,6 +10228,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1093257141}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1093257146
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093257141}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1101647741
 GameObject:
   m_ObjectHideFlags: 0
@@ -8942,13 +10341,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1101647741}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.0007240354, y: 0.99571097, z: -0.092185244, w: 0.007820449}
+  m_LocalRotation: {x: -0.07520785, y: 0.45146334, z: -0.8879551, w: 0.045390505}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 10.579, y: 179.1, z: 0}
+  m_LocalEulerAnglesHint: {x: 127.351, y: 196.72, z: 14.169998}
 --- !u!114 &1101647744
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9102,6 +10501,7 @@ GameObject:
   - component: {fileID: 1121825454}
   - component: {fileID: 1121825453}
   - component: {fileID: 1121825452}
+  - component: {fileID: 1121825455}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -9194,6 +10594,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1121825450}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1121825455
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1121825450}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1172167547
 GameObject:
   m_ObjectHideFlags: 0
@@ -9205,6 +10627,7 @@ GameObject:
   - component: {fileID: 1172167548}
   - component: {fileID: 1172167550}
   - component: {fileID: 1172167549}
+  - component: {fileID: 1172167551}
   m_Layer: 0
   m_Name: InnerRing
   m_TagString: Untagged
@@ -9284,6 +10707,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1172167547}
   m_Mesh: {fileID: 4300000, guid: 6195f1ba4874d7e449497ca4724a7606, type: 2}
+--- !u!64 &1172167551
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172167547}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 6195f1ba4874d7e449497ca4724a7606, type: 2}
 --- !u!1 &1185554092
 GameObject:
   m_ObjectHideFlags: 0
@@ -9296,6 +10741,7 @@ GameObject:
   - component: {fileID: 1185554096}
   - component: {fileID: 1185554095}
   - component: {fileID: 1185554094}
+  - component: {fileID: 1185554097}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -9388,6 +10834,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1185554092}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1185554097
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1185554092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1187572229
 GameObject:
   m_ObjectHideFlags: 0
@@ -9400,6 +10868,7 @@ GameObject:
   - component: {fileID: 1187572233}
   - component: {fileID: 1187572232}
   - component: {fileID: 1187572231}
+  - component: {fileID: 1187572234}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -9492,6 +10961,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1187572229}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1187572234
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1187572229}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1218679762
 GameObject:
   m_ObjectHideFlags: 0
@@ -9504,6 +10995,7 @@ GameObject:
   - component: {fileID: 1218679766}
   - component: {fileID: 1218679765}
   - component: {fileID: 1218679764}
+  - component: {fileID: 1218679767}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -9596,6 +11088,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1218679762}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1218679767
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1218679762}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1219452687
 GameObject:
   m_ObjectHideFlags: 0
@@ -9608,6 +11122,7 @@ GameObject:
   - component: {fileID: 1219452691}
   - component: {fileID: 1219452690}
   - component: {fileID: 1219452689}
+  - component: {fileID: 1219452692}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -9699,6 +11214,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1219452687}
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1219452692
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219452687}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1222471877
 GameObject:
@@ -9807,6 +11344,7 @@ GameObject:
   - component: {fileID: 1291407825}
   - component: {fileID: 1291407824}
   - component: {fileID: 1291407823}
+  - component: {fileID: 1291407826}
   m_Layer: 0
   m_Name: Portal
   m_TagString: Untagged
@@ -9899,6 +11437,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1291407821}
   m_Mesh: {fileID: 4300000, guid: 4090b318a7c94784899ad17cffac3b6f, type: 2}
+--- !u!64 &1291407826
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291407821}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 4090b318a7c94784899ad17cffac3b6f, type: 2}
 --- !u!1 &1301414841
 GameObject:
   m_ObjectHideFlags: 0
@@ -9911,6 +11471,7 @@ GameObject:
   - component: {fileID: 1301414845}
   - component: {fileID: 1301414844}
   - component: {fileID: 1301414843}
+  - component: {fileID: 1301414846}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10003,6 +11564,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1301414841}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1301414846
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301414841}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1303273363
 GameObject:
   m_ObjectHideFlags: 0
@@ -10015,6 +11598,7 @@ GameObject:
   - component: {fileID: 1303273367}
   - component: {fileID: 1303273366}
   - component: {fileID: 1303273365}
+  - component: {fileID: 1303273368}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10107,6 +11691,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1303273363}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1303273368
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1303273363}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1304875307
 GameObject:
   m_ObjectHideFlags: 0
@@ -10119,6 +11725,7 @@ GameObject:
   - component: {fileID: 1304875311}
   - component: {fileID: 1304875310}
   - component: {fileID: 1304875309}
+  - component: {fileID: 1304875312}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10211,6 +11818,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1304875307}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1304875312
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304875307}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1315136442
 GameObject:
   m_ObjectHideFlags: 0
@@ -10223,6 +11852,7 @@ GameObject:
   - component: {fileID: 1315136446}
   - component: {fileID: 1315136445}
   - component: {fileID: 1315136444}
+  - component: {fileID: 1315136447}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10315,6 +11945,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1315136442}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1315136447
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315136442}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1372807150
 GameObject:
   m_ObjectHideFlags: 0
@@ -10327,6 +11979,7 @@ GameObject:
   - component: {fileID: 1372807154}
   - component: {fileID: 1372807153}
   - component: {fileID: 1372807152}
+  - component: {fileID: 1372807155}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10419,6 +12072,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1372807150}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1372807155
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372807150}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1384971253
 GameObject:
   m_ObjectHideFlags: 0
@@ -10431,6 +12106,7 @@ GameObject:
   - component: {fileID: 1384971257}
   - component: {fileID: 1384971256}
   - component: {fileID: 1384971255}
+  - component: {fileID: 1384971258}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10523,6 +12199,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1384971253}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1384971258
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1384971253}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1387226545
 GameObject:
   m_ObjectHideFlags: 0
@@ -10584,6 +12282,7 @@ GameObject:
   - component: {fileID: 1407189838}
   - component: {fileID: 1407189837}
   - component: {fileID: 1407189836}
+  - component: {fileID: 1407189839}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10676,6 +12375,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1407189834}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1407189839
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1407189834}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1414617711
 GameObject:
   m_ObjectHideFlags: 0
@@ -10688,6 +12409,7 @@ GameObject:
   - component: {fileID: 1414617715}
   - component: {fileID: 1414617714}
   - component: {fileID: 1414617713}
+  - component: {fileID: 1414617716}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -10779,6 +12501,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1414617711}
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1414617716
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414617711}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1427735923
 GameObject:
@@ -12093,7 +13837,6 @@ MonoBehaviour:
   insertSlideSpeed: 6
   insertEntryTime: 0.15
   minMatchCount: 3
-  appendMissedProjectiles: 1
   effects: 1
   destroyParticles: 10
   destroyParticleSpeed: 4
@@ -12103,10 +13846,16 @@ MonoBehaviour:
   insertShake: 0.05
   insertPunch: 0.35
   punchDecay: 5
-  paceSurge: 1.8
-  paceCalm: 0.45
-  surgeTime: 8
-  calmTime: 6
+  introSpeedBoost: 10
+  introBoostTime: 1.5
+  pushbackDistance: 10
+  pushbackSlideSpeed: 14
+  bombBlastBalls: 7
+  bombShake: 0.9
+  paceSurge: 1.4
+  paceCalm: 0.8
+  surgeTime: 5
+  calmTime: 3
   onBallsDestroyed:
     m_PersistentCalls:
       m_Calls: []
@@ -12128,6 +13877,7 @@ GameObject:
   - component: {fileID: 1429327815}
   - component: {fileID: 1429327814}
   - component: {fileID: 1429327813}
+  - component: {fileID: 1429327816}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12220,6 +13970,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1429327811}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1429327816
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1429327811}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1440098680
 GameObject:
   m_ObjectHideFlags: 0
@@ -12232,6 +14004,7 @@ GameObject:
   - component: {fileID: 1440098684}
   - component: {fileID: 1440098683}
   - component: {fileID: 1440098682}
+  - component: {fileID: 1440098685}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12324,6 +14097,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1440098680}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1440098685
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1440098680}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1447832739
 GameObject:
   m_ObjectHideFlags: 0
@@ -12412,6 +14207,7 @@ GameObject:
   - component: {fileID: 1454882590}
   - component: {fileID: 1454882589}
   - component: {fileID: 1454882588}
+  - component: {fileID: 1454882591}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12504,6 +14300,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1454882586}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1454882591
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1454882586}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1519502801
 GameObject:
   m_ObjectHideFlags: 0
@@ -12516,6 +14334,7 @@ GameObject:
   - component: {fileID: 1519502805}
   - component: {fileID: 1519502804}
   - component: {fileID: 1519502803}
+  - component: {fileID: 1519502806}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12608,6 +14427,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1519502801}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1519502806
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519502801}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1551331373
 GameObject:
   m_ObjectHideFlags: 0
@@ -12620,6 +14461,7 @@ GameObject:
   - component: {fileID: 1551331377}
   - component: {fileID: 1551331376}
   - component: {fileID: 1551331375}
+  - component: {fileID: 1551331378}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12712,6 +14554,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1551331373}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1551331378
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551331373}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1568409577
 GameObject:
   m_ObjectHideFlags: 0
@@ -12724,6 +14588,7 @@ GameObject:
   - component: {fileID: 1568409581}
   - component: {fileID: 1568409580}
   - component: {fileID: 1568409579}
+  - component: {fileID: 1568409582}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12816,6 +14681,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1568409577}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1568409582
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568409577}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1574148771
 GameObject:
   m_ObjectHideFlags: 0
@@ -12828,6 +14715,7 @@ GameObject:
   - component: {fileID: 1574148775}
   - component: {fileID: 1574148774}
   - component: {fileID: 1574148773}
+  - component: {fileID: 1574148776}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -12919,6 +14807,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1574148771}
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1574148776
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1574148771}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1580217941
 GameObject:
@@ -13171,6 +15081,7 @@ GameObject:
   - component: {fileID: 1586989663}
   - component: {fileID: 1586989662}
   - component: {fileID: 1586989661}
+  - component: {fileID: 1586989664}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -13263,6 +15174,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1586989659}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1586989664
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586989659}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1592158152
 GameObject:
   m_ObjectHideFlags: 0
@@ -13275,6 +15208,7 @@ GameObject:
   - component: {fileID: 1592158156}
   - component: {fileID: 1592158155}
   - component: {fileID: 1592158154}
+  - component: {fileID: 1592158157}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -13367,6 +15301,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1592158152}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1592158157
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592158152}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1593125345
 GameObject:
   m_ObjectHideFlags: 0
@@ -13378,6 +15334,7 @@ GameObject:
   - component: {fileID: 1593125346}
   - component: {fileID: 1593125348}
   - component: {fileID: 1593125347}
+  - component: {fileID: 1593125349}
   m_Layer: 0
   m_Name: Track
   m_TagString: Untagged
@@ -13456,6 +15413,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1593125345}
+  m_Mesh: {fileID: 4300000, guid: beffd4c3fb6f33245b9451a9ec2dc64b, type: 2}
+--- !u!64 &1593125349
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1593125345}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: beffd4c3fb6f33245b9451a9ec2dc64b, type: 2}
 --- !u!1 &1612258606
 GameObject:
@@ -13708,6 +15687,7 @@ GameObject:
   - component: {fileID: 1617528788}
   - component: {fileID: 1617528787}
   - component: {fileID: 1617528786}
+  - component: {fileID: 1617528789}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -13800,6 +15780,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1617528784}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1617528789
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617528784}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1622599715
 GameObject:
   m_ObjectHideFlags: 0
@@ -13812,6 +15814,7 @@ GameObject:
   - component: {fileID: 1622599719}
   - component: {fileID: 1622599718}
   - component: {fileID: 1622599717}
+  - component: {fileID: 1622599720}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -13904,6 +15907,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1622599715}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1622599720
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622599715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1632990558
 GameObject:
   m_ObjectHideFlags: 0
@@ -13916,6 +15941,7 @@ GameObject:
   - component: {fileID: 1632990562}
   - component: {fileID: 1632990561}
   - component: {fileID: 1632990560}
+  - component: {fileID: 1632990563}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -14008,6 +16034,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1632990558}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1632990563
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632990558}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1658982789
 GameObject:
   m_ObjectHideFlags: 0
@@ -14020,6 +16068,7 @@ GameObject:
   - component: {fileID: 1658982793}
   - component: {fileID: 1658982792}
   - component: {fileID: 1658982791}
+  - component: {fileID: 1658982794}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -14112,6 +16161,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1658982789}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1658982794
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658982789}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1660264515
 GameObject:
   m_ObjectHideFlags: 0
@@ -14124,6 +16195,7 @@ GameObject:
   - component: {fileID: 1660264519}
   - component: {fileID: 1660264518}
   - component: {fileID: 1660264517}
+  - component: {fileID: 1660264520}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -14216,6 +16288,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1660264515}
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1660264520
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1660264515}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1677651534
 GameObject:
   m_ObjectHideFlags: 0
@@ -14228,6 +16322,7 @@ GameObject:
   - component: {fileID: 1677651538}
   - component: {fileID: 1677651537}
   - component: {fileID: 1677651536}
+  - component: {fileID: 1677651539}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -14319,6 +16414,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1677651534}
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1677651539
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1677651534}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1692435333
 GameObject:
@@ -14571,6 +16688,7 @@ GameObject:
   - component: {fileID: 1694528775}
   - component: {fileID: 1694528774}
   - component: {fileID: 1694528773}
+  - component: {fileID: 1694528776}
   m_Layer: 0
   m_Name: Portal
   m_TagString: Untagged
@@ -14663,6 +16781,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1694528771}
   m_Mesh: {fileID: 4300000, guid: 1aec3d852504d654b90c86e3eaa18d85, type: 2}
+--- !u!64 &1694528776
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694528771}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 1aec3d852504d654b90c86e3eaa18d85, type: 2}
 --- !u!1 &1705581116
 GameObject:
   m_ObjectHideFlags: 0
@@ -14750,6 +16890,7 @@ GameObject:
   - component: {fileID: 1711494703}
   - component: {fileID: 1711494702}
   - component: {fileID: 1711494701}
+  - component: {fileID: 1711494704}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -14841,6 +16982,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1711494699}
+  m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
+--- !u!64 &1711494704
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711494699}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 20a5557d59333f641b59e6356933ea7f, type: 2}
 --- !u!1 &1714267607
 GameObject:
@@ -14945,6 +17108,7 @@ GameObject:
   - component: {fileID: 1724948159}
   - component: {fileID: 1724948158}
   - component: {fileID: 1724948157}
+  - component: {fileID: 1724948160}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15037,6 +17201,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1724948155}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1724948160
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724948155}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1738533500
 GameObject:
   m_ObjectHideFlags: 0
@@ -15049,6 +17235,7 @@ GameObject:
   - component: {fileID: 1738533504}
   - component: {fileID: 1738533503}
   - component: {fileID: 1738533502}
+  - component: {fileID: 1738533505}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15141,6 +17328,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1738533500}
   m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
+--- !u!64 &1738533505
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1738533500}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 832381c65ba502f40bc3d94d75616391, type: 2}
 --- !u!1 &1752112199
 GameObject:
   m_ObjectHideFlags: 0
@@ -15153,6 +17362,7 @@ GameObject:
   - component: {fileID: 1752112203}
   - component: {fileID: 1752112202}
   - component: {fileID: 1752112201}
+  - component: {fileID: 1752112204}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15245,6 +17455,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1752112199}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1752112204
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752112199}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1755376953
 GameObject:
   m_ObjectHideFlags: 0
@@ -15257,6 +17489,7 @@ GameObject:
   - component: {fileID: 1755376957}
   - component: {fileID: 1755376956}
   - component: {fileID: 1755376955}
+  - component: {fileID: 1755376958}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15349,6 +17582,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1755376953}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1755376958
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755376953}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1759417863
 GameObject:
   m_ObjectHideFlags: 0
@@ -15361,6 +17616,7 @@ GameObject:
   - component: {fileID: 1759417867}
   - component: {fileID: 1759417866}
   - component: {fileID: 1759417865}
+  - component: {fileID: 1759417868}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15453,6 +17709,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1759417863}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1759417868
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1759417863}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1761170645
 GameObject:
   m_ObjectHideFlags: 0
@@ -15465,6 +17743,7 @@ GameObject:
   - component: {fileID: 1761170649}
   - component: {fileID: 1761170648}
   - component: {fileID: 1761170647}
+  - component: {fileID: 1761170650}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15557,6 +17836,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1761170645}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1761170650
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761170645}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1763348936
 GameObject:
   m_ObjectHideFlags: 0
@@ -15569,6 +17870,7 @@ GameObject:
   - component: {fileID: 1763348940}
   - component: {fileID: 1763348939}
   - component: {fileID: 1763348938}
+  - component: {fileID: 1763348941}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15660,6 +17962,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1763348936}
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1763348941
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1763348936}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!43 &1764529604
 Mesh:
@@ -15852,6 +18176,7 @@ GameObject:
   - component: {fileID: 1779709646}
   - component: {fileID: 1779709645}
   - component: {fileID: 1779709644}
+  - component: {fileID: 1779709647}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -15944,6 +18269,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1779709642}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1779709647
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1779709642}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1787441491
 GameObject:
   m_ObjectHideFlags: 0
@@ -15956,6 +18303,7 @@ GameObject:
   - component: {fileID: 1787441495}
   - component: {fileID: 1787441494}
   - component: {fileID: 1787441493}
+  - component: {fileID: 1787441496}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -16048,6 +18396,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1787441491}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1787441496
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787441491}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1793813272
 GameObject:
   m_ObjectHideFlags: 0
@@ -16060,6 +18430,7 @@ GameObject:
   - component: {fileID: 1793813276}
   - component: {fileID: 1793813275}
   - component: {fileID: 1793813274}
+  - component: {fileID: 1793813277}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -16151,6 +18522,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1793813272}
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1793813277
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1793813272}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1793865356
 GameObject:
@@ -16403,6 +18796,7 @@ GameObject:
   - component: {fileID: 1796433609}
   - component: {fileID: 1796433608}
   - component: {fileID: 1796433607}
+  - component: {fileID: 1796433610}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -16495,6 +18889,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1796433605}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1796433610
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796433605}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1807597429
 GameObject:
   m_ObjectHideFlags: 0
@@ -16507,6 +18923,7 @@ GameObject:
   - component: {fileID: 1807597433}
   - component: {fileID: 1807597432}
   - component: {fileID: 1807597431}
+  - component: {fileID: 1807597434}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -16599,6 +19016,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1807597429}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1807597434
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1807597429}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1808329520
 GameObject:
   m_ObjectHideFlags: 0
@@ -16610,6 +19049,7 @@ GameObject:
   - component: {fileID: 1808329521}
   - component: {fileID: 1808329523}
   - component: {fileID: 1808329522}
+  - component: {fileID: 1808329524}
   m_Layer: 0
   m_Name: Moon
   m_TagString: Untagged
@@ -16689,6 +19129,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1808329520}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!64 &1808329524
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1808329520}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1809638094
 GameObject:
   m_ObjectHideFlags: 0
@@ -16701,6 +19163,7 @@ GameObject:
   - component: {fileID: 1809638098}
   - component: {fileID: 1809638097}
   - component: {fileID: 1809638096}
+  - component: {fileID: 1809638099}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -16792,6 +19255,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1809638094}
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1809638099
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1809638094}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1829283627
 GameObject:
@@ -16926,7 +19411,6 @@ MonoBehaviour:
   insertSlideSpeed: 6
   insertEntryTime: 0.15
   minMatchCount: 3
-  appendMissedProjectiles: 1
   effects: 1
   destroyParticles: 10
   destroyParticleSpeed: 4
@@ -16936,10 +19420,16 @@ MonoBehaviour:
   insertShake: 0.05
   insertPunch: 0.35
   punchDecay: 5
-  paceSurge: 1.8
-  paceCalm: 0.45
-  surgeTime: 8
-  calmTime: 6
+  introSpeedBoost: 10
+  introBoostTime: 1.5
+  pushbackDistance: 10
+  pushbackSlideSpeed: 14
+  bombBlastBalls: 7
+  bombShake: 0.9
+  paceSurge: 1.4
+  paceCalm: 0.8
+  surgeTime: 5
+  calmTime: 3
   onBallsDestroyed:
     m_PersistentCalls:
       m_Calls: []
@@ -17999,6 +20489,7 @@ GameObject:
   - component: {fileID: 1865304990}
   - component: {fileID: 1865304989}
   - component: {fileID: 1865304988}
+  - component: {fileID: 1865304991}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18091,6 +20582,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1865304986}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1865304991
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1865304986}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1871099872
 GameObject:
   m_ObjectHideFlags: 0
@@ -18103,6 +20616,7 @@ GameObject:
   - component: {fileID: 1871099876}
   - component: {fileID: 1871099875}
   - component: {fileID: 1871099874}
+  - component: {fileID: 1871099877}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18195,6 +20709,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1871099872}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1871099877
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1871099872}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1871485752
 GameObject:
   m_ObjectHideFlags: 0
@@ -18207,6 +20743,7 @@ GameObject:
   - component: {fileID: 1871485756}
   - component: {fileID: 1871485755}
   - component: {fileID: 1871485754}
+  - component: {fileID: 1871485757}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18299,6 +20836,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1871485752}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1871485757
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1871485752}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1875268970
 GameObject:
   m_ObjectHideFlags: 0
@@ -18311,6 +20870,7 @@ GameObject:
   - component: {fileID: 1875268974}
   - component: {fileID: 1875268973}
   - component: {fileID: 1875268972}
+  - component: {fileID: 1875268975}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18403,6 +20963,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1875268970}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &1875268975
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875268970}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &1901522115
 GameObject:
   m_ObjectHideFlags: 0
@@ -18415,6 +20997,7 @@ GameObject:
   - component: {fileID: 1901522119}
   - component: {fileID: 1901522118}
   - component: {fileID: 1901522117}
+  - component: {fileID: 1901522120}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18507,6 +21090,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1901522115}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1901522120
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1901522115}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1944665080
 GameObject:
   m_ObjectHideFlags: 0
@@ -18519,6 +21124,7 @@ GameObject:
   - component: {fileID: 1944665084}
   - component: {fileID: 1944665083}
   - component: {fileID: 1944665082}
+  - component: {fileID: 1944665085}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18611,6 +21217,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1944665080}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &1944665085
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1944665080}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &1966171316
 GameObject:
   m_ObjectHideFlags: 0
@@ -18700,6 +21328,7 @@ GameObject:
   - component: {fileID: 1981690962}
   - component: {fileID: 1981690961}
   - component: {fileID: 1981690960}
+  - component: {fileID: 1981690963}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -18792,6 +21421,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1981690958}
   m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
+--- !u!64 &1981690963
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1981690958}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 00400efe68dd91846bc9ff5bc252438c, type: 2}
 --- !u!1 &1982363878
 GameObject:
   m_ObjectHideFlags: 0
@@ -18803,6 +21454,7 @@ GameObject:
   - component: {fileID: 1982363879}
   - component: {fileID: 1982363881}
   - component: {fileID: 1982363880}
+  - component: {fileID: 1982363882}
   m_Layer: 0
   m_Name: NeonRing
   m_TagString: Untagged
@@ -18881,6 +21533,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1982363878}
+  m_Mesh: {fileID: 4300000, guid: 46b0acaf1c7b96a43bd5733450cad558, type: 2}
+--- !u!64 &1982363882
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1982363878}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: 46b0acaf1c7b96a43bd5733450cad558, type: 2}
 --- !u!1 &1994962379
 GameObject:
@@ -19963,7 +22637,6 @@ MonoBehaviour:
   insertSlideSpeed: 6
   insertEntryTime: 0.15
   minMatchCount: 3
-  appendMissedProjectiles: 1
   effects: 1
   destroyParticles: 10
   destroyParticleSpeed: 4
@@ -19973,10 +22646,16 @@ MonoBehaviour:
   insertShake: 0.05
   insertPunch: 0.35
   punchDecay: 5
-  paceSurge: 1.8
-  paceCalm: 0.45
-  surgeTime: 8
-  calmTime: 6
+  introSpeedBoost: 10
+  introBoostTime: 1.5
+  pushbackDistance: 10
+  pushbackSlideSpeed: 14
+  bombBlastBalls: 7
+  bombShake: 0.9
+  paceSurge: 1.4
+  paceCalm: 0.8
+  surgeTime: 5
+  calmTime: 3
   onBallsDestroyed:
     m_PersistentCalls:
       m_Calls: []
@@ -19998,6 +22677,7 @@ GameObject:
   - component: {fileID: 2011060298}
   - component: {fileID: 2011060297}
   - component: {fileID: 2011060296}
+  - component: {fileID: 2011060299}
   m_Layer: 0
   m_Name: Portal
   m_TagString: Untagged
@@ -20090,6 +22770,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2011060294}
   m_Mesh: {fileID: 4300000, guid: 2d9bafad6dc08cb4eb76dfa5e1668c03, type: 2}
+--- !u!64 &2011060299
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011060294}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 2d9bafad6dc08cb4eb76dfa5e1668c03, type: 2}
 --- !u!1 &2029314440
 GameObject:
   m_ObjectHideFlags: 0
@@ -20102,6 +22804,7 @@ GameObject:
   - component: {fileID: 2029314444}
   - component: {fileID: 2029314443}
   - component: {fileID: 2029314442}
+  - component: {fileID: 2029314445}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -20194,6 +22897,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2029314440}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &2029314445
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2029314440}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &2048356956
 GameObject:
   m_ObjectHideFlags: 0
@@ -20206,6 +22931,7 @@ GameObject:
   - component: {fileID: 2048356960}
   - component: {fileID: 2048356959}
   - component: {fileID: 2048356958}
+  - component: {fileID: 2048356961}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -20298,6 +23024,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2048356956}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &2048356961
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048356956}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &2060777028
 GameObject:
   m_ObjectHideFlags: 0
@@ -20310,6 +23058,7 @@ GameObject:
   - component: {fileID: 2060777032}
   - component: {fileID: 2060777031}
   - component: {fileID: 2060777030}
+  - component: {fileID: 2060777033}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -20402,6 +23151,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2060777028}
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &2060777033
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2060777028}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &2107997423
 GameObject:
   m_ObjectHideFlags: 0
@@ -20414,6 +23185,7 @@ GameObject:
   - component: {fileID: 2107997427}
   - component: {fileID: 2107997426}
   - component: {fileID: 2107997425}
+  - component: {fileID: 2107997428}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -20506,6 +23278,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2107997423}
   m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
+--- !u!64 &2107997428
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2107997423}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: e55c899526330f24d8e969b32fb6f9fd, type: 2}
 --- !u!1 &2145256482
 GameObject:
   m_ObjectHideFlags: 0
@@ -20518,6 +23312,7 @@ GameObject:
   - component: {fileID: 2145256486}
   - component: {fileID: 2145256485}
   - component: {fileID: 2145256484}
+  - component: {fileID: 2145256487}
   m_Layer: 0
   m_Name: Asteroid
   m_TagString: Untagged
@@ -20609,6 +23404,28 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2145256482}
+  m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
+--- !u!64 &2145256487
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2145256482}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
   m_Mesh: {fileID: 4300000, guid: c45c4e8b9e9796946b3c6ab6ff21fffb, type: 2}
 --- !u!1 &2147296878
 GameObject:
