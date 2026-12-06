@@ -122,6 +122,19 @@ public class TargetManagement : MonoBehaviour
 
     public void Freeze() => frozen = true;
 
+    /// <summary>Un-freezes after a game over (paid continue) and slides the chain back so the player has room.</summary>
+    public void Resume(float pushDistance)
+    {
+        frozen = false;
+        if (chain.Count == 0) return;
+        float push = Mathf.Min(pushDistance, chain[chain.Count - 1].distance);
+        foreach (TargetBall b in chain)
+        {
+            b.distance -= push;
+            b.visualOffset += push;
+        }
+    }
+
     /// <summary>True while at least one chain has balls on the field (a bomb is only useful then).</summary>
     public static bool AnyBalls
     {

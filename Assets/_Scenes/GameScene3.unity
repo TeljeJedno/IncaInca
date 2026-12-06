@@ -983,6 +983,7 @@ MonoBehaviour:
   healthBarColor: {r: 0.35, g: 1, b: 0.6, a: 1}
   damagePerWave: 0
   hitShake: 0.6
+  humVolume: 0.35
 --- !u!4 &78835858
 Transform:
   m_ObjectHideFlags: 0
@@ -1389,6 +1390,7 @@ GameObject:
   m_Component:
   - component: {fileID: 116091734}
   - component: {fileID: 116091733}
+  - component: {fileID: 116091735}
   m_Layer: 0
   m_Name: GameDirector
   m_TagString: Untagged
@@ -1445,6 +1447,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &116091735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 116091732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c64b456ab559fd49bd9cd3330acc8f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PaymentGate
+  paymentUrl: https://cse.payment-test.com/
+  maxContinues: 1
+  heartsOnContinue: 0
+  pushBack: 18
 --- !u!1 &158297364
 GameObject:
   m_ObjectHideFlags: 0

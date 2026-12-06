@@ -33,6 +33,9 @@ public class GameDirector : MonoBehaviour
     [SerializeField] DragonBoss boss;
 
     WaveListener listener;
+    PaymentGate gate;
+    PaymentGate.Phase shownPhase;
+    DeathMenu menu;
     GameHUD hud;
     int score, combo, waveIndex, health;
     float lastMatchTime;
@@ -75,7 +78,26 @@ public class GameDirector : MonoBehaviour
         CameraShake.Shake(1f);
         hud.SetTimer("");
         GameProgress.Submit(SceneManager.GetActiveScene().name, score, false);
-        hud.Hold("GAME OVER", "Score " + score.ToString("N0") + "   -   click to restart  -  ESC menu", new Color(1f, 0.3f, 0.3f));
+        shownPhase = PaymentGate.Phase.Idle;
+        hud.ClearHold();
+        if (menu == null) menu = new GameObject("DeathMenu").AddComponent<DeathMenu>();
+        bool offer = gate != null && gate.CanContinue;
+        menu.Show(score, offer, offer ? gate.PriceLabel : "", offer ? gate.OfferSeconds : 0f);
+    }
+
+    // paid continue: hearts back, chains slide back from the end, the level carries on in the same wave
+    void ContinueAfterPayment()
+    {
+        gate.Used();
+        gameOver = false;
+        if (menu != null) menu.Hide();
+        health = gate.HeartsOnContinue > 0 ? Mathf.Min(maxHealth, gate.HeartsOnContinue) : maxHealth;
+        hud.SetHealth(health, maxHealth);
+        hud.ClearHold();
+        SetCombo(0, null);
+        foreach (var p in paths) p.Resume(gate.PushBack);
+        hud.Banner("CONTINUE!", "", new Color(0.4f, 1f, 0.6f), 1.2f);
+        StartCoroutine(Run(true));
     }
 
     void OnEnable()
@@ -101,6 +123,7 @@ public class GameDirector : MonoBehaviour
         hud.SetHealth(health, maxHealth);
         if (boss == null) boss = Object.FindAnyObjectByType<DragonBoss>();
         listener = Object.FindAnyObjectByType<WaveListener>();
+        gate = Object.FindAnyObjectByType<PaymentGate>();
         foreach (var path in paths) path.onChainReachedEnd.AddListener(OnChainReachedEnd);
         StartCoroutine(Run());
     }
@@ -112,30 +135,62 @@ public class GameDirector : MonoBehaviour
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
             SceneManager.LoadScene("MainMenu");
 
-        if ((gameOver || finished) && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame && Time.timeSinceLevelLoad > 1f)
+        // game over: mobile-style menu (RESPAWN paid + time limited, RESET, EXIT)
+        if (gameOver && !finished && menu != null && menu.Visible)
+        {
+            if (gate != null && gate.CurrentPhase == PaymentGate.Phase.Paid) { ContinueAfterPayment(); return; }
+
+            if (gate != null && gate.CurrentPhase != shownPhase)
+            {
+                shownPhase = gate.CurrentPhase;
+                menu.SetWaiting(gate.Busy);
+                if (gate.CurrentPhase == PaymentGate.Phase.Creating) menu.SetStatus("Contacting the payment server...", new Color(0.6f, 0.9f, 1f));
+                else if (gate.CurrentPhase == PaymentGate.Phase.Waiting) menu.SetStatus("Payment page opened in your browser - the game continues by itself", new Color(0.6f, 0.9f, 1f));
+                else if (gate.CurrentPhase == PaymentGate.Phase.Failed) menu.SetStatus(gate.Message + " - try again", new Color(1f, 0.55f, 0.4f));
+            }
+
+            switch (menu.Poll())
+            {
+                case DeathMenu.Choice.Respawn: if (gate != null && gate.CanContinue && !gate.Busy) gate.StartPayment(); break;
+                case DeathMenu.Choice.Reset: SceneManager.LoadScene(SceneManager.GetActiveScene().name); break;
+                case DeathMenu.Choice.Exit: SceneManager.LoadScene("MainMenu"); break;
+            }
+        }
+
+        // victory: click to play again
+        if (finished && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame && Time.timeSinceLevelLoad > 1f)
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     // ------------------------------------------------------------ flow
-    IEnumerator Run()
+    // resume = carrying on the current wave after a paid continue (the balls are still on the field)
+    IEnumerator Run(bool resume = false)
     {
-        yield return new WaitForSeconds(1.2f);
-        if (listener != null) yield return listener.OnLevelStart();
-        for (waveIndex = 0; waveIndex < waves.Length; waveIndex++)
+        if (!resume)
+        {
+            yield return new WaitForSeconds(1.2f);
+            if (listener != null) yield return listener.OnLevelStart();
+            waveIndex = 0;
+        }
+        for (; waveIndex < waves.Length; waveIndex++)
         {
             Wave w = waves[waveIndex];
-            hud.SetWave(waveIndex + 1, waves.Length);
-            hud.Banner("WAVE " + (waveIndex + 1), "", new Color(0.4f, 0.9f, 1f), 1.5f);
-            yield return new WaitForSeconds(2.2f);
-            if (listener != null) yield return listener.OnWaveStart(waveIndex, waves.Length, paths);
-
-            for (int i = 0; i < paths.Length; i++)
+            if (!resume)
             {
-                int n = i < w.ballsPerPath.Length ? w.ballsPerPath[i] : 0;
-                paths[i].SetWave(n, w.chainSpeed, w.colors);
-            }
+                hud.SetWave(waveIndex + 1, waves.Length);
+                hud.Banner("WAVE " + (waveIndex + 1), "", new Color(0.4f, 0.9f, 1f), 1.5f);
+                yield return new WaitForSeconds(2.2f);
+                if (listener != null) yield return listener.OnWaveStart(waveIndex, waves.Length, paths);
 
-            if (boss != null && waveIndex + 1 == boss.ActiveWave) boss.Appear();
+                for (int i = 0; i < paths.Length; i++)
+                {
+                    int n = i < w.ballsPerPath.Length ? w.ballsPerPath[i] : 0;
+                    paths[i].SetWave(n, w.chainSpeed, w.colors);
+                }
+
+                if (boss != null && waveIndex + 1 == boss.ActiveWave) boss.Appear();
+            }
+            resume = false;
 
             // wait until every chain is gone (and the dragon, if this is its wave)
             while (!gameOver && (!AllPathsEmpty() || (boss != null && boss.Active))) yield return null;

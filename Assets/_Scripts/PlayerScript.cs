@@ -66,6 +66,9 @@ public class PlayerScript : MonoBehaviour
 
     void Update()
     {
+        // no control while dead (death menu) or after the win screen
+        if (GameDirector.Instance != null && !GameDirector.Instance.Playing) return;
+
         TickBomb(ref leftColor, ref leftFuse, leftBallImage);
         TickBomb(ref rightColor, ref rightFuse, rightBallImage);
 

@@ -12938,6 +12938,7 @@ GameObject:
   m_Component:
   - component: {fileID: 320817994}
   - component: {fileID: 320817993}
+  - component: {fileID: 320817995}
   m_Layer: 0
   m_Name: GameDirector
   m_TagString: Untagged
@@ -12974,6 +12975,7 @@ MonoBehaviour:
   reactionBonus: 50
   maxMultiplier: 8
   comboTimeout: 7
+  boss: {fileID: 0}
 --- !u!4 &320817994
 Transform:
   m_ObjectHideFlags: 0
@@ -12989,6 +12991,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &320817995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320817992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c64b456ab559fd49bd9cd3330acc8f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PaymentGate
+  paymentUrl: https://cse.payment-test.com/
+  maxContinues: 1
+  heartsOnContinue: 0
+  pushBack: 18
 --- !u!1001 &322659468
 PrefabInstance:
   m_ObjectHideFlags: 0

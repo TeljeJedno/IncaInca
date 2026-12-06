@@ -216,6 +216,13 @@ public class GameHUD : MonoBehaviour
         bannerText.transform.localScale = Vector3.one;
     }
 
+    /// <summary>Removes a sticky banner (after a paid continue).</summary>
+    public void ClearHold()
+    {
+        if (bannerRoutine != null) StopCoroutine(bannerRoutine);
+        bannerText.text = ""; subText.text = "";
+    }
+
     public void Combo(int combo, string label)
     {
         if (comboRoutine != null) StopCoroutine(comboRoutine);

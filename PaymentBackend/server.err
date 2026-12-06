@@ -1,0 +1,168 @@
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
+TypeError: fetch failed
+    at Object.fetch (node:internal/deps/undici/undici:11576:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async msu (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:53:15)
+    at async createSession (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:59:13)
+    at async Server.<anonymous> (D:\System Folders\Documents\GitHub\IncaInca\PaymentBackend\server.js:129:29) {
+  cause: Error: getaddrinfo ENOTFOUND entegrasyon.asseco-see.com.tr
+      at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:108:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'entegrasyon.asseco-see.com.tr'
+  }
+}
