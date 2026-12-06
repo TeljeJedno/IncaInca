@@ -127,6 +127,48 @@ public class GameHUD : MonoBehaviour
         rt.localScale = Vector3.one;
     }
 
+    // ---------------------------------------------------------------- boss health bar (top centre)
+    GameObject bossBar;
+    RectTransform bossFill;
+    Image bossFillImage;
+    Text bossLabel;
+
+    /// <summary>Shows the boss bar filled to 'fraction' (0..1). A negative value hides it.</summary>
+    public void SetBossHealth(float fraction, string label, Color color)
+    {
+        if (fraction < 0f) { if (bossBar != null) { bossBar.SetActive(false); bossLabel.gameObject.SetActive(false); } return; }
+        if (bossBar == null)
+        {
+            bossBar = new GameObject("BossBar", typeof(RectTransform));
+            bossBar.transform.SetParent(canvas.transform, false);
+            var rt = (RectTransform)bossBar.transform;
+            rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0.5f, 1f);
+            rt.anchoredPosition = new Vector2(0f, -150f);
+            rt.sizeDelta = new Vector2(760f, 26f);
+
+            var back = new GameObject("Back", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+            back.transform.SetParent(bossBar.transform, false);
+            var brt = (RectTransform)back.transform;
+            brt.anchorMin = Vector2.zero; brt.anchorMax = Vector2.one; brt.offsetMin = new Vector2(-4f, -4f); brt.offsetMax = new Vector2(4f, 4f);
+            var bi = back.GetComponent<Image>(); bi.color = new Color(0f, 0f, 0f, 0.75f); bi.raycastTarget = false;
+
+            var fill = new GameObject("Fill", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+            fill.transform.SetParent(bossBar.transform, false);
+            bossFill = (RectTransform)fill.transform;
+            bossFill.anchorMin = Vector2.zero; bossFill.anchorMax = Vector2.one; bossFill.offsetMin = bossFill.offsetMax = Vector2.zero;
+            bossFillImage = fill.GetComponent<Image>(); bossFillImage.raycastTarget = false;
+
+            bossLabel = MakeText("BossLabel", new Vector2(0.5f, 1f), new Vector2(0f, -120f), 30, TextAnchor.UpperCenter, new Vector2(700f, 40f));
+            bossLabel.transform.SetParent(bossBar.transform.parent, false);
+        }
+        bossBar.SetActive(true);
+        bossLabel.gameObject.SetActive(true);
+        bossLabel.text = label;
+        bossFillImage.color = color;
+        bossFill.anchorMax = new Vector2(Mathf.Clamp01(fraction), 1f);
+        if (fraction <= 0f) bossLabel.gameObject.SetActive(false);
+    }
+
     public void SetScore(int score) => scoreText.text = "SCORE  " + score.ToString("N0");
     public void SetWave(int current, int total) => waveText.text = "WAVE " + current + " / " + total;
     public void SetTimer(string text) => timerText.text = text;

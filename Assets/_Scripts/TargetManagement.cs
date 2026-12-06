@@ -41,8 +41,6 @@ public class TargetManagement : MonoBehaviour
 
     [Header("Matching")]
     [SerializeField] int minMatchCount = 3;
-    [Tooltip("A projectile that hits nothing and ends its flight is appended to the tail of the chain.")]
-    [SerializeField] bool appendMissedProjectiles = true;
 
     [Header("Juice")]
     [SerializeField] bool effects = true;
@@ -58,6 +56,12 @@ public class TargetManagement : MonoBehaviour
     [Tooltip("Scale pop of an inserted ball when it lands (0.3 = 30% bigger).")]
     [SerializeField] float insertPunch = 0.35f;
     [SerializeField] float punchDecay = 5f;
+
+    [Header("Wave start boost")]
+    [Tooltip("Speed multiplier right when a wave starts; eases out to 1 so the player does not wait for the balls.")]
+    [SerializeField] float introSpeedBoost = 4f;
+    [SerializeField] float introBoostTime = 1.5f;
+    float introClock = float.MaxValue;
 
     [Header("Chain reaches the end")]
     [Tooltip("The whole chain is pushed back this far (meters along the path) when its head reaches the end.")]
@@ -111,6 +115,7 @@ public class TargetManagement : MonoBehaviour
         colorCount = Mathf.Clamp(colors, 1, BallPalette.Count);
         CurrentColorCount = colorCount;
         frozen = false;
+        introClock = 0f;
         waveClock = 0f;
         pace = paceSurge;
     }
@@ -250,7 +255,10 @@ public class TargetManagement : MonoBehaviour
         if (r < 0)
         {
             // No gaps: the whole chain moves at constant speed.
-            float step = chainSpeed * pace * dt;
+            introClock += dt;
+            float t = Mathf.Clamp01(introClock / Mathf.Max(introBoostTime, 0.01f));
+            float intro = Mathf.Lerp(introSpeedBoost, 1f, 1f - (1f - t) * (1f - t));   // ease-out
+            float step = chainSpeed * pace * intro * dt;
             bool atEnd = false;
 
             if (!path.Closed)
@@ -401,23 +409,6 @@ public class TargetManagement : MonoBehaviour
         bool frontSide = Vector3.Dot(hitPoint - hit.transform.position, tangent) > 0f;
 
         InsertBall(frontSide ? index : index + 1, projectileColor, hitPoint, true);
-    }
-
-    /// <summary>A projectile ended its flight without hitting anything.</summary>
-    public void HandleMissedProjectile(int projectileColor, Vector3 lastPosition)
-    {
-        if (path == null || !appendMissedProjectiles || frozen) return;
-        if (projectileColor == BallPalette.Bomb) return;   // a bomb that hits nothing just fizzles out
-
-        // a missed ball joins the END of a (non-empty) chain; with several paths pick one at random
-        TargetManagement target = chain.Count > 0 ? this : null;
-        if (target == null)
-        {
-            var live = Active.FindAll(m => m.path != null && m.chain.Count > 0 && !m.frozen);
-            if (live.Count == 0) return;
-            target = live[Random.Range(0, live.Count)];
-        }
-        target.InsertBall(target.chain.Count, projectileColor, lastPosition, false);
     }
 
     // ---------------------------------------------------------------- bomb

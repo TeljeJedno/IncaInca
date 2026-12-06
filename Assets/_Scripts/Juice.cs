@@ -81,6 +81,57 @@ public static class Juice
         ps.Play();
     }
 
+    /// <summary>
+    /// Paint splash where a projectile hits scenery: a flat splat lying on the surface (blob, satellite drops, streaks)
+    /// plus droplets flying off along the surface normal.
+    /// </summary>
+    public static void Splat(Vector3 point, Vector3 normal, Mesh mesh, Material baseMaterial, Color color, float size = 1f)
+    {
+        if (mesh == null || baseMaterial == null) return;
+        Material mat = Tinted(baseMaterial, color);
+
+        var root = new GameObject("FX_Splat");
+        root.transform.SetPositionAndRotation(point + normal * 0.012f,
+            Quaternion.FromToRotation(Vector3.up, normal) * Quaternion.Euler(0f, Random.Range(0f, 360f), 0f));
+
+        const float flat = 0.05f;
+        AddBlob(root.transform, mesh, mat, Vector3.zero, new Vector3(0.75f, flat, 0.65f) * size, Random.Range(0f, 180f));
+
+        int drops = Random.Range(6, 10);
+        for (int i = 0; i < drops; i++)
+        {
+            float a = Random.Range(0f, 360f), d = Random.Range(0.4f, 0.95f) * size;
+            Vector3 dir = Quaternion.Euler(0f, a, 0f) * Vector3.forward;
+            float s = Random.Range(0.1f, 0.26f) * size;
+            AddBlob(root.transform, mesh, mat, dir * d, new Vector3(s, flat, s * Random.Range(1.2f, 1.9f)), a);   // stretched outwards
+        }
+        for (int i = 0; i < 4; i++)
+        {
+            float a = Random.Range(0f, 360f);
+            Vector3 dir = Quaternion.Euler(0f, a, 0f) * Vector3.forward;
+            float len = Random.Range(0.5f, 1.0f) * size;
+            AddBlob(root.transform, mesh, mat, dir * (0.3f * size + len * 0.5f), new Vector3(0.05f * size, flat * 0.8f, len), a);   // streaks
+        }
+        root.AddComponent<SplatFade>();
+
+        Burst(point + normal * 0.05f, Quaternion.LookRotation(normal), mesh, baseMaterial, color,
+              16, 5.5f, 0.16f * size, 0.7f, 1.6f, 50f);
+    }
+
+    static void AddBlob(Transform parent, Mesh mesh, Material mat, Vector3 localPos, Vector3 scale, float yaw)
+    {
+        var go = new GameObject("Blob", typeof(MeshFilter), typeof(MeshRenderer));
+        go.transform.SetParent(parent, false);
+        go.transform.localPosition = localPos;
+        go.transform.localRotation = Quaternion.Euler(0f, yaw, 0f);
+        go.transform.localScale = scale;
+        go.GetComponent<MeshFilter>().sharedMesh = mesh;
+        var r = go.GetComponent<MeshRenderer>();
+        r.sharedMaterial = mat;
+        r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+        r.receiveShadows = false;
+    }
+
     /// <summary>Continuous trail of shrinking particles behind a moving object (parented to it).</summary>
     public static void AttachTrail(Transform parent, Mesh mesh, Material baseMaterial, Color color,
                                    float size, float lifetime = 0.3f, float rateOverDistance = 8f)
