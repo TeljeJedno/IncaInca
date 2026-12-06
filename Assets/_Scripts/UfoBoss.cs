@@ -51,6 +51,11 @@ public class UfoBoss : WaveListener
     [SerializeField, Range(0f, 1f)] float damagePerWave = 0f;
     [SerializeField] float hitShake = 0.6f;
 
+    [Header("Sound")]
+    [Tooltip("Volume of the UFO's movement sound effect (0 = silent). Louder and higher while it flies.")]
+    [SerializeField, Range(0f, 1f)] float humVolume = 0.35f;
+    AudioSource hum;
+
     Vector3 restPosition, anchor, previousAnchor, velocity;
     Quaternion baseRotation;
     Vector3 baseScale;
@@ -85,7 +90,7 @@ public class UfoBoss : WaveListener
 
     void Update()
     {
-        if (ufo == null || !shown) return;
+        if (ufo == null || !shown) { if (hum != null && hum.isPlaying) hum.Stop(); return; }
         float dt = Time.deltaTime;
         if (dt > 0f) velocity = Vector3.Lerp(velocity, (anchor - previousAnchor) / dt, 1f - Mathf.Exp(-6f * dt));
         previousAnchor = anchor;
@@ -95,12 +100,24 @@ public class UfoBoss : WaveListener
         ufo.position = anchor + Vector3.up * (Mathf.Sin(Time.time * bobSpeed) * bobAmount);
         ufo.rotation = Quaternion.Euler(Mathf.Clamp(velocity.z * tiltAmount, -25f, 25f), spin, Mathf.Clamp(-velocity.x * tiltAmount, -25f, 25f)) * baseRotation;
         ufo.localScale = baseScale * (1f + punch * 0.18f);
+
+        if (hum == null)
+        {
+            hum = gameObject.AddComponent<AudioSource>();
+            hum.clip = Sfx.UfoHum(); hum.loop = true; hum.spatialBlend = 0.7f; hum.minDistance = 12f; hum.maxDistance = 90f;
+        }
+        float move = Mathf.Clamp01(velocity.magnitude / 12f);
+        hum.volume = humVolume * (0.45f + 0.55f * move);
+        hum.pitch = 0.85f + move * 0.5f;
+        hum.transform.position = ufo.position;
+        if (!hum.isPlaying) hum.Play();
     }
 
     // ------------------------------------------------------------ the show
     public override IEnumerator OnLevelStart()
     {
         if (ufo == null) yield break;
+        ufo.position = anchor;                 // already below the view before it becomes visible (no one-frame flash)
         ufo.gameObject.SetActive(true);
         shown = true;
         yield return Fly(restPosition, riseTime, 0f);

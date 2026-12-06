@@ -168,6 +168,7 @@ public class GameDirector : MonoBehaviour
         if (gameOver) return;
         combo++;
         lastMatchTime = Time.time;
+        Sfx.Pop(pos, combo);
         int mult = Mathf.Min(combo, maxMultiplier);
         int points = count * pointsPerBall * mult + Mathf.Max(0, count - 3) * 15 + (reaction ? reactionBonus : 0);
         AddScore(points);

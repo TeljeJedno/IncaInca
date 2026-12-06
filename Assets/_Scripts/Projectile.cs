@@ -70,6 +70,7 @@ public class Projectile : MonoBehaviour
 
         if (bestManager != null)
         {
+            Sfx.Hit(bestPoint);
             bestManager.HandleProjectileHit(bestIndex, colorIndex, bestPoint);
             Destroy(gameObject);
             return;

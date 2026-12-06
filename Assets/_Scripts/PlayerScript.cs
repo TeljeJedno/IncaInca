@@ -172,6 +172,7 @@ public class PlayerScript : MonoBehaviour
         if (mover == null) mover = projectile.AddComponent<Projectile>();
         mover.Init(colorIndex, projectileSpeed, projectileRadius, projectileLifetime);
 
+        Sfx.Shot();
         if (!effects) return;
 
         CameraShake.Shake(shotShake);
