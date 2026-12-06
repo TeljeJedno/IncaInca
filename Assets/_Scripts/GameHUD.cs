@@ -67,6 +67,8 @@ public class GameHUD : MonoBehaviour
     static Sprite HeartSprite()
     {
         if (heartSprite != null) return heartSprite;
+        heartSprite = Resources.Load<Sprite>("Heart");
+        if (heartSprite != null) return heartSprite;
         const int size = 64;
         var tex = new Texture2D(size, size, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear };
         for (int y = 0; y < size; y++)
@@ -100,7 +102,8 @@ public class GameHUD : MonoBehaviour
                 hearts[i] = go.GetComponent<Image>();
                 hearts[i].sprite = HeartSprite();
                 hearts[i].raycastTarget = false;
-                hearts[i].color = new Color(0.9f, 0.1f, 0.15f);
+                hearts[i].preserveAspect = true;
+                hearts[i].color = Color.white;
                 go.AddComponent<Shadow>().effectDistance = new Vector2(3f, -3f);
             }
             shownHealth = max;
@@ -109,7 +112,7 @@ public class GameHUD : MonoBehaviour
         for (int i = 0; i < hearts.Length; i++)
         {
             bool full = i < current;
-            hearts[i].color = full ? new Color(0.9f, 0.1f, 0.15f) : new Color(0.15f, 0.12f, 0.12f, 0.6f);
+            hearts[i].color = full ? Color.white : new Color(0.15f, 0.12f, 0.12f, 0.6f);
             if (i >= current && i < shownHealth) StartCoroutine(HeartPop(hearts[i].rectTransform));
         }
         shownHealth = current;

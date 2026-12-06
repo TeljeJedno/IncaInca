@@ -38,8 +38,9 @@ public class UfoBoss : WaveListener
     [Header("Paths")]
     [Tooltip("Hide every path (track, portal, light) until the UFO switches it on.")]
     [SerializeField] bool hidePathsAtStart = true;
-    [Tooltip("Which path each wave uses. Empty = wave 1 uses path 1, wave 2 path 2, ...")]
-    [SerializeField] int[] pathPerWave;
+    [System.Serializable] public class WavePaths { [Tooltip("Path indices (0-based) that this wave activates, one after the other.")] public int[] paths; }
+    [Tooltip("Which paths each wave uses. Empty = wave 1 uses path 1, wave 2 path 2, ...")]
+    [SerializeField] WavePaths[] wavePaths;
     [SerializeField] float switchOnTime = 0.8f;
     [SerializeField] float switchOffTime = 0.5f;
 
@@ -111,19 +112,19 @@ public class UfoBoss : WaveListener
     public override IEnumerator OnWaveStart(int wave, int waveCount, TargetManagement[] paths)
     {
         if (ufo == null || !alive) yield break;
-        TargetManagement path = PathFor(wave, paths);
-        if (path == null) yield break;
-
-        yield return Fly(HoverPoint(path), flyTime, 3f);
-        yield return new WaitForSeconds(0.25f);
-        yield return SwitchPath(path, true, switchOnTime);
+        foreach (TargetManagement path in PathsFor(wave, paths))
+        {
+            yield return Fly(HoverPoint(path), flyTime, 3f);
+            yield return new WaitForSeconds(0.25f);
+            yield return SwitchPath(path, true, switchOnTime);
+        }
     }
 
     public override IEnumerator OnWaveCleared(int wave, int waveCount, TargetManagement[] paths)
     {
         if (ufo == null || !alive) yield break;
-        TargetManagement path = PathFor(wave, paths);
-        if (path != null) yield return SwitchPath(path, false, switchOffTime);
+        foreach (TargetManagement path in PathsFor(wave, paths))
+            yield return SwitchPath(path, false, switchOffTime);
 
         float share = damagePerWave > 0f ? damagePerWave : 1f / Mathf.Max(1, waveCount);
         float target = wave >= waveCount - 1 ? 0f : Mathf.Max(0f, health - share);
@@ -154,11 +155,14 @@ public class UfoBoss : WaveListener
     }
 
     // ------------------------------------------------------------ helpers
-    TargetManagement PathFor(int wave, TargetManagement[] paths)
+    System.Collections.Generic.List<TargetManagement> PathsFor(int wave, TargetManagement[] paths)
     {
-        if (paths == null || paths.Length == 0) return null;
-        int i = (pathPerWave != null && wave < pathPerWave.Length) ? pathPerWave[wave] : wave;
-        return paths[Mathf.Clamp(i, 0, paths.Length - 1)];
+        var list = new System.Collections.Generic.List<TargetManagement>();
+        if (paths == null || paths.Length == 0) return list;
+        if (wavePaths != null && wave < wavePaths.Length && wavePaths[wave].paths != null)
+            foreach (int i in wavePaths[wave].paths) list.Add(paths[Mathf.Clamp(i, 0, paths.Length - 1)]);
+        else list.Add(paths[Mathf.Clamp(wave, 0, paths.Length - 1)]);
+        return list;
     }
 
     Vector3 PathStart(TargetManagement path)
