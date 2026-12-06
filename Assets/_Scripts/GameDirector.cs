@@ -32,6 +32,7 @@ public class GameDirector : MonoBehaviour
     [Tooltip("Optional; found in the scene automatically. It appears in the wave set on the boss itself and that wave only ends when it is dead.")]
     [SerializeField] DragonBoss boss;
 
+    WaveListener listener;
     GameHUD hud;
     int score, combo, waveIndex, health;
     float lastMatchTime;
@@ -69,6 +70,7 @@ public class GameDirector : MonoBehaviour
 
         gameOver = true;
         if (boss != null) boss.Stop();
+        if (listener != null) listener.OnGameOver();
         foreach (var p in paths) p.Freeze();
         CameraShake.Shake(1f);
         hud.SetTimer("");
@@ -98,6 +100,7 @@ public class GameDirector : MonoBehaviour
         health = maxHealth;
         hud.SetHealth(health, maxHealth);
         if (boss == null) boss = Object.FindAnyObjectByType<DragonBoss>();
+        listener = Object.FindAnyObjectByType<WaveListener>();
         foreach (var path in paths) path.onChainReachedEnd.AddListener(OnChainReachedEnd);
         StartCoroutine(Run());
     }
@@ -117,12 +120,14 @@ public class GameDirector : MonoBehaviour
     IEnumerator Run()
     {
         yield return new WaitForSeconds(1.2f);
+        if (listener != null) yield return listener.OnLevelStart();
         for (waveIndex = 0; waveIndex < waves.Length; waveIndex++)
         {
             Wave w = waves[waveIndex];
             hud.SetWave(waveIndex + 1, waves.Length);
             hud.Banner("WAVE " + (waveIndex + 1), "", new Color(0.4f, 0.9f, 1f), 1.5f);
             yield return new WaitForSeconds(2.2f);
+            if (listener != null) yield return listener.OnWaveStart(waveIndex, waves.Length, paths);
 
             for (int i = 0; i < paths.Length; i++)
             {
@@ -136,6 +141,7 @@ public class GameDirector : MonoBehaviour
             while (!gameOver && (!AllPathsEmpty() || (boss != null && boss.Active))) yield return null;
             if (gameOver) yield break;
 
+            if (listener != null) yield return listener.OnWaveCleared(waveIndex, waves.Length, paths);
             hud.Banner("WAVE CLEARED", "+" + (500 * (waveIndex + 1)) + " bonus", new Color(1f, 0.85f, 0.3f), 1.8f);
             AddScore(500 * (waveIndex + 1));
             yield return new WaitForSeconds(2.2f);
