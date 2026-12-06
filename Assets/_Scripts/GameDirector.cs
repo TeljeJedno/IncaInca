@@ -1,4 +1,5 @@
 using System.Collections;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -96,6 +97,7 @@ public class GameDirector : MonoBehaviour
         hud.ClearHold();
         SetCombo(0, null);
         foreach (var p in paths) p.Resume(gate.PushBack);
+        if (boss != null) boss.Resume();
         hud.Banner("CONTINUE!", "", new Color(0.4f, 1f, 0.6f), 1.2f);
         StartCoroutine(Run(true));
     }
@@ -113,9 +115,21 @@ public class GameDirector : MonoBehaviour
         TargetManagement.BallsDestroyedEvent -= OnBallsDestroyed;
         TargetManagement.ShotMissedMatch -= OnShotMissedMatch;
     }
+    public void StartGame()
+    {
+        Debug.Log("StartGame clicked!");
 
+        GameObject menuUI = GameObject.FindWithTag("StartUI");
+        if (menuUI != null)
+        {
+            menuUI.SetActive(false); // Correct way to hide a GameObject
+        }
+
+        Time.timeScale = 1f;    // Start time
+    }
     void Start()
     {
+
         hud = GameHUD.Instance != null ? GameHUD.Instance : new GameObject("GameHUD").AddComponent<GameHUD>();
         var p = Object.FindAnyObjectByType<PlayerScript>();
         player = p != null ? p.transform : transform;
@@ -126,6 +140,7 @@ public class GameDirector : MonoBehaviour
         gate = Object.FindAnyObjectByType<PaymentGate>();
         foreach (var path in paths) path.onChainReachedEnd.AddListener(OnChainReachedEnd);
         StartCoroutine(Run());
+      //  Time.timeScale = 0f;
     }
 
     void Update()
@@ -192,9 +207,25 @@ public class GameDirector : MonoBehaviour
             }
             resume = false;
 
-            // wait until every chain is gone (and the dragon, if this is its wave)
-            while (!gameOver && (!AllPathsEmpty() || (boss != null && boss.Active))) yield return null;
-            if (gameOver) yield break;
+            // wait until every chain is gone (and the dragon, if this is its wave).
+            // A boss with endless balls: the chain keeps coming until the dragon is dead, then it is blown away.
+            bool endless = boss != null && waveIndex + 1 == boss.ActiveWave && boss.EndlessChain;
+            if (endless)
+            {
+                while (!gameOver && boss.Active)
+                {
+                    if (boss.Dying) foreach (var p in paths) p.Freeze();     // no new balls while the dragon dies
+                    yield return null;
+                }
+                if (gameOver) yield break;
+                foreach (var p in paths) p.ClearAll();
+                yield return new WaitForSeconds(0.8f);
+            }
+            else
+            {
+                while (!gameOver && (!AllPathsEmpty() || (boss != null && boss.Active))) yield return null;
+                if (gameOver) yield break;
+            }
 
             if (listener != null) yield return listener.OnWaveCleared(waveIndex, waves.Length, paths);
             hud.Banner("WAVE CLEARED", "+" + (500 * (waveIndex + 1)) + " bonus", new Color(1f, 0.85f, 0.3f), 1.8f);

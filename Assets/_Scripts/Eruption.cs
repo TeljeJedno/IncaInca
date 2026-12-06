@@ -9,6 +9,11 @@ public class Eruption : MonoBehaviour
     [SerializeField] Transform plume;
     [SerializeField] Light glow;
     [SerializeField] Renderer vent;
+    [Tooltip("Lava fountain (played while erupting) and smoke column (played from the warning to the end). Optional, replaces the ash plume blobs.")]
+    [SerializeField] ParticleSystem fountain;
+    [SerializeField] ParticleSystem smoke;
+    [Tooltip("Camera shake and rumble fade out with the distance to the player (metres).")]
+    [SerializeField] float effectRange = 110f;
     [SerializeField] Mesh burstMesh;
     [SerializeField] Material burstMaterial;
     [SerializeField] float firstDelay = 6f;
@@ -52,18 +57,20 @@ public class Eruption : MonoBehaviour
         {
             case Phase.Idle:
                 glowK = 0.05f + 0.05f * Mathf.Sin(Time.time * 2f + transform.position.x);
-                if (timer <= 0f) { phase = Phase.Warn; timer = warnTime; }
+                if (timer <= 0f) { phase = Phase.Warn; timer = warnTime; if (smoke != null) smoke.Play(); }
                 break;
 
             case Phase.Warn:
                 glowK = Mathf.Lerp(0.1f, 1f, 1f - timer / warnTime) * (0.75f + 0.25f * Mathf.Sin(Time.time * 22f));
-                if (Random.value < dt * 6f) CameraShake.Shake(0.04f);
+                if (Random.value < dt * 6f) CameraShake.Shake(0.04f * Near());
                 if (timer <= 0f)
                 {
                     phase = Phase.Rise; timer = riseTime;
                     if (plume != null) plume.gameObject.SetActive(true);
-                    CameraShake.Shake(0.55f);
+                    CameraShake.Shake(0.55f * Near());
+                    Sfx.Rumble(0.15f + 0.6f * Near());
                     Spray(26);
+                    if (fountain != null) fountain.Play();
                 }
                 break;
 
@@ -76,8 +83,8 @@ public class Eruption : MonoBehaviour
             case Phase.Hold:
                 glowK = 0.7f;
                 amount = 1f;
-                if (Random.value < dt * 1.2f) { CameraShake.Shake(0.08f); Spray(6); }
-                if (timer <= 0f) { phase = Phase.Fall; timer = fallTime; }
+                if (Random.value < dt * 1.2f) { CameraShake.Shake(0.08f * Near()); Spray(6); }
+                if (timer <= 0f) { phase = Phase.Fall; timer = fallTime; if (fountain != null) fountain.Stop(true, ParticleSystemStopBehavior.StopEmitting); }
                 break;
 
             case Phase.Fall:
@@ -106,6 +113,13 @@ public class Eruption : MonoBehaviour
             }
             plume.Rotate(0f, 8f * dt, 0f, Space.Self);
         }
+    }
+
+    float Near()
+    {
+        Camera c = Camera.main != null ? Camera.main : FindAnyObjectByType<Camera>();
+        if (c == null) return 1f;
+        return Mathf.Clamp01(1f - Vector3.Distance(c.transform.position, transform.position) / Mathf.Max(effectRange, 1f));
     }
 
     void Spray(int count)

@@ -100,6 +100,12 @@ public class PlayerScript : MonoBehaviour
     int Reload(int otherSlot, out float fuse)
     {
         fuse = 0f;
+        // dragon balls in the air: make sure one of the two slots can always answer the closest one
+        if (DragonBoss.Instance != null)
+        {
+            int needed = DragonBoss.Instance.NeededColor(otherSlot);
+            if (needed >= 0) return needed;
+        }
         if (otherSlot != BallPalette.Bomb && Time.time >= nextBombAllowed && TargetManagement.AnyBalls && Random.value < bombChance)
         {
             fuse = bombFuse;

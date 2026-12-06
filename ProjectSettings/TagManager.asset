@@ -6,6 +6,7 @@ TagManager:
   tags:
   - StartMenu
   - SelectMenu
+  - StartUI
   layers:
   - Default
   - TransparentFX

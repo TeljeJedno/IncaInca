@@ -57,6 +57,10 @@ public class TargetManagement : MonoBehaviour
     [SerializeField] float insertPunch = 0.35f;
     [SerializeField] float punchDecay = 5f;
 
+    [Header("Spawn")]
+    [Tooltip("Balls grow from nothing over this many metres after they enter the path (0 = they just appear).")]
+    [SerializeField] float spawnGrow = 0f;
+
     [Header("Wave start boost")]
     [Tooltip("Speed multiplier right when a wave starts; eases out to 1 so the player does not wait for the balls.")]
     [SerializeField] float introSpeedBoost = 4f;
@@ -133,6 +137,27 @@ public class TargetManagement : MonoBehaviour
             b.distance -= push;
             b.visualOffset += push;
         }
+    }
+
+    /// <summary>Metres between the head of the chain and the end of the path (large when the chain is empty).</summary>
+    public float HeadRemaining => path != null && chain.Count > 0 ? path.Length - chain[0].distance : float.MaxValue;
+    public Vector3 HeadPosition => chain.Count > 0 ? chain[0].transform.position : transform.position;
+    public bool HasBalls => chain.Count > 0;
+
+    /// <summary>Blows up every ball and stops spawning (boss defeated). Gives no points.</summary>
+    public void ClearAll()
+    {
+        remainingToSpawn = 0;
+        frozen = true;
+        foreach (TargetBall b in chain)
+        {
+            if (effects)
+                Juice.Burst(b.transform.position, Quaternion.identity, fxMesh, fxMaterial, BallPalette.Get(b.colorIndex),
+                            destroyParticles, destroyParticleSpeed * 1.4f, destroyParticleSize);
+            Destroy(b.gameObject);
+        }
+        chain.Clear();
+        if (effects) CameraShake.Shake(0.8f);
     }
 
     /// <summary>True while at least one chain has balls on the field (a bomb is only useful then).</summary>
@@ -356,8 +381,9 @@ public class TargetManagement : MonoBehaviour
 
             if (b.punch > 0f) b.punch = Mathf.Max(0f, b.punch - punchDecay * dt);
 
+            float grow = spawnGrow > 0f ? Mathf.SmoothStep(0.05f, 1f, (b.distance + b.visualOffset) / spawnGrow) : 1f;
             b.transform.position = pos;
-            b.transform.localScale = b.baseScale * (1f + b.punch);
+            b.transform.localScale = b.baseScale * ((1f + b.punch) * grow);
         }
     }
 
