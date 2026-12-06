@@ -52,6 +52,13 @@ public class Projectile : MonoBehaviour
             }
         }
 
+        // the dragon boss: its balls (same colour destroys them) and its body
+        if (DragonBoss.Instance != null && DragonBoss.Instance.TryIntercept(previous, current, radius, colorIndex))
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         // scenery in the way? (only counts if it is closer than the ball hit)
         if (RaycastScenery(previous, current, out RaycastHit hit) && hit.distance * hit.distance < bestDist)
         {

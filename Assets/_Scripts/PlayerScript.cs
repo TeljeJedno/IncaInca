@@ -140,6 +140,14 @@ public class PlayerScript : MonoBehaviour
                     30, 7f, 0.2f, 0.7f, 0.5f);
     }
 
+    /// <summary>A normal colour the player currently holds (used by the dragon so every ball it spits can be answered).</summary>
+    public int RandomHeldColor()
+    {
+        bool leftOk = leftColor != BallPalette.Bomb, rightOk = rightColor != BallPalette.Bomb;
+        if (leftOk && rightOk) return Random.value < 0.5f ? leftColor : rightColor;
+        return leftOk ? leftColor : rightOk ? rightColor : RandomColor();
+    }
+
     // Only colors that exist in the current level, so the player never gets an unusable color.
     int RandomColor()
     {

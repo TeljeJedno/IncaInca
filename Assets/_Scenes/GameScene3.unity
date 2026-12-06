@@ -1135,6 +1135,7 @@ MonoBehaviour:
   reactionBonus: 50
   maxMultiplier: 8
   comboTimeout: 7
+  boss: {fileID: 0}
 --- !u!4 &116091734
 Transform:
   m_ObjectHideFlags: 0

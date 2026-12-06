@@ -11,6 +11,8 @@ using UnityEngine.Splines;
 /// </summary>
 public static class ReshapeLevel1
 {
+    const bool ReshapeRiver = false;   // already done once; do not shrink again
+    const float Wobble = 0.15f;        // ~5% crookedness of the ring
     const float RiverScale = 0.6f;     // how much the spiral shrinks (about the player)
     const float RiverWidth = 1.1f;     // RiverSpline.width (the river object is also scaled 0.74)
     const float Hwin = 10.5f, Hlow = 2.7f, Hend = 1.1f;
@@ -42,7 +44,7 @@ public static class ReshapeLevel1
         GameObject rv = GameObject.Find("River");
         var rc = rv.GetComponent<SplineContainer>();
         Spline rs = rc.Splines[0];
-        for (int i = 8; i < rs.Count; i++)
+        for (int i = 8; ReshapeRiver && i < rs.Count; i++)
         {
             Vector3 w = rc.transform.TransformPoint(rs[i].Position);
             float f = Mathf.Lerp(1f, RiverScale, Mathf.SmoothStep(0f, 1f, (i - 7f) / 6f));
@@ -51,10 +53,11 @@ public static class ReshapeLevel1
             rs.SetKnot(i, k);
             rs.SetTangentMode(i, TangentMode.AutoSmooth);
         }
+        if (ReshapeRiver) {
         var so0 = new SerializedObject(rv.GetComponent<RiverSpline>());
         so0.FindProperty("width").floatValue = RiverWidth;
         so0.ApplyModifiedProperties();
-        rv.GetComponent<RiverSpline>().Rebuild();
+        rv.GetComponent<RiverSpline>().Rebuild(); }
         var river = SampleRiver(rc);
 
         // ---------------------------------------------------------------- 2. ring temples next to the river
@@ -75,15 +78,18 @@ public static class ReshapeLevel1
             float sx = guide ? 1f : 0.95f + (float)rng.NextDouble() * 0.2f;
             float sz = guide ? 1f : 0.8f + (float)rng.NextDouble() * 0.15f;
             Vector2 pos = Vector2.zero;
+            float aj = guide ? a : a + ((float)rng.NextDouble() * 2f - 1f) * 360f / 8f * 0.3f;      // crooked: angle off by up to ~9 deg
+            float extra = (float)rng.NextDouble() * Wobble * 2f * 18f;                              // and pushed out by up to ~1.8 m
             for (float r = 8f; r < 45f; r += 0.25f)
             {
-                Vector2 p = Dir(a) * r + (guide ? new Vector2(0f, 0.5f) : Vector2.zero);
+                Vector2 p = Dir(aj) * r + (guide ? new Vector2(0f, 0.5f) : Vector2.zero);
                 if (MinDist(river, p) < 4f * sx + 3.2f) continue;
                 bool bad = false;
                 foreach (var q in ringP) if ((q - p).magnitude < 10.5f) bad = true;
                 if (bad) continue;
-                pos = p; break;
+                pos = p + Dir(aj) * extra; break;
             }
+            a = aj;
             t.position = new Vector3(pos.x, 0f, pos.y);
             if (!guide) { t.rotation = Quaternion.Euler(0f, -a, 0f); t.localScale = new Vector3(sx, 1f, sz); }
             ring.Add(t); ringP.Add(pos); ringHw.Add(4.1f * sz);
@@ -104,7 +110,9 @@ public static class ReshapeLevel1
         {
             int k = 0; while (k < 7 && a > ang[k + 1]) k++;
             float lo = ang[k] + plat[k], hi = ang[k + 1] - plat[k + 1];
-            return Mathf.Lerp(rad[k], rad[k + 1], Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(lo, hi, a)));
+            float u = Mathf.InverseLerp(lo, hi, a);
+            float sway = Mathf.Sin(Mathf.PI * Mathf.Clamp01(u)) * ((k % 2 == 0) ? 1f : -0.7f) * Wobble * 0.5f * (rad[k] + rad[k + 1]);   // bows in/out between temples
+            return Mathf.Lerp(rad[k], rad[k + 1], Mathf.SmoothStep(0f, 1f, u)) + sway;
         };
 
         // where the ring (after the last temple) runs into the river
